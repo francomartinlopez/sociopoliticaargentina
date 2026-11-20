@@ -28,3 +28,10 @@ Por eso las cifras vienen de prensa que cita el SNIC y de la serie de datos.gob.
 - Río Negro (preliminar): [Gobierno de Río Negro, 28/03/2026](https://rionegro.gov.ar/articulo/58478/fuerte-caida-del-delito-en-rio-negro-por-debajo-de-la-media-nacional).
 
 **Pendiente:** completar y validar todo con el PDF oficial o con la base `snic-provincias` cuando se pueda descargar.
+
+## Corte del 20/11/2026
+- **Sin cambios en las cifras.** La búsqueda web del 13 al 20/11/2026 no encontró una publicación nueva del SNIC con homicidios dolosos 2025 por provincia: solo aparecen las notas de junio de 2026 sobre el informe presentado el 01/06/2026 (por ejemplo, [La Nación, 04/06/2026](https://www.lanacion.com.ar/seguridad/el-mapa-de-los-homicidios-en-argentina-neuquen-santa-fe-y-buenos-aires-en-el-oscuro-podio-de-la-nid04062026/)). Se actualizó `meta.actualizado` a 2026-11-20 y se agregó `meta.control_2026_11_20`.
+
+### Pendientes
+- La página oficial del informe ([argentina.gob.ar/node/503473](https://www.argentina.gob.ar/node/503473)) no se pudo abrir en esta sesión, y el PDF oficial sigue sin consultarse. Un sitio de terceros (data24) aloja una copia del PDF: no se usó, porque las copias en otros sitios no cuentan como fuente.
+- Sigue pendiente completar y validar todo con el informe oficial o con la base `snic-provincias`: tasas 2025 de 10 distritos y víctimas de 18.

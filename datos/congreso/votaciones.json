@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Votaciones clave en el Congreso desde el 10/12/2023",
-  "actualizado": "2026-11-13",
+  "actualizado": "2026-11-20",
   "convenciones": {
    "afirmativos/negativos/abstenciones/ausentes": "Tal como los publican las fuentes; null = no publicado o no encontrado.",
    "DNU": "En los ítems con dnu=true los números siguen el sentido de la validez del decreto: afirmativos = a favor del decreto, negativos = por el rechazo. Muchas fuentes los informan al revés, como votos por el rechazo; cada caso lo aclara en 'nota'.",
@@ -634,7 +634,7 @@
    "id": "propiedad-privada-2026",
    "nombre": "Ley de Inviolabilidad de la Propiedad Privada",
    "impulsor": "gobierno",
-   "estado": "Diputados la aprobó con cambios el 21/10/2026 y vuelve al Senado. No hay sanción definitiva.",
+   "estado": "Sancionada (19/11/2026). El Senado aceptó los cambios de Diputados, que restituyen la Ley de Tierras Rurales 26.737 y dejan sin efecto el art. 154 del DNU 70/2023.",
    "votaciones": [
     {
      "camara": "Senado",
@@ -687,6 +687,40 @@
       }
      ],
      "nota": "index.html dice «Diputados todavía no la trató»: ese dato quedó viejo."
+    },
+    {
+     "camara": "Senado",
+     "fecha": "2026-11-19",
+     "etapa": "Sanción definitiva (acepta cambios de Diputados)",
+     "tipo": "en general",
+     "afirmativos": 42,
+     "negativos": 26,
+     "abstenciones": 0,
+     "ausentes": null,
+     "resultado": "Aprobada: sanción definitiva, con los cambios de Diputados (vuelve a regir la Ley de Tierras Rurales)",
+     "fuentes": [
+      {
+       "medio": "A24",
+       "url": "https://www.a24.com/politica/el-senado-aprobo-el-proyecto-inviolabilidad-la-propiedad-privada-n1618276"
+      },
+      {
+       "medio": "La Nación",
+       "url": "https://www.lanacion.com.ar/politica/el-senado-aprobo-la-reforma-del-regimen-de-propiedad-privada-que-restablece-la-ley-de-tierras-nid19112026/"
+      },
+      {
+       "medio": "Diario Río Negro",
+       "url": "https://www.rionegro.com.ar/politica/en-vivo-senado-hoy-19-de-noviembre-cambios-en-discapacidad-ley-de-patentes-y-propiedad-privada-el-debate-minuto-a-minuto-4804270/"
+      },
+      {
+       "medio": "Mejor Informado",
+       "url": "https://www.mejorinformado.com/nacionales/leyes-discapacidad-propiedad-privada-votaron-senadores-neuquen-rio-negro_1795193825"
+      },
+      {
+       "medio": "Desarrollo Zonal",
+       "url": "https://desarrollozonal.com/el-senado-convirtio-en-ley-la-nueva-norma-de-discapacidad-y-otras-iniciativas/"
+      }
+     ],
+     "nota": "42-26 en las cinco fuentes; 0 abstenciones según A24 y Diario Río Negro. Ninguna fuente publica los ausentes (72 - 68 = 4, por diferencia). Por bloque (Radio Franca/NA): a favor LLA, UCR, PRO, Despierta Chubut, Provincias Unidas, Convicción Federal y Movimiento por Misiones; en contra el bloque Justicialista, Moveré Santa Cruz, La Neuquinidad, Primero los Salteños, Frente Cívico de Santiago del Estero y Justicia Social. Al 20/11/2026 no hay acta ni lista nominal completa."
     }
    ],
    "resumen_index": [
@@ -709,6 +743,16 @@
       119,
       6
      ]
+    },
+    {
+     "camara": "Senado",
+     "fecha": "2026-11-19",
+     "etapa": "Sanción definitiva (acepta cambios de Diputados)",
+     "v": [
+      42,
+      26,
+      0
+     ]
     }
    ]
   },
@@ -716,7 +760,7 @@
    "id": "salud-mental-2026",
    "nombre": "Reforma de la Ley de Salud Mental (26.657)",
    "impulsor": "gobierno",
-   "estado": "Media sanción del Senado (29/10/2026). Pasa a Diputados.",
+   "estado": "Media sanción del Senado (29/10/2026). Pasa a Diputados. Al 20/11/2026 no se encontró tratamiento en Diputados.",
    "votaciones": [
     {
      "camara": "Senado",
@@ -750,7 +794,7 @@
        "url": "https://www.eldiarioar.com/politica/senado-aprobo-general-reforma-ley-salud-mental-habilita-internaciones-involuntarias_1_13626441.html"
       }
      ],
-     "nota": "Proyecto del Poder Ejecutivo (Desarrollo Zonal; Información Regional dice «impulsado por el Gobierno»). La sesión empezó el jueves 29/10 y la votación fue en la madrugada del viernes 30/10, según Información Regional. 0 abstenciones según Parlamentario; las demás fuentes no las informan. No se publicó lista nominal ni ausentes. Al 13/11/2026 sigue sin publicarse la lista nominal; elDiarioAR solo informa los bloques que votaron a favor y en contra."
+     "nota": "Proyecto del Poder Ejecutivo (Desarrollo Zonal; Información Regional dice «impulsado por el Gobierno»). La sesión empezó el jueves 29/10 y la votación fue en la madrugada del viernes 30/10, según Información Regional. 0 abstenciones según Parlamentario; las demás fuentes no las informan. No se publicó lista nominal ni ausentes. Al 20/11/2026 sigue sin publicarse la lista nominal; elDiarioAR solo informa los bloques que votaron a favor y en contra."
     }
    ],
    "resumen_index": [
@@ -767,10 +811,120 @@
    ]
   },
   {
+   "id": "ley-discapacidad-2026",
+   "nombre": "Ley de Fortalecimiento, Sostenibilidad y Eficiencia Permanente del Sistema de Discapacidad",
+   "impulsor": "gobierno",
+   "estado": "Sancionada (19/11/2026). Convierte en régimen permanente buena parte de la emergencia en discapacidad de 2025.",
+   "votaciones": [
+    {
+     "camara": "Diputados",
+     "fecha": "2026-10-21",
+     "etapa": "Media sanción",
+     "tipo": "en general",
+     "afirmativos": 237,
+     "negativos": 9,
+     "abstenciones": 4,
+     "ausentes": null,
+     "resultado": "Aprobada en general. Pasa al Senado",
+     "fuentes": [
+      {
+       "medio": "Parlamentario",
+       "url": "https://www.parlamentario.com/2026/10/22/con-amplio-con-consenso-se-aprobo-la-ley-de-fortalecimiento-al-sistema-de-discapacidad/"
+      },
+      {
+       "medio": "Al Día Argentina (Microjuris)",
+       "url": "https://aldiaargentina.microjuris.com/2026/10/22/actualidad-diputados-aprobo-la-nueva-ley-de-discapacidad-y-giro-el-proyecto-al-senado/"
+      },
+      {
+       "medio": "El Litoral",
+       "url": "https://www.ellitoral.com/politica/senadodelanacion-leydediscapacidad-patriciabullrich-javiermilei-cud-prestadores_0_eDpFQiWg9x.html"
+      }
+     ],
+     "nota": "Las notas son del 22/10/2026 y hablan de la sesión de «este miércoles», o sea el 21/10, la misma de Propiedad Privada. Negativos según Parlamentario: Schiaretti, García Aresca, Gutiérrez, Torres, Basualdo, Brügge, Estévez, De la Sota y Arrieta; se abstuvo el Frente de Izquierda. No se publicaron ausentes. Esta votación no se había cargado en los cortes anteriores."
+    },
+    {
+     "camara": "Senado",
+     "fecha": "2026-11-19",
+     "etapa": "Sanción definitiva",
+     "tipo": "en general",
+     "afirmativos": 71,
+     "negativos": 0,
+     "abstenciones": 0,
+     "ausentes": 1,
+     "resultado": "Aprobada por unanimidad: sanción definitiva, sin cambios al texto de Diputados",
+     "fuentes": [
+      {
+       "medio": "Perfil",
+       "url": "https://www.perfil.com/politica/el-senado-sanciono-por-unanimidad-la-ley-de-discapacidad-aDCMV1g8TxqC"
+      },
+      {
+       "medio": "Mejor Informado",
+       "url": "https://www.mejorinformado.com/nacionales/leyes-discapacidad-propiedad-privada-votaron-senadores-neuquen-rio-negro_1795193825"
+      },
+      {
+       "medio": "La Nación",
+       "url": "https://www.lanacion.com.ar/politica/el-senado-sanciono-la-ley-de-discapacidad-y-la-oposicion-reclamo-al-gobierno-que-cumpla-con-su-nid19112026/"
+      },
+      {
+       "medio": "Desarrollo Zonal",
+       "url": "https://desarrollozonal.com/el-senado-convirtio-en-ley-la-nueva-norma-de-discapacidad-y-otras-iniciativas/"
+      }
+     ],
+     "nota": "71-0 en las cuatro fuentes; 0 abstenciones según Perfil y Mejor Informado. El único ausente (Anabel Fernández Sagasti, con licencia por maternidad) sale solo de Perfil."
+    }
+   ],
+   "resumen_index": [
+    {
+     "camara": "Diputados",
+     "fecha": "2026-10-21",
+     "etapa": "Media sanción",
+     "v": [
+      237,
+      9,
+      4
+     ]
+    },
+    {
+     "camara": "Senado",
+     "fecha": "2026-11-19",
+     "etapa": "Sanción definitiva",
+     "v": [
+      71,
+      0,
+      0
+     ]
+    }
+   ],
+   "nota": "Dictamen oficialista impulsado por LLA en Diputados (Parlamentario, 22/10/2026); en el Senado, el miembro informante fue Monteverde (LLA) y Bullrich (jefa del bloque LLA) lo presentó como «un acuerdo social y un acuerdo político» (El Litoral). Reemplaza la prórroga de la emergencia en discapacidad, que Milei había vetado en 2025 y el Congreso impuso por insistencia (ver «Emergencia en discapacidad»)."
+  },
+  {
+   "id": "presupuesto-2027",
+   "nombre": "Presupuesto 2027",
+   "impulsor": "gobierno",
+   "estado": "Sin votación al 20/11/2026. El 17/11/2026 LLA consiguió dictamen de mayoría en la Comisión de Presupuesto de Diputados con 27 firmas (20 de LLA y 7 de aliados, cinco de ellas con disidencias parciales); Unión por la Patria y Provincias Unidas firmaron dictámenes de minoría. La sesión está prevista para el miércoles 25/11/2026 (El Sol, Mundo Empresarial; Parlamentario dice «la próxima semana»).",
+   "votaciones": [],
+   "fuentes_estado": [
+    {
+     "medio": "Parlamentario (17/11/2026)",
+     "url": "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
+    },
+    {
+     "medio": "El Sol (17/11/2026)",
+     "url": "https://www.elsol.com.ar/el-pais/el-oficialismo-firmo-el-dictamen-de-mayoria-del-presupuesto-2027/"
+    },
+    {
+     "medio": "Mundo Empresarial (18/11/2026)",
+     "url": "https://mundoempresarial.ar/presupuesto-2027-dictamen-aprobado-y-debate-en-diputados-el-25-de-noviembre/"
+    }
+   ],
+   "nota": "Las 27 firmas coinciden en las tres fuentes; El Sol las cuenta sobre 49 integrantes de la comisión y Parlamentario y Mundo Empresarial sobre 48 presentes.",
+   "resumen_index": []
+  },
+  {
    "id": "eliminacion-paso-2027",
    "nombre": "Eliminación/suspensión de las PASO 2027 (reforma electoral)",
    "impulsor": "gobierno",
-   "estado": "Sin votación en ninguna cámara al 13/11/2026. Sigue en el Senado sin dictamen ni sesión fijada: el Gobierno postergó la reunión de Asuntos Constitucionales por falta de los 37 votos (El Liberal, 18/10/2026), el bloque PRO del Senado se opone a eliminar o suspender las PASO (La Nación, 30/10/2026) y la UCR es la principal resistencia (Perfil, 31/10/2026). El 12/11/2026 Martín Menem dijo esperar la media sanción del Senado «en las próximas dos semanas», y lo calificó de «expresión de deseo» (Infobae, 12/11/2026).",
+   "estado": "Sin votación en ninguna cámara al 20/11/2026, pero ya tiene dictamen en el Senado. El 18/11/2026 Asuntos Constitucionales firmó el dictamen: suspende las PASO para 2027 (no las elimina), elimina la veda electoral, baja el financiamiento público de campañas del 5 % al 2,5 %, hace obligatorio el debate presidencial solo en el balotaje e incorpora Ficha Limpia en forma permanente; deja afuera las adhesiones o colectoras. Firmaron 11 senadores: 6 de LLA y 2 de la UCR sin disidencias, y Espínola, Vigo y Fama en disidencia (Noticias NQN). El oficialismo lo lleva al recinto el jueves 26/11/2026 (Parlamentario, Noticias NQN). Hace falta mayoría absoluta: 37 votos.",
    "votaciones": [],
    "fuentes_estado": [
     {
@@ -804,9 +958,17 @@
     {
      "medio": "Infobae (12/11/2026)",
      "url": "https://www.infobae.com/politica/2026/11/12/martin-menem-presiona-a-bullrich-espera-que-el-senado-suspenda-las-paso-en-los-proximos-15-dias/"
+    },
+    {
+     "medio": "Parlamentario (18/11/2026)",
+     "url": "https://www.parlamentario.com/2026/11/18/reforma-electoral-el-senado-dictamino-el-proyecto-y-lo-lleva-al-recinto-el-26-de-noviembre/"
+    },
+    {
+     "medio": "Noticias NQN (18/11/2026)",
+     "url": "https://www.noticiasnqn.com.ar/noticias/2026/11/18/361425-el-senado-firmo-el-dictamen-para-suspender-las-paso-de-2027-y-eliminar-la-veda-electoral"
     }
    ],
-   "nota": "Hace falta mayoría absoluta: 37 senadores y 129 diputados. Según Parlamentario, LLA tiene 20 senadores hasta que asuma el reemplazo de Pagotto, que falleció.",
+   "nota": "Hace falta mayoría absoluta: 37 senadores y 129 diputados. Según Parlamentario, LLA tiene 20 senadores hasta que asuma el reemplazo de Pagotto, que falleció. Parlamentario (18/11) nombra 8 firmas sin disidencia y dice que faltaban firmas para llegar a las necesarias; Noticias NQN suma 11 con las 3 disidencias.",
    "resumen_index": []
   },
   {

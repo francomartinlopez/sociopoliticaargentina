@@ -1,8 +1,8 @@
 {
  "meta": {
   "titulo": "Afinidad de cada gobernador con el gobierno nacional (Javier Milei)",
-  "actualizado": "2026-11-13",
-  "unidad": "Gobernador o jefe de Gobierno en funciones al 13/11/2026.",
+  "actualizado": "2026-11-20",
+  "unidad": "Gobernador o jefe de Gobierno en funciones al 20/11/2026.",
   "regla": "Lectura propia. afin: el gobernador fue aliado electoral de La Libertad Avanza en 2025 (listas conjuntas o acuerdo explícito) o respalda en público la agenda del gobierno sin oponerse a sus leyes clave. neutral: acompaña algunas iniciativas y se opone a otras (gobernadores dialoguistas, miembros de Provincias Unidas, peronistas que negocian votos con el gobierno). opositora: confronta abiertamente con el gobierno (conducción de Fuerza Patria o kirchnerista, o gobernadores que encabezan la oposición), o sus legisladores votan en contra de todas las leyes clave.",
   "evidencia": "Hechos de 2024-2026: Pacto de Mayo (09/07/2024), alianzas de las legislativas del 26/10/2025, votos de los senadores del espacio del gobernador en el Presupuesto 2026, la reforma laboral y Propiedad Privada (de datos/afinidades/senadores.json), reuniones y acuerdos con la Jefatura de Gabinete, viajes con el Presidente, la sesión opositora contra el DNU 70/23 del 15/10/2026, declaraciones y conflictos judiciales.",
   "alianza_2025": "Con quién compitió el espacio del gobernador en las legislativas nacionales del 26/10/2025. Los nombres de lista salen del escrutinio provisorio de la DINE (datos/electoral/diputados-2025-generales.json).",
@@ -140,6 +140,15 @@
      "fuentes": [
       "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
      ]
+    },
+    {
+     "fecha": "2026-11-18",
+     "hecho": "El 17/11 el diputado Sebastián Nóblega (Elijo Catamarca) firmó con disidencias el dictamen de mayoría del Presupuesto 2027. El 18/11, según Perfil, los tres diputados que responden a Jalil no dieron quórum a la sesión por la ley Malvinas: Nóblega objetó que se mezcle Malvinas con reformas de defensa, seguridad e inteligencia.",
+     "fuentes": [
+      "https://perfil.com/politica/la-pelea-por-el-consejo-de-la-magistratura-biocombustibles-y-quejas-de-los-aliados-por-que-se-cayo-la-sesion-de-la-ley-malvinas-aEdaW8m56MUP",
+      "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/",
+      "https://www.perfil.com/noticias/amp/politica/discapacidad-rutas-y-universidades-el-gobierno-cedio-ante-sus-aliados-para-conseguir-dictamen-del-presupuesto-2027-avmeu3P1XoeP.phtml"
+     ]
     }
    ],
    "alianza_2025": "Fuerza Patria (lista del PJ provincial), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -148,9 +157,9 @@
     "https://www.elancasti.com.ar/edicion-impresa/quintela-pidio-la-renuncia-todos-n598387"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-12",
-    "hecho": "Según el relevamiento de El Cronista sobre la suspensión de las PASO, está entre los nueve gobernadores que apoyan en público eliminarlas; la cuenta oficial llega justo a los 37 votos en el Senado.",
-    "fuente": "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
+    "fecha": "2026-11-18",
+    "hecho": "El 17/11 el diputado Sebastián Nóblega (Elijo Catamarca) firmó con disidencias el dictamen de mayoría del Presupuesto 2027. El 18/11, según Perfil, los tres diputados que responden a Jalil no dieron quórum a la sesión por la ley Malvinas: Nóblega objetó que se mezcle Malvinas con reformas de defensa, seguridad e inteligencia.",
+    "fuente": "https://perfil.com/politica/la-pelea-por-el-consejo-de-la-magistratura-biocombustibles-y-quejas-de-los-aliados-por-que-se-cayo-la-sesion-de-la-ley-malvinas-aEdaW8m56MUP"
    }
   },
   "CHACO": {
@@ -252,6 +261,15 @@
       "https://www.cronista.com/economia-politica/presupuesto-2027-el-gobierno-acordo-con-el-pro-los-cambios-y-pone-fecha-para-el-dictamen/",
       "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
      ]
+    },
+    {
+     "fecha": "2026-11-17",
+     "hecho": "Participó de la reunión virtual de la Mesa Ejecutiva del PRO, encabezada por Mauricio Macri, que resolvió acompañar la suspensión de las PASO y la designación de los parlamentarios del Mercosur por Diputados, y pidió aprobar Ficha Limpia. El mismo día los diputados del PRO firmaron con disidencias parciales el dictamen del Presupuesto 2027.",
+     "fuentes": [
+      "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU",
+      "https://www.iprofesional.com/politica/469347-macri-confirmo-que-el-pro-apoyara-la-suspension-de-las-paso",
+      "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
+     ]
     }
    ],
    "alianza_2025": "Despierta Chubut (Provincias Unidas), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -260,9 +278,9 @@
     "https://www.ambito.com/a-un-ano-su-lanzamiento-que-queda-provincias-unidas-el-frente-los-gobernadores-que-desafio-javier-milei-n6305005/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-12",
-    "hecho": "El jefe del bloque PRO de Diputados, Cristian Ritondo, dijo que el bloque acompañará la reforma política, pero que su postura dependerá de lo que definan los tres gobernadores del PRO (Jorge Macri, Frigerio y Torres). El Cronista lo cuenta entre los gobernadores que apoyan en público eliminar las PASO.",
-    "fuente": "https://www.cronista.com/economia-politica/presupuesto-2027-el-gobierno-acordo-con-el-pro-los-cambios-y-pone-fecha-para-el-dictamen/"
+    "fecha": "2026-11-17",
+    "hecho": "Participó de la reunión virtual de la Mesa Ejecutiva del PRO, encabezada por Mauricio Macri, que resolvió acompañar la suspensión de las PASO y la designación de los parlamentarios del Mercosur por Diputados, y pidió aprobar Ficha Limpia. El mismo día los diputados del PRO firmaron con disidencias parciales el dictamen del Presupuesto 2027.",
+    "fuente": "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU"
    }
   },
   "CIUDAD AUTONOMA DE BUENOS AIRES": {
@@ -310,6 +328,15 @@
       "https://www.perfil.com/politica/la-libertad-avanza-logro-negociar-y-avanzar-en-un-acuerdo-politico-con-el-pro-para-conseguir-apoyo-al-presupuesto-2027-en-el-congreso-aB2YL0o24Z4Z",
       "https://www.infobae.com/politica/2026/11/13/hay-que-acelerar-el-gobierno-presiona-a-los-gobernadores-para-suspender-las-paso-y-define-el-calendario-electoral/"
      ]
+    },
+    {
+     "fecha": "2026-11-17",
+     "hecho": "Participó de la reunión virtual de la Mesa Ejecutiva del PRO, encabezada por Mauricio Macri, que resolvió acompañar la suspensión de las PASO y la designación de los parlamentarios del Mercosur por Diputados, y pidió aprobar Ficha Limpia. El mismo día los diputados del PRO firmaron con disidencias parciales el dictamen del Presupuesto 2027.",
+     "fuentes": [
+      "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU",
+      "https://www.iprofesional.com/politica/469347-macri-confirmo-que-el-pro-apoyara-la-suspension-de-las-paso",
+      "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
+     ]
     }
    ],
    "alianza_2025": "Con La Libertad Avanza (lista conjunta LLA–PRO), ganadora en la Ciudad.",
@@ -318,9 +345,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-12",
-    "hecho": "El jefe del bloque PRO de Diputados, Cristian Ritondo, dijo que el bloque acompañará la reforma política, pero que su postura dependerá de lo que definan los tres gobernadores del PRO (Jorge Macri, Frigerio y Torres). El principio de acuerdo PRO–LLA por el Presupuesto 2027 incluye regularizar la coparticipación de la Ciudad y autorizarle un crédito de la CAF; según Infobae, Jorge Macri evalúa votar junto con la elección presidencial.",
-    "fuente": "https://www.cronista.com/economia-politica/presupuesto-2027-el-gobierno-acordo-con-el-pro-los-cambios-y-pone-fecha-para-el-dictamen/"
+    "fecha": "2026-11-17",
+    "hecho": "Participó de la reunión virtual de la Mesa Ejecutiva del PRO, encabezada por Mauricio Macri, que resolvió acompañar la suspensión de las PASO y la designación de los parlamentarios del Mercosur por Diputados, y pidió aprobar Ficha Limpia. El mismo día los diputados del PRO firmaron con disidencias parciales el dictamen del Presupuesto 2027.",
+    "fuente": "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU"
    }
   },
   "CORDOBA": {
@@ -366,6 +393,17 @@
      "fuentes": [
       "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
      ]
+    },
+    {
+     "fecha": "2026-11-18",
+     "hecho": "Sus diputados de Provincias Unidas entraron al recinto pero no se sentaron y dejaron sin quórum (126 de 129) la sesión del oficialismo por la ley Malvinas y la reforma del Banco Central, en reclamo por la banca del Consejo de la Magistratura, la ley de biocombustibles y el Presupuesto 2027. Un día antes, Provincias Unidas no había firmado el dictamen del Presupuesto. En el Senado, Alejandra Vigo firmó el dictamen de suspensión de las PASO en disidencia: apoya suspenderlas pero llamó al proyecto «una pésima ley por todo lo que han tratado de incluir».",
+     "fuentes": [
+      "https://perfil.com/cordoba/llaryora-y-pullaro-dejaron-al-gobierno-sin-quorum-en-diputados-y-endurecieron-sus-reclamos-asstd5X43x3c",
+      "https://www.contextotucuman.com/nota/428774/diputados-el-oficialismo-no-consiguio-quorum-y-se-cayo-la-sesion-por-la-ley-malvinas-y-la-reforma-del-banco-central.html",
+      "https://perfil.com/politica/la-pelea-por-el-consejo-de-la-magistratura-biocombustibles-y-quejas-de-los-aliados-por-que-se-cayo-la-sesion-de-la-ley-malvinas-aEdaW8m56MUP",
+      "https://www.parlamentario.com/2026/11/17/se-dilata-la-firma-del-dictamen-de-la-reforma-electoral-en-el-senado/",
+      "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD"
+     ]
     }
    ],
    "alianza_2025": "Provincias Unidas, en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -374,9 +412,9 @@
     "https://www.ambito.com/a-un-ano-su-lanzamiento-que-queda-provincias-unidas-el-frente-los-gobernadores-que-desafio-javier-milei-n6305005/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-12",
-    "hecho": "Según el relevamiento de El Cronista sobre la suspensión de las PASO, está entre los gobernadores «dispuestos a acompañar»; la cuenta oficial llega justo a los 37 votos en el Senado.",
-    "fuente": "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
+    "fecha": "2026-11-18",
+    "hecho": "Sus diputados de Provincias Unidas entraron al recinto pero no se sentaron y dejaron sin quórum (126 de 129) la sesión del oficialismo por la ley Malvinas y la reforma del Banco Central, en reclamo por la banca del Consejo de la Magistratura, la ley de biocombustibles y el Presupuesto 2027. Un día antes, Provincias Unidas no había firmado el dictamen del Presupuesto. En el Senado, Alejandra Vigo firmó el dictamen de suspensión de las PASO en disidencia: apoya suspenderlas pero llamó al proyecto «una pésima ley por todo lo que han tratado de incluir».",
+    "fuente": "https://perfil.com/cordoba/llaryora-y-pullaro-dejaron-al-gobierno-sin-quorum-en-diputados-y-endurecieron-sus-reclamos-asstd5X43x3c"
    }
   },
   "CORRIENTES": {
@@ -417,6 +455,14 @@
      "fuentes": [
       "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
      ]
+    },
+    {
+     "fecha": "2026-11-18",
+     "hecho": "El senador Eduardo Vischi, que había conversado con Valdés y con Cornejo, firmó el dictamen de suspensión de las PASO; Carlos «Camau» Espínola firmó en disidencia simple.",
+     "fuentes": [
+      "https://diariopanorama.com/noticia/573444/gobierno-logro-dictamen-para-suspender-paso-2027-senado-debatira-reforma-electoral-proximo-jueves",
+      "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD"
+     ]
     }
    ],
    "alianza_2025": "Vamos Corrientes (Provincias Unidas), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -425,9 +471,9 @@
     "https://www.ambito.com/gustavo-valdes-a5127194"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-12",
-    "hecho": "Según el relevamiento de El Cronista sobre la suspensión de las PASO, está entre los nueve gobernadores que apoyan en público eliminarlas; la cuenta oficial llega justo a los 37 votos en el Senado.",
-    "fuente": "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
+    "fecha": "2026-11-18",
+    "hecho": "El senador Eduardo Vischi, que había conversado con Valdés y con Cornejo, firmó el dictamen de suspensión de las PASO; Carlos «Camau» Espínola firmó en disidencia simple.",
+    "fuente": "https://diariopanorama.com/noticia/573444/gobierno-logro-dictamen-para-suspender-paso-2027-senado-debatira-reforma-electoral-proximo-jueves"
    }
   },
   "ENTRE RIOS": {
@@ -467,6 +513,15 @@
       "https://www.parlamentario.com/2026/11/12/los-aliados-le-piden-cambios-al-gobierno-por-la-ley-malvinas-y-ratificaron-el-cronograma-del-presupuesto-2027/",
       "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
      ]
+    },
+    {
+     "fecha": "2026-11-17",
+     "hecho": "Participó de la reunión virtual de la Mesa Ejecutiva del PRO, encabezada por Mauricio Macri, que resolvió acompañar la suspensión de las PASO y la designación de los parlamentarios del Mercosur por Diputados, y pidió aprobar Ficha Limpia. El mismo día los diputados del PRO firmaron con disidencias parciales el dictamen del Presupuesto 2027.",
+     "fuentes": [
+      "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU",
+      "https://www.iprofesional.com/politica/469347-macri-confirmo-que-el-pro-apoyara-la-suspension-de-las-paso",
+      "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
+     ]
     }
    ],
    "alianza_2025": "Con La Libertad Avanza («Alianza La Libertad Avanza»), ganadora en la provincia.",
@@ -475,9 +530,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-12",
-    "hecho": "El jefe del bloque PRO de Diputados, Cristian Ritondo, dijo que el bloque acompañará la reforma política, pero que su postura dependerá de lo que definan los tres gobernadores del PRO (Jorge Macri, Frigerio y Torres). El principio de acuerdo PRO–LLA por el Presupuesto 2027 incluye bajar el IVA del huevo del 21 % al 10,5 %, un pedido impulsado por Frigerio. El Cronista también lo cuenta entre los gobernadores que apoyan eliminar las PASO.",
-    "fuente": "https://www.cronista.com/economia-politica/presupuesto-2027-el-gobierno-acordo-con-el-pro-los-cambios-y-pone-fecha-para-el-dictamen/"
+    "fecha": "2026-11-17",
+    "hecho": "Participó de la reunión virtual de la Mesa Ejecutiva del PRO, encabezada por Mauricio Macri, que resolvió acompañar la suspensión de las PASO y la designación de los parlamentarios del Mercosur por Diputados, y pidió aprobar Ficha Limpia. El mismo día los diputados del PRO firmaron con disidencias parciales el dictamen del Presupuesto 2027.",
+    "fuente": "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU"
    }
   },
   "FORMOSA": {
@@ -746,6 +801,16 @@
       "https://www.losandes.com.ar/politica/se-acerca-el-fin-del-periodo-ordinario-del-senado-y-el-gobierno-no-logra-avanzar-la-eliminacion-las-paso-n6012608",
       "https://www.memo.com.ar/opinion/abrelatas-analisis-escenario-electoral-cornejo-petri-karina-pullaro/"
      ]
+    },
+    {
+     "fecha": "2026-11-18",
+     "hecho": "El senador Rodolfo Suárez firmó el dictamen de suspensión de las PASO, después de que LLA retirara las listas colectoras; según El Ancasti (14/11), su voto y el de Mariana Juri dependían de un acuerdo con Cornejo. El dictamen del Presupuesto 2027 (17/11) exime de impuestos a la Sociedad de Transporte de Mendoza.",
+     "fuentes": [
+      "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD",
+      "https://diariopanorama.com/noticia/573444/gobierno-logro-dictamen-para-suspender-paso-2027-senado-debatira-reforma-electoral-proximo-jueves",
+      "https://www.elancasti.com.ar/politica-y-economia/milei-suma-apoyo-suspender-las-paso-n626070",
+      "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
+     ]
     }
    ],
    "alianza_2025": "Con La Libertad Avanza (frente La Libertad Avanza–Cambia Mendoza), ganador en la provincia.",
@@ -754,9 +819,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-02",
-    "hecho": "Mendoza no definió el voto de sus senadores sobre la suspensión de las PASO y Cornejo busca garantías sobre la candidatura de Luis Petri; el 29/10, en Rosario, dijo que «peor es elegir mal» al hablar del costo de las elecciones.",
-    "fuente": "https://www.losandes.com.ar/politica/se-acerca-el-fin-del-periodo-ordinario-del-senado-y-el-gobierno-no-logra-avanzar-la-eliminacion-las-paso-n6012608"
+    "fecha": "2026-11-18",
+    "hecho": "El senador Rodolfo Suárez firmó el dictamen de suspensión de las PASO, después de que LLA retirara las listas colectoras; según El Ancasti (14/11), su voto y el de Mariana Juri dependían de un acuerdo con Cornejo. El dictamen del Presupuesto 2027 (17/11) exime de impuestos a la Sociedad de Transporte de Mendoza.",
+    "fuente": "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD"
    }
   },
   "MISIONES": {
@@ -976,6 +1041,15 @@
       "https://www.losandes.com.ar/politica/se-acerca-el-fin-del-periodo-ordinario-del-senado-y-el-gobierno-no-logra-avanzar-la-eliminacion-las-paso-n6012608",
       "https://www.filo.news/noticia/2026/11/01/el-gobierno-busca-votos-para-suspender-las-paso-de-2027-y-enfrenta-resistencias-en-el-senado"
      ]
+    },
+    {
+     "fecha": "2026-11-16",
+     "hecho": "Firmó el Decreto 762, que convoca a elecciones provinciales el 16/05/2027, separadas de la nacional y sin PASO. El 14/11, El Ancasti lo ubicó entre los gobernadores que respaldan suspender las PASO nacionales.",
+     "fuentes": [
+      "https://www.todojujuy.com/salta-confirmo-la-fecha-las-elecciones-2027-votaran-el-16-mayo-n298922",
+      "https://www.noticiasnqn.com.ar/noticias/2026/11/17/361131-elecciones-2027-salta-definio-su-fecha-y-ya-son-cuatro-las-provincias-con-calendario-confirmado",
+      "https://www.elancasti.com.ar/politica-y-economia/milei-suma-apoyo-suspender-las-paso-n626070"
+     ]
     }
    ],
    "alianza_2025": "Primero los Salteños (lista provincial propia), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -984,9 +1058,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-02",
-    "hecho": "Condiciona su apoyo a la suspensión de las PASO al Presupuesto 2027 y a la licitación del Belgrano Cargas.",
-    "fuente": "https://www.losandes.com.ar/politica/se-acerca-el-fin-del-periodo-ordinario-del-senado-y-el-gobierno-no-logra-avanzar-la-eliminacion-las-paso-n6012608"
+    "fecha": "2026-11-16",
+    "hecho": "Firmó el Decreto 762, que convoca a elecciones provinciales el 16/05/2027, separadas de la nacional y sin PASO. El 14/11, El Ancasti lo ubicó entre los gobernadores que respaldan suspender las PASO nacionales.",
+    "fuente": "https://www.todojujuy.com/salta-confirmo-la-fecha-las-elecciones-2027-votaran-el-16-mayo-n298922"
    }
   },
   "SAN JUAN": {
@@ -1032,6 +1106,14 @@
      "fuentes": [
       "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
      ]
+    },
+    {
+     "fecha": "2026-11-17",
+     "hecho": "La diputada Nancy Picón Martínez (Producción y Trabajo) firmó sin disidencias el dictamen de mayoría del Presupuesto 2027.",
+     "fuentes": [
+      "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/",
+      "https://www.perfil.com/noticias/amp/politica/discapacidad-rutas-y-universidades-el-gobierno-cedio-ante-sus-aliados-para-conseguir-dictamen-del-presupuesto-2027-avmeu3P1XoeP.phtml"
+     ]
     }
    ],
    "alianza_2025": "Por San Juan (lista provincial propia), en competencia con La Libertad Avanza; cada uno obtuvo un diputado.",
@@ -1040,9 +1122,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-12",
-    "hecho": "Según el relevamiento de El Cronista sobre la suspensión de las PASO, está entre los nueve gobernadores que apoyan en público eliminarlas; la cuenta oficial llega justo a los 37 votos en el Senado.",
-    "fuente": "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
+    "fecha": "2026-11-17",
+    "hecho": "La diputada Nancy Picón Martínez (Producción y Trabajo) firmó sin disidencias el dictamen de mayoría del Presupuesto 2027.",
+    "fuente": "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
    }
   },
   "SAN LUIS": {
@@ -1202,6 +1284,16 @@
      "fuentes": [
       "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
      ]
+    },
+    {
+     "fecha": "2026-11-18",
+     "hecho": "Sus diputados de Provincias Unidas entraron al recinto pero no se sentaron y dejaron sin quórum (126 de 129) la sesión del oficialismo por la ley Malvinas y la reforma del Banco Central, en reclamo por la banca del Consejo de la Magistratura, la ley de biocombustibles y el Presupuesto 2027. Un día antes, Provincias Unidas no había firmado el dictamen del Presupuesto. Gisela Scaglia: «No dimos quórum porque también marcamos límites al gobierno cuando tocan intereses de nuestras provincias».",
+     "fuentes": [
+      "https://www.ellitoral.com/politica/provinciasunidas-leydebiocombustibles-giselascaglia-quorum-santafe-biocombustibles_0_HTFjVxey0K.html",
+      "https://perfil.com/cordoba/llaryora-y-pullaro-dejaron-al-gobierno-sin-quorum-en-diputados-y-endurecieron-sus-reclamos-asstd5X43x3c",
+      "https://www.contextotucuman.com/nota/428774/diputados-el-oficialismo-no-consiguio-quorum-y-se-cayo-la-sesion-por-la-ley-malvinas-y-la-reforma-del-banco-central.html",
+      "https://perfil.com/politica/la-pelea-por-el-consejo-de-la-magistratura-biocombustibles-y-quejas-de-los-aliados-por-que-se-cayo-la-sesion-de-la-ley-malvinas-aEdaW8m56MUP"
+     ]
     }
    ],
    "alianza_2025": "Provincias Unidas, en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -1210,9 +1302,9 @@
     "https://www.ambito.com/a-un-ano-su-lanzamiento-que-queda-provincias-unidas-el-frente-los-gobernadores-que-desafio-javier-milei-n6305005/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-12",
-    "hecho": "Según el relevamiento de El Cronista sobre la suspensión de las PASO, está entre los nueve gobernadores que apoyan en público eliminarlas; la cuenta oficial llega justo a los 37 votos en el Senado.",
-    "fuente": "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
+    "fecha": "2026-11-18",
+    "hecho": "Sus diputados de Provincias Unidas entraron al recinto pero no se sentaron y dejaron sin quórum (126 de 129) la sesión del oficialismo por la ley Malvinas y la reforma del Banco Central, en reclamo por la banca del Consejo de la Magistratura, la ley de biocombustibles y el Presupuesto 2027. Un día antes, Provincias Unidas no había firmado el dictamen del Presupuesto. Gisela Scaglia: «No dimos quórum porque también marcamos límites al gobierno cuando tocan intereses de nuestras provincias».",
+    "fuente": "https://www.ellitoral.com/politica/provinciasunidas-leydebiocombustibles-giselascaglia-quorum-santafe-biocombustibles_0_HTFjVxey0K.html"
    }
   },
   "SANTIAGO DEL ESTERO": {
@@ -1373,6 +1465,16 @@
       "https://www.losandes.com.ar/politica/se-acerca-el-fin-del-periodo-ordinario-del-senado-y-el-gobierno-no-logra-avanzar-la-eliminacion-las-paso-n6012608",
       "https://www.filo.news/noticia/2026/11/01/el-gobierno-busca-votos-para-suspender-las-paso-de-2027-y-enfrenta-resistencias-en-el-senado"
      ]
+    },
+    {
+     "fecha": "2026-11-17",
+     "hecho": "La diputada Elia Fernández (Independencia) firmó con disidencias el dictamen de mayoría del Presupuesto 2027. Sobre las PASO, El Ancasti (14/11) y La Política Online (12/11) lo siguen ubicando en contra de suspenderlas; la Casa Rosada busca los votos de las senadoras Ávila y Mendoza.",
+     "fuentes": [
+      "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/",
+      "https://www.perfil.com/noticias/amp/politica/discapacidad-rutas-y-universidades-el-gobierno-cedio-ante-sus-aliados-para-conseguir-dictamen-del-presupuesto-2027-avmeu3P1XoeP.phtml",
+      "https://www.elancasti.com.ar/politica-y-economia/milei-suma-apoyo-suspender-las-paso-n626070",
+      "https://www.lapoliticaonline.com/congreso/los-senadores-de-jaldo-jalil-y-saenz-todavia-no-definieron-como-votarian-el-proyecto-de-suspension-de-las-paso/"
+     ]
     }
    ],
    "alianza_2025": "Frente Tucumán Primero (PJ), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -1381,9 +1483,9 @@
     "https://eleconomista.com.ar/politica/milei-aterriza-tucuman-modo-campana-jaldo-como-aliado-circunstancial-n93463/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-02",
-    "hecho": "Sigue rechazando la suspensión de las PASO, lo que aleja los votos de las senadoras Beatriz Ávila y Sandra Mendoza.",
-    "fuente": "https://www.losandes.com.ar/politica/se-acerca-el-fin-del-periodo-ordinario-del-senado-y-el-gobierno-no-logra-avanzar-la-eliminacion-las-paso-n6012608"
+    "fecha": "2026-11-17",
+    "hecho": "La diputada Elia Fernández (Independencia) firmó con disidencias el dictamen de mayoría del Presupuesto 2027. Sobre las PASO, El Ancasti (14/11) y La Política Online (12/11) lo siguen ubicando en contra de suspenderlas; la Casa Rosada busca los votos de las senadoras Ávila y Mendoza.",
+    "fuente": "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
    }
   }
  }

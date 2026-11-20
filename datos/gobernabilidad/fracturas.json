@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Gobernabilidad: fracturas y tensiones en la coalición de gobierno",
-  "actualizado": "2026-11-13",
+  "actualizado": "2026-11-20",
   "periodo": "desde el 10/12/2023",
   "aviso": "Los hechos llevan fuente. 'estado', 'gravedad_sugerida' y 'estado_sugerido' son lectura propia y se indican como tal.",
   "criterio_gravedad": {
@@ -489,7 +489,7 @@
    ],
    "tipo": "aliados",
    "que_paso": "El PRO no firmó el dictamen del Presupuesto 2027 que el oficialismo esperaba cerrar el 28/10: Ritondo había enviado a Martín Menem siete pedidos de cambios (combustibles, concesiones viales, coparticipación y deuda con la Ciudad, entre otros). En el Senado, el jefe del bloque PRO, Martín Goerling, se opone a eliminar o suspender las PASO, y Mauricio Macri consideró estancadas las negociaciones electorales con LLA (29/10).",
-   "estado": "abierta (principio de acuerdo el 12/11: el Gobierno aceptó incluir los pedidos del PRO; firma del dictamen prevista para el 17/11 y Ritondo condiciona el acuerdo a que haya partidas para Discapacidad)",
+   "estado": "cerrada (acuerdo: el 17/11 los diputados del PRO De Andreis y Fernández Molero firmaron el dictamen de mayoría del Presupuesto 2027, con disidencias parciales, y la Mesa Ejecutiva del PRO, con Macri y sus tres gobernadores, resolvió acompañar la suspensión de las PASO a cambio de aprobar Ficha Limpia; la sesión del Presupuesto está prevista para el 25/11)",
    "gravedad_sugerida": 2,
    "criterio": "Condiciona una ley clave (dictamen postergado) sin ruptura de bloque ni voto en contra.",
    "fuentes": [
@@ -497,7 +497,11 @@
     "https://www.cronista.com/economia-politica/presupuesto-2027-el-pro-demora-el-dictamen-y-presiona-por-fondos-para-caba-e-impuesto-a-los-combustibles/",
     "https://www.diariopopular.com.ar/policiales/el-gobierno-postergo-el-dictamen-del-presupuesto-2027-falta-acuerdos-n926678",
     "https://www.cronista.com/economia-politica/presupuesto-2027-el-gobierno-acordo-con-el-pro-los-cambios-y-pone-fecha-para-el-dictamen/",
-    "https://www.perfil.com/politica/la-libertad-avanza-logro-negociar-y-avanzar-en-un-acuerdo-politico-con-el-pro-para-conseguir-apoyo-al-presupuesto-2027-en-el-congreso-aB2YL0o24Z4Z"
+    "https://www.perfil.com/politica/la-libertad-avanza-logro-negociar-y-avanzar-en-un-acuerdo-politico-con-el-pro-para-conseguir-apoyo-al-presupuesto-2027-en-el-congreso-aB2YL0o24Z4Z",
+    "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/",
+    "https://www.perfil.com/noticias/amp/politica/discapacidad-rutas-y-universidades-el-gobierno-cedio-ante-sus-aliados-para-conseguir-dictamen-del-presupuesto-2027-avmeu3P1XoeP.phtml",
+    "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU",
+    "https://www.iprofesional.com/politica/469347-macri-confirmo-que-el-pro-apoyara-la-suspension-de-las-paso"
    ]
   },
   {
@@ -530,7 +534,7 @@
    ],
    "tipo": "aliados",
    "que_paso": "A menos de un mes del cierre de las sesiones ordinarias (30/11), la suspensión de las PASO 2027 sigue trabada en el Senado: LLA tiene 21 bancas y necesita 37 votos; según Los Andes habría acercado 11 de los 16 que le faltan, sin convertirlos en votos. Se oponen los radicales Abad, Kroneberger y Fama; los tres senadores del PRO tienen reparos; Jaldo rechaza la suspensión; Mendoza no definió su voto y Cornejo busca garantías sobre la candidatura de Luis Petri (el 29/10 dijo que «peor es elegir mal»); Sáenz y Passalacqua condicionan su apoyo a obras y decisiones económicas.",
-   "estado": "abierta (la Comisión de Asuntos Constitucionales fue convocada para el 17/11; el oficialismo apunta a sesionar el 26/11, sin los 37 votos asegurados)",
+   "estado": "abierta (el 17/11 la comisión pasó a cuarto intermedio sin firmas; el 18/11 hubo dictamen con 11 firmas, tres de ellas en disidencia (Fama, parcial; Espínola y Vigo, simple), después de que el oficialismo retirara las listas colectoras, que resistían el PRO y parte de la UCR. El 17/11 el PRO resolvió acompañar la suspensión. Sesión prevista para el 26/11; hacen falta 37 votos y al corte no estaban confirmados)",
    "gravedad_sugerida": 2,
    "criterio": "Traba una ley prioritaria por la resistencia de aliados (UCR, PRO y gobernadores), sin ruptura de bloque.",
    "fuentes": [
@@ -538,7 +542,11 @@
     "https://www.losandes.com.ar/politica/se-acerca-el-fin-del-periodo-ordinario-del-senado-y-el-gobierno-no-logra-avanzar-la-eliminacion-las-paso-n6012608",
     "https://www.memo.com.ar/opinion/abrelatas-analisis-escenario-electoral-cornejo-petri-karina-pullaro/",
     "https://www.lagaceta.com.ar/nota/1162394/politica/senado-puso-fecha-al-debate-suspension-paso-medio-disputa-entre-menem-bullrich.html",
-    "https://www.0264noticias.com.ar/noticias/2026/11/12/117044-suspension-de-las-paso-el-gobierno-nacional-destrabo-las-negociaciones-con-los-aliados-y-convoco-a-la-comision-del-senado"
+    "https://www.0264noticias.com.ar/noticias/2026/11/12/117044-suspension-de-las-paso-el-gobierno-nacional-destrabo-las-negociaciones-con-los-aliados-y-convoco-a-la-comision-del-senado",
+    "https://www.parlamentario.com/2026/11/17/se-dilata-la-firma-del-dictamen-de-la-reforma-electoral-en-el-senado/",
+    "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD",
+    "https://diariopanorama.com/noticia/573444/gobierno-logro-dictamen-para-suspender-paso-2027-senado-debatira-reforma-electoral-proximo-jueves",
+    "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU"
    ]
   },
   {
@@ -552,7 +560,7 @@
    ],
    "tipo": "aliados",
    "que_paso": "El Presupuesto 2027 sigue sin dictamen en Diputados. Además de los pedidos del PRO, la UCR reclama más fondos para universidades y discapacidad y mantener la actualización automática de la AUH; Provincias Unidas cuestiona el aumento de los subsidios al transporte del AMBA, y los bloques provinciales piden fondos para las cajas previsionales no transferidas. Una fuente oficial describió la discusión como «en un limbo» y sostuvo que la meta fiscal es innegociable para el Presidente. El dictamen pasó a noviembre (se mencionan el 11 o el 17/11) y la sesión prevista para el 18/11 podría correrse al 25/11.",
-   "estado": "abierta (dictamen previsto para el 17/11 y sesión para el 25/11; la UCR sigue reclamando más fondos para universidades)",
+   "estado": "abierta (el 17/11 hubo dictamen de mayoría con 27 firmas: 20 de LLA y 7 aliados, cinco con disidencias parciales; la UCR firmó sin disidencias aunque el monto para universidades quedó en $7,3 billones. Provincias Unidas no firmó y el 18/11 dejó sin quórum otra sesión, ver 2026-11-18. Sesión prevista para el 25/11)",
    "gravedad_sugerida": 2,
    "criterio": "Condiciona una ley clave (dictamen postergado) por reclamos de varios aliados, sin ruptura de bloque ni voto en contra.",
    "fuentes": [
@@ -561,7 +569,9 @@
     "https://www.ellitoral.com/politica/presupuesto2027-camaradediputados-negociaciones-tratamiento_0_AB2zQAYFNm.html",
     "https://www.letrap.com.ar/congreso/presupuesto-2027-el-pro-y-el-radicalismo-rechazan-un-ajuste-milei-y-se-demora-el-acuerdo-n5427738",
     "https://www.parlamentario.com/2026/11/12/los-aliados-le-piden-cambios-al-gobierno-por-la-ley-malvinas-y-ratificaron-el-cronograma-del-presupuesto-2027/",
-    "https://www.perfil.com/politica/la-libertad-avanza-logro-negociar-y-avanzar-en-un-acuerdo-politico-con-el-pro-para-conseguir-apoyo-al-presupuesto-2027-en-el-congreso-aB2YL0o24Z4Z"
+    "https://www.perfil.com/politica/la-libertad-avanza-logro-negociar-y-avanzar-en-un-acuerdo-politico-con-el-pro-para-conseguir-apoyo-al-presupuesto-2027-en-el-congreso-aB2YL0o24Z4Z",
+    "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/",
+    "https://www.perfil.com/noticias/amp/politica/discapacidad-rutas-y-universidades-el-gobierno-cedio-ante-sus-aliados-para-conseguir-dictamen-del-presupuesto-2027-avmeu3P1XoeP.phtml"
    ]
   },
   {
@@ -573,15 +583,39 @@
    ],
    "tipo": "partido",
    "que_paso": "Milei compartió en sus historias de Instagram la frase «Hay gente dispuesta a hundir el barco cuando se da cuenta que no podrá ser el capitán», que fuentes oficiales y la prensa leyeron como un mensaje a Bullrich. La senadora venía marcando diferencias con la Casa Rosada (la declaración jurada de Adorni y la estrategia con las leyes de Discapacidad, Tierras y Presupuesto) y difundió una foto con unos 15 dirigentes de su corriente; se suspendió la última reunión de la mesa política. Según Los Andes (que cita a Clarín), el sector de Karina Milei habló de sacarla de la jefatura del bloque y su entorno respondió que no se sintió aludida. Al mismo tiempo, Martín Menem le trasladó a Bullrich parte de la responsabilidad por la demora en suspender las PASO; ella sostiene que el Gobierno todavía no tiene los votos.",
-   "estado": "abierta",
+   "estado": "abierta (Bullrich volvió a la mesa política de Karina Milei el 17/11, la primera en tres semanas, y el 18/11 firmó el dictamen de la reforma electoral; el 15/11 Gerardo Milman, de su entorno, calificó de inconstitucionales las colectoras para senadores, que luego se retiraron del proyecto)",
    "gravedad_sugerida": 2,
    "criterio": "Choque público entre el Presidente y la jefa del bloque oficialista del Senado, que afecta la conducción de un bloque legislativo en plena negociación de leyes clave, sin ruptura formal del bloque.",
    "fuentes": [
     "https://www.losandes.com.ar/politica/el-mensaje-sugestivo-milei-que-reavivo-la-interna-bullrich-gente-dispuesta-hundir-el-barco-n6013925",
     "https://dib.com.ar/politica/milei-vs-bullrich-hay-gente-que-esta-dispuesta-hundir-el-barco-n57254",
     "https://www.lagaceta.com.ar/nota/1162394/politica/senado-puso-fecha-al-debate-suspension-paso-medio-disputa-entre-menem-bullrich.html",
-    "https://infogoya.com/senado-el-gobierno-presiona-a-bullrich-para-suspender-las-paso-pero-dudan-de-que-esten-los-votos-necesarios/"
+    "https://infogoya.com/senado-el-gobierno-presiona-a-bullrich-para-suspender-las-paso-pero-dudan-de-que-esten-los-votos-necesarios/",
+    "https://perfil.com/politica/tension-en-el-gobierno-por-las-paso-bullrich-vuelve-a-la-mesa-politica-de-karina-milei-pero-rechaza-las-colectoras-a3Pvj4p5Vxpz",
+    "https://www.diariopanorama.com/noticia/573258/con-patricia-bullrich-presente-karina-milei-reune-mesa-politica-medio-diferencias-internas",
+    "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD"
    ]
+  },
+  {
+   "fecha": "2026-11-18",
+   "actores": [
+    "Provincias Unidas (Gisela Scaglia; diputados de Llaryora y Pullaro)",
+    "MID (Zago, Falcone)",
+    "Diputados de Catamarca (Raúl Jalil)",
+    "La Libertad Avanza (Martín Menem)"
+   ],
+   "tipo": "gobernadores",
+   "que_paso": "Se cayó por falta de quórum la sesión especial de Diputados convocada por el oficialismo para tratar la ley Malvinas y la reforma de la Carta Orgánica del Banco Central: hubo 126 presentes y hacían falta 129. Los diputados de Provincias Unidas que responden a Llaryora y Pullaro entraron al recinto pero no se sentaron; tampoco dieron quórum el MID y, según Perfil, los diputados catamarqueños de Jalil. Provincias Unidas lo atribuyó a la disputa por la cuarta banca de Diputados en el Consejo de la Magistratura (reclama el lugar para Juan Brügge frente a un acuerdo LLA–PRO), al freno de la ley de biocombustibles y a reclamos no atendidos en el Presupuesto 2027. Scaglia: «No dimos quórum porque también marcamos límites al gobierno cuando tocan intereses de nuestras provincias».",
+   "estado": "abierta",
+   "gravedad_sugerida": 2,
+   "criterio": "Bloques de gobernadores que suelen acompañar dejan sin quórum una sesión pedida por el oficialismo, con impacto legislativo concreto, sin ruptura formal.",
+   "fuentes": [
+    "https://www.contextotucuman.com/nota/428774/diputados-el-oficialismo-no-consiguio-quorum-y-se-cayo-la-sesion-por-la-ley-malvinas-y-la-reforma-del-banco-central.html",
+    "https://perfil.com/cordoba/llaryora-y-pullaro-dejaron-al-gobierno-sin-quorum-en-diputados-y-endurecieron-sus-reclamos-asstd5X43x3c",
+    "https://perfil.com/politica/la-pelea-por-el-consejo-de-la-magistratura-biocombustibles-y-quejas-de-los-aliados-por-que-se-cayo-la-sesion-de-la-ley-malvinas-aEdaW8m56MUP",
+    "https://www.ellitoral.com/politica/provinciasunidas-leydebiocombustibles-giselascaglia-quorum-santafe-biocombustibles_0_HTFjVxey0K.html"
+   ],
+   "nota": "La ausencia de los diputados de Catamarca sale solo de Perfil (18/11). La frase «Que sepan que no tienen el quórum sin nosotros» la atribuye Perfil Córdoba a un dirigente sin nombre y no se usa como cita."
   }
  ],
  "relaciones": [
@@ -612,57 +646,60 @@
   {
    "actor": "Interna de La Libertad Avanza",
    "estado_sugerido": "tensión",
-   "lectura": "Lectura propia: disputa Karina Milei–Santiago Caputo y fricción con Bullrich, sin rupturas formales de bloque en 2026. En noviembre la tensión con Bullrich se hizo pública: el Presidente le dedicó un mensaje («hundir el barco») y Martín Menem la responsabilizó por la demora de la reforma electoral en el Senado.",
+   "lectura": "Lectura propia: disputa Karina Milei–Santiago Caputo y fricción con Bullrich, sin rupturas formales de bloque en 2026. En noviembre la tensión con Bullrich se hizo pública (el mensaje de Milei sobre «hundir el barco», 11/11), pero el 17/11 volvió a la mesa política y el 18/11 firmó el dictamen de las PASO. La ley Malvinas, impulsada por Santiago Caputo, quedó sin tratar el 18/11 y Perfil recoge reproches entre diputados libertarios por la caída de la sesión.",
    "ultimo_hecho": {
-    "fecha": "2026-11-11",
-    "hecho": "Milei compartió la frase «Hay gente dispuesta a hundir el barco cuando se da cuenta que no podrá ser el capitán», leída en el Gobierno como un mensaje a Patricia Bullrich, jefa del bloque de LLA en el Senado.",
-    "fuente": "https://www.losandes.com.ar/politica/el-mensaje-sugestivo-milei-que-reavivo-la-interna-bullrich-gente-dispuesta-hundir-el-barco-n6013925",
+    "fecha": "2026-11-17",
+    "hecho": "Patricia Bullrich volvió a la mesa política que encabeza Karina Milei en Casa Rosada, la primera reunión en tres semanas, con el Presupuesto 2027, la reforma electoral y las extraordinarias en agenda. Dos días antes, Gerardo Milman, de su entorno, había calificado de inconstitucionales las colectoras para senadores.",
+    "fuente": "https://perfil.com/politica/tension-en-el-gobierno-por-las-paso-bullrich-vuelve-a-la-mesa-politica-de-karina-milei-pero-rechaza-las-colectoras-a3Pvj4p5Vxpz",
     "fuentes": [
-     "https://www.losandes.com.ar/politica/el-mensaje-sugestivo-milei-que-reavivo-la-interna-bullrich-gente-dispuesta-hundir-el-barco-n6013925",
-     "https://dib.com.ar/politica/milei-vs-bullrich-hay-gente-que-esta-dispuesta-hundir-el-barco-n57254"
+     "https://perfil.com/politica/tension-en-el-gobierno-por-las-paso-bullrich-vuelve-a-la-mesa-politica-de-karina-milei-pero-rechaza-las-colectoras-a3Pvj4p5Vxpz",
+     "https://www.diariopanorama.com/noticia/573258/con-patricia-bullrich-presente-karina-milei-reune-mesa-politica-medio-diferencias-internas"
     ]
-   }
+   },
+   "nota": "Las notas de Perfil (16/11) y Diario Panorama (17/11) anticipan la reunión del 17/11 con la presencia de Bullrich confirmada; no se encontró una crónica posterior con lo resuelto."
   },
   {
    "actor": "PRO",
    "estado_sugerido": "tensión",
-   "lectura": "Lectura propia: vota con el gobierno las leyes clave, pero la relación política se rompió en julio y no hay acuerdo electoral para 2027 (el 02/11 postergó esa definición). El 12/11 cerró un principio de acuerdo por el Presupuesto 2027; sobre las PASO, Ritondo dijo que el bloque acompañará la reforma política, pero que su postura depende de los gobernadores Jorge Macri, Frigerio y Torres.",
+   "lectura": "Lectura propia: vota con el gobierno las leyes clave, pero la relación política se rompió en julio y no hay acuerdo electoral para 2027 (el 02/11 postergó esa definición). En noviembre cerró el acuerdo por el Presupuesto 2027 (firmó el dictamen del 17/11 con disidencias parciales) y el 17/11 cambió de postura y resolvió acompañar la suspensión de las PASO, con la condición de aprobar Ficha Limpia. En Diputados disputa con Provincias Unidas la cuarta banca del Consejo de la Magistratura.",
    "ultimo_hecho": {
-    "fecha": "2026-11-12",
-    "hecho": "LLA y el PRO alcanzaron un principio de acuerdo por el Presupuesto 2027: se incorporan, entre otros, la prórroga de los regímenes autopartistas hasta 2032, el crédito de la CAF para la Ciudad, la regularización de la coparticipación porteña y la baja del IVA al huevo. Ritondo condicionó el acuerdo a que haya partidas para la Ley de Discapacidad.",
-    "fuente": "https://www.cronista.com/economia-politica/presupuesto-2027-el-gobierno-acordo-con-el-pro-los-cambios-y-pone-fecha-para-el-dictamen/",
+    "fecha": "2026-11-17",
+    "hecho": "Tras una reunión virtual de la Mesa Ejecutiva que encabezó Mauricio Macri, con Jorge Macri, Frigerio, Torres, Ritondo y Goerling, el PRO anunció que acompaña la suspensión de las PASO y la designación de los parlamentarios del Mercosur por Diputados, y que «es fundamental avanzar con la aprobación de Ficha Limpia». El mismo día sus diputados firmaron el dictamen del Presupuesto 2027 con disidencias parciales.",
+    "fuente": "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU",
     "fuentes": [
-     "https://www.cronista.com/economia-politica/presupuesto-2027-el-gobierno-acordo-con-el-pro-los-cambios-y-pone-fecha-para-el-dictamen/",
-     "https://www.perfil.com/politica/la-libertad-avanza-logro-negociar-y-avanzar-en-un-acuerdo-politico-con-el-pro-para-conseguir-apoyo-al-presupuesto-2027-en-el-congreso-aB2YL0o24Z4Z",
-     "https://www.parlamentario.com/2026/11/12/los-aliados-le-piden-cambios-al-gobierno-por-la-ley-malvinas-y-ratificaron-el-cronograma-del-presupuesto-2027/"
+     "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU",
+     "https://www.iprofesional.com/politica/469347-macri-confirmo-que-el-pro-apoyara-la-suspension-de-las-paso",
+     "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
     ]
    }
   },
   {
    "actor": "UCR",
    "estado_sugerido": "tensión",
-   "lectura": "Lectura propia: los gobernadores radicales acompañan 'con matices'; un sector del partido busca candidato propio para 2027. En noviembre de 2026 el bloque de Diputados condiciona el Presupuesto 2027 (universidades: el proyecto prevé $7,3 billones y los rectores piden $11 billones) y en el Senado la UCR y el PRO se muestran reticentes a suspender las PASO y proponen que dejen de ser obligatorias.",
+   "lectura": "Lectura propia: los gobernadores radicales acompañan 'con matices'; un sector del partido busca candidato propio para 2027. El 17/11 la diputada Verasay firmó sin disidencias el dictamen del Presupuesto 2027, aunque universidades quedó en $7,3 billones (los rectores pedían $11 billones). En el Senado, Vischi y Suárez firmaron el dictamen de suspensión de las PASO tras el retiro de las colectoras; Fama firmó en disidencia parcial y Abad y Kroneberger seguían en contra según la prensa.",
    "ultimo_hecho": {
-    "fecha": "2026-11-12",
-    "hecho": "Mientras el PRO cerraba un principio de acuerdo por el Presupuesto 2027, la UCR (interlocutor: Lisandro Nieri) seguía reclamando más fondos para universidades, sin acuerdo informado.",
-    "fuente": "https://www.perfil.com/politica/la-libertad-avanza-logro-negociar-y-avanzar-en-un-acuerdo-politico-con-el-pro-para-conseguir-apoyo-al-presupuesto-2027-en-el-congreso-aB2YL0o24Z4Z",
+    "fecha": "2026-11-18",
+    "hecho": "Los senadores radicales Eduardo Vischi y Rodolfo Suárez firmaron el dictamen de la reforma electoral que suspende las PASO 2027, después de que LLA retirara las listas colectoras; Flavio Fama firmó en disidencia parcial.",
+    "fuente": "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD",
     "fuentes": [
-     "https://www.perfil.com/politica/la-libertad-avanza-logro-negociar-y-avanzar-en-un-acuerdo-politico-con-el-pro-para-conseguir-apoyo-al-presupuesto-2027-en-el-congreso-aB2YL0o24Z4Z",
-     "https://infogoya.com/senado-el-gobierno-presiona-a-bullrich-para-suspender-las-paso-pero-dudan-de-que-esten-los-votos-necesarios/"
+     "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD",
+     "https://diariopanorama.com/noticia/573444/gobierno-logro-dictamen-para-suspender-paso-2027-senado-debatira-reforma-electoral-proximo-jueves"
     ]
    }
   },
   {
    "actor": "Gobernadores que negocian con el gobierno",
    "estado_sugerido": "alineado",
-   "lectura": "Lectura propia: negocian el Presupuesto 2027 y la suspensión de las PASO; el apoyo es transaccional (fondos, deudas y ATN) y algunos lo condicionan (Cornejo, Sáenz, Passalacqua) o lo niegan (Jaldo). La cuenta oficial llega justo a 37 votos en el Senado. El adelantamiento de la elección de Neuquén al 14/02/2027 cayó mal en LLA. La postura de cada gobernador, provincia por provincia, está en la sección Afinidades.",
+   "lectura": "Lectura propia: negocian el Presupuesto 2027 y la suspensión de las PASO; el apoyo es transaccional (fondos, deudas, obras y regímenes como biocombustibles) y no es parejo. El 17/11 firmaron el dictamen del Presupuesto, con disidencias, los bloques de Catamarca, Tucumán (Independencia) y el MID, y sin disidencias el de San Juan; Provincias Unidas (Llaryora, Pullaro y otros) no firmó y el 18/11 dejó sin quórum una sesión del oficialismo. En el Senado, la suspensión de las PASO tuvo dictamen el 18/11, pero los 37 votos siguen sin asegurar; Jaldo sigue en contra. La postura de cada gobernador está en la sección Afinidades.",
    "ultimo_hecho": {
-    "fecha": "2026-11-12",
-    "hecho": "Según El Cronista, nueve gobernadores apoyan en público eliminar las PASO (Jalil, Figueroa, Zdero, Valdés, Torres, Orrego, Frigerio, Sadir y Pullaro), Vidal y Llaryora estarían dispuestos, Cornejo, Sáenz y Passalacqua condicionan su apoyo y Jaldo lo rechaza; la cuenta oficial llega justo a 37 votos. Santilli hizo convocar la comisión del Senado para el 17/11 para presionar a los gobernadores a definirse.",
-    "fuente": "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/",
+    "fecha": "2026-11-18",
+    "hecho": "Se cayó por falta de quórum (126 de 129) la sesión de Diputados por la ley Malvinas y la reforma del Banco Central: los diputados de Provincias Unidas de Llaryora y Pullaro no se sentaron, en reclamo por el Consejo de la Magistratura, la ley de biocombustibles y el Presupuesto 2027; tampoco dieron quórum el MID y los diputados de Jalil.",
+    "fuente": "https://perfil.com/politica/la-pelea-por-el-consejo-de-la-magistratura-biocombustibles-y-quejas-de-los-aliados-por-que-se-cayo-la-sesion-de-la-ley-malvinas-aEdaW8m56MUP",
     "fuentes": [
-     "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/",
-     "https://www.infobae.com/politica/2026/11/13/hay-que-acelerar-el-gobierno-presiona-a-los-gobernadores-para-suspender-las-paso-y-define-el-calendario-electoral/"
+     "https://perfil.com/politica/la-pelea-por-el-consejo-de-la-magistratura-biocombustibles-y-quejas-de-los-aliados-por-que-se-cayo-la-sesion-de-la-ley-malvinas-aEdaW8m56MUP",
+     "https://www.contextotucuman.com/nota/428774/diputados-el-oficialismo-no-consiguio-quorum-y-se-cayo-la-sesion-por-la-ley-malvinas-y-la-reforma-del-banco-central.html",
+     "https://perfil.com/cordoba/llaryora-y-pullaro-dejaron-al-gobierno-sin-quorum-en-diputados-y-endurecieron-sus-reclamos-asstd5X43x3c",
+     "https://www.ellitoral.com/politica/provinciasunidas-leydebiocombustibles-giselascaglia-quorum-santafe-biocombustibles_0_HTFjVxey0K.html"
     ]
    }
   },
@@ -685,13 +722,13 @@
   {
    "actor": "CGT y sindicatos",
    "estado_sugerido": "ruptura",
-   "lectura": "Lectura propia: cuatro paros generales y diálogo congelado desde mayo de 2026; en octubre la CGT bajó la intensidad (archivó el quinto paro). Tras la visita del papa León XIV, al 10/11 no había convocado ninguna medida; según dirigentes sin nombre citados por Clarín (vía Fénix, 13/11), prepara un cese parcial de dos a cuatro horas con asambleas para los primeros días de diciembre, sin fecha fijada. Las CTA y los gremios docentes y universitarios siguen con paros.",
+   "lectura": "Lectura propia: cuatro paros generales y diálogo congelado desde mayo de 2026; en octubre la CGT bajó la intensidad (archivó el quinto paro). Tras la visita de León XIV retomó el plan de protesta: según La Noticia Web (20/11), su mesa chica resolvió marchar el 26/11 a la Superintendencia de Servicios de Salud por la crisis de las obras sociales y prepara para mediados de diciembre un cese de dos a cuatro horas con asambleas, sin fecha fijada. Las CTA y los gremios docentes y universitarios siguen con paros.",
    "ultimo_hecho": {
     "fecha": "2026-10-28",
     "hecho": "La CGT archivó el quinto paro general y evalúa un paro de 2 a 4 horas y un acto en un estadio antes de fin de año.",
     "fuente": "https://www.infobae.com/politica/2026/10/28/sin-paros-generales-y-con-un-acto-en-una-cancha-la-nueva-estrategia-de-la-cgt-que-pone-en-la-mira-tanto-al-gobierno-como-al-pj/"
    },
-   "nota": "El cese parcial de diciembre sale de fuentes sin nombre y no tiene fecha: no se cargó como hecho. Fuentes: https://www.fenix951.com.ar/noticia.php?id=360264 (13/11/2026) y https://www.agencianova.com/politica/2026/11/10/175087/ni-el-papa-los-levanta-de-la-siesta-la-cgt-sigue-sin-convocar-al-paro-pese-al-respaldo-de-leon-xiv-al-sindicalismo/ (10/11/2026)."
+   "nota": "La marcha del 26/11 y el cese de diciembre salen de una sola fuente con nombres (La Noticia Web, 20/11/2026: https://www.lanoticiaweb.com.ar/la-cgt-prepara-una-nueva-marcha-para-el-26-de-noviembre-y-una-medida-de-fuerza-para-diciembre/); Radio Dos (20/11, vía Minuto Uno e InfoGremiales: https://www.radiodos.com.ar/217423-la-cgt-anuncio-un-paro-general-antes-de-fin-de-ano-cese-de-actividades-de-2-o-3-horas-por-turno) habla de un cese de 2 o 3 horas por turno «antes de fin de año» citando fuentes sin nombre. No se cargó como hecho del timeline hasta que haya convocatoria formal o una segunda fuente. La nota de El Destape (20/11) sobre el paro de dos horas no abrió (redirección en bucle)."
   }
  ],
  "indicadores": {

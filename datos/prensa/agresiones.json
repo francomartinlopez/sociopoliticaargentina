@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-11-13",
+  "actualizado": "2026-11-20",
   "fuente": "FOPEA, Monitoreo de Libertad de Expresión (informes anuales). ADEPA no publica conteos en las notas consultadas.",
   "granularidad": "anual",
   "mensual_disponible": false,
@@ -167,6 +167,14 @@
    {
     "fecha": "2026-10-26",
     "hecho": "FOPEA pidió la intervención del Relator Especial de la ONU para la libertad de expresión."
+   },
+   {
+    "fecha": "2026-11-16",
+    "hecho": "FOPEA repudió al Gobierno de Jujuy por un presunto intento de censura previa (pedido de retirar una tapa el 23/10) y la posterior suspensión de la pauta oficial al semanario El Expreso de Jujuy."
+   },
+   {
+    "fecha": "2026-11-18",
+    "hecho": "FOPEA cuestionó la cesantía del periodista Abel Carrari, asesor de prensa del legislador fueguino Federico Greve, tras comentarios críticos de una colega en la radio (el despido fue en julio)."
    }
   ],
   "fuentes": [
@@ -174,8 +182,12 @@
    "https://www.analisisdigital.com.ar/nacionales/2026/10/26/fopea-pidio-la-intervencion-de-la-onu-por-la-escalada-de-agresiones-contra-el-periodismo",
    "https://www.somosjujuy.com.ar/nacionales/fopea-llevo-onu-agresiones-milei-periodistas-pidio-intervenga-argentina-n126170",
    "https://www.cadena3.com/noticia/politica-y-economia/fopea-denuncio-una-escalada-de-violencia-sin-precedentes-de-milei-contra-los-periodistas_606661",
-   "https://www.perfil.com/noticias/politica/javier-milei-insiste-en-atacar-a-la-prensa-y-amenaza-con-acciones-legales-tras-el-cierre-del-caso-libra.phtml"
+   "https://www.perfil.com/noticias/politica/javier-milei-insiste-en-atacar-a-la-prensa-y-amenaza-con-acciones-legales-tras-el-cierre-del-caso-libra.phtml",
+   "https://monitoreo.fopea.org/comunicados/fopea-repudia-la-escalada-de-insultos-hacia-periodistas-proferida-por-el-presidente-javier-milei-en-las-ultimas-horas/",
+   "https://www.jujuyalmomento.com/gobierno/fopea-repudio-al-gobierno-intento-censura-y-quita-pauta-un-medio-que-hablo-la-interna-radical-n210008/amp",
+   "https://www.jujuy247.com.ar/noticias/fopea-rechaza-censura-a-medio-jujeno-y-advierte-sobre-las-presiones-a-la-prensa-7649",
+   "https://www.lalicuadoratdf.com.ar/2026/11/fopea-apunta-contra-federico-greve-por-despedir-a-un-periodista-que-no-salio-a-defender-al-gobierno-de-melella/"
   ],
-  "nota": "Dato parcial de FOPEA al 26/10/2026; no se carga en el gráfico anual. Atribuidas a Milei en 2023: FOPEA dice 5 y Análisis Digital, 2; se usa el comunicado de FOPEA. Entre el 30/10 y el 13/11/2026 no se encontraron nuevos comunicados de FOPEA ni de ADEPA con datos de agresiones; el total de 2026 sigue sin publicarse."
+  "nota": "Dato parcial de FOPEA al 26/10/2026; no se carga en el gráfico anual. Atribuidas a Milei en 2023: FOPEA dice 5 y Análisis Digital, 2; se usa el comunicado de FOPEA. Entre el 26/10 y el 20/11/2026 FOPEA no publicó un total nuevo de agresiones de 2026 y ADEPA no dio cifras. En el monitoreo de FOPEA figuran, entre el 03/11 y el 18/11, alertas por casos puntuales (amenaza de muerte a Luis Gasulla, 03/11; descalificación a Marcelo Silva de Sousa, 04/11; dificultades de acreditación para la visita del Papa, 09/11; ataque a balazos contra El Caletense en Santa Cruz, 10/11; intimación judicial a Facundo Herrera en Catamarca, 10/11; restricciones de la AFA a medios, 13/11; campaña de difamación contra Nelson Castro con participación del canciller Quirno, 16/11; El Expreso de Jujuy, 16/11; agresión policial a una fotoperiodista en Cipolletti, 17/11; cesantía de Abel Carrari, 18/11). Solo los casos de Jujuy y Tierra del Fuego tienen una segunda fuente periodística; el resto sale solo del listado de FOPEA y no se cargó como hecho destacado."
  }
 }

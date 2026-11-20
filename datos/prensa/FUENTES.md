@@ -1,6 +1,6 @@
 # Agresiones a periodistas: fuentes
 
-Consulta: 25/10/2026 (última revisión: 13/11/2026). Archivo: `agresiones.json`.
+Consulta: 25/10/2026 (última revisión: 20/11/2026). Archivo: `agresiones.json`.
 
 - **No hay datos mensuales.** Ni FOPEA ni ADEPA publican conteos por mes en las fuentes accesibles, y el sitio monitoreo.fopea.org no se pudo abrir. El campo `mensual` queda en null.
 - **No hay cifras de 2026.** En septiembre de 2026 FOPEA dijo que el récord de 2025 "ya fue superado" en 2026, sin dar números: [El Ancasti](https://www.elancasti.com.ar/politica-y-economia/entidades-periodisticas-alertaron-el-deterioro-la-libertad-prensa-y-el-avance-las-agresiones-n621411).
@@ -33,4 +33,14 @@ Consulta: 25/10/2026 (última revisión: 13/11/2026). Archivo: `agresiones.json`
 
 ### Pendientes
 - La página de fopea.org (comunicado del 26/10) no respondió al pedido de permiso, así que no se pudo revisar desde ahí el listado de comunicados posteriores. `monitoreo.fopea.org/comunicados/` sigue sin revisarse.
+- Siguen faltando el total de agresiones de 2026 y el conteo mensual.
+
+## Corte del 20/11/2026
+- **Sin cifras nuevas.** Entre el 13/11 y el 20/11/2026 FOPEA no publicó un total de agresiones de 2026 ni conteos mensuales, y no se encontraron comunicados de ADEPA con cifras en el período. Cambió `meta.actualizado` (2026-11-20).
+- **Alertas puntuales de FOPEA (03/11 al 18/11),** vistas en el listado de [una página del monitoreo](https://monitoreo.fopea.org/comunicados/fopea-repudia-la-escalada-de-insultos-hacia-periodistas-proferida-por-el-presidente-javier-milei-en-las-ultimas-horas/): amenaza de muerte a Luis Gasulla, descalificación a Marcelo Silva de Sousa, acreditaciones para la visita del Papa, ataque a balazos contra El Caletense (Santa Cruz), intimación judicial a Facundo Herrera (Catamarca), restricciones de la AFA, campaña de difamación contra Nelson Castro con participación del canciller Quirno, El Expreso de Jujuy, agresión policial a una fotoperiodista en Cipolletti y cesantía de Abel Carrari (Tierra del Fuego). Quedaron en la `nota` de `parcial_2026`.
+- **Hechos destacados cargados (con segunda fuente):** El Expreso de Jujuy, 16/11 ([Jujuy al Momento](https://www.jujuyalmomento.com/gobierno/fopea-repudio-al-gobierno-intento-censura-y-quita-pauta-un-medio-que-hablo-la-interna-radical-n210008/amp), [Jujuy 24/7](https://www.jujuy247.com.ar/noticias/fopea-rechaza-censura-a-medio-jujeno-y-advierte-sobre-las-presiones-a-la-prensa-7649)), y cesantía de Abel Carrari, 18/11 ([La Licuadora](https://www.lalicuadoratdf.com.ar/2026/11/fopea-apunta-contra-federico-greve-por-despedir-a-un-periodista-que-no-salio-a-defender-al-gobierno-de-melella/)).
+
+### Pendientes
+- `monitoreo.fopea.org/comunicados/` (listado completo) no respondió al pedido de permiso; el listado parcial salió de una página de comunicado del mismo sitio.
+- Sin segunda fuente para El Caletense, Cipolletti, Nelson Castro y el resto de las alertas de noviembre (las búsquedas no dieron notas periodísticas).
 - Siguen faltando el total de agresiones de 2026 y el conteo mensual.

@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Designaciones: Corte Suprema, pliegos judiciales y organismos de control",
-  "actualizado": "2026-11-13",
+  "actualizado": "2026-11-20",
   "relacion": "Los conteos de vacantes, pliegos y Corte salen de datos/justicia/estado.json (corte 13/11/2026). Este archivo agrega la cronología de las designaciones por decreto y los organismos de control."
  },
  "kpis": {
@@ -159,6 +159,24 @@
      "https://www.infobae.com/politica/2026/11/10/pliegos-judiciales-el-senado-prepara-dos-audiencias-en-medio-de-la-puja-libertaria-por-la-comision-de-acuerdos/",
      "https://www.palabrasdelderecho.com.ar/articulo/7081/Con-la-nueva-tanda-de-candidatos,-Mahiques-impulso-mas-de-250-pliegos-judiciales"
     ]
+   },
+   {
+    "fecha": "2026-11-18",
+    "hecho": "La Comisión de Acuerdos del Senado, presidida por el vicepresidente Maximiliano Abad (UCR), escuchó a una treintena de candidatos judiciales (fiscales, jueces federales de Santa Fe, Chaco y Neuquén, defensores de víctimas y conjueces de la Justicia del Trabajo). Juan Manuel Kees (Neuquén) respondió una impugnación ciudadana. La nota no informa dictámenes de pliegos judiciales.",
+    "fuentes": [
+     "https://www.parlamentario.com/2026/11/18/una-treintena-de-candidatos-al-poder-judicial-expusieron-en-el-senado/"
+    ],
+    "nota": "No se encontró cobertura de la audiencia prevista para el 17/11."
+   },
+   {
+    "fecha": "2026-11-19",
+    "hecho": "En la sesión del Senado tomó estado parlamentario la tanda de pliegos judiciales enviada entre fines de octubre y el 03/11, con el de Daniel Rafecas para la Vocalía N° 7 de la Cámara Nacional de Casación en lo Criminal y Correccional. Parlamentario lista 29 postulaciones; Examedia dice que el de Rafecas llegó con otros 26 pliegos. Pasan a la Comisión de Acuerdos, que debe publicar las candidaturas y hacer la audiencia pública. No se aprobaron pliegos judiciales en esa sesión; sí el ascenso del jefe de la Casa Militar, Sebastián Ibáñez (59 a 3, 1 abstención, según Ámbito).",
+    "fuentes": [
+     "https://www.parlamentario.com/2026/11/19/tomo-estado-parlamentario-el-pliego-de-daniel-rafecas-propuesto-para-integrar-la-camara-nacional-de-casacion/",
+     "https://examedia.com.ar/portada/post/88276958",
+     "https://www.ambito.com/politica/sesion-senado-aprobar-discapacidad-patentes-y-la-ley-tierras-n6346844"
+    ],
+    "discrepancias": "Tamaño de la tanda: 29 postulaciones en la lista de Parlamentario; 27 en total según Examedia (Rafecas más otros 26) y Palabras del Derecho; unos 30 según Parlamentario del 06/11."
    }
   ]
  },
@@ -191,7 +209,7 @@
   },
   {
    "organismo": "Procuración General de la Nación",
-   "hecho": "Eduardo Casal sigue como procurador interino: así lo nombra Diario Judicial el 11/11/2026, al informar su Resolución PGN 84/26 sobre traspaso de personal al Ministerio Público Fiscal. No hay pliego enviado ni anuncio formal de un titular al 13/11/2026. La Nación (06/11) recogió versiones de que el ministro Mahiques aspira al cargo, sin confirmación oficial.",
+   "hecho": "Eduardo Casal sigue como procurador interino: así lo nombra Diario Judicial el 11/11/2026, al informar su Resolución PGN 84/26 sobre traspaso de personal al Ministerio Público Fiscal. No hay pliego enviado ni anuncio formal de un titular al 20/11/2026 (sin novedades en el período). La Nación (06/11) recogió versiones de que el ministro Mahiques aspira al cargo, sin confirmación oficial.",
    "estado": "interino",
    "fuentes": [
     "https://www.diariojudicial.com/news-104569-eduardo-casal-fue-reelecto-como-presidente-de-la-asociacion-iberoamericana-de-ministerios-publicos",
@@ -239,7 +257,9 @@
   "Resolución del amparo del PRO contra la designación de auditores de la AGN.",
   "No se encontró un listado de designaciones por decreto en reguladores (ENACOM, CNRT, etc.) con o sin concurso.",
   "SIGEN: no se verificó quién es hoy su titular.",
-  "Número exacto de pliegos de la tanda del 30/10-03/11/2026: 27 según el texto de Palabras del Derecho (28 entradas en su lista), unos 30 según Parlamentario.",
-  "Cantidad exacta de pliegos aprobados el 16/07/2026: entre 29 y 36, según la fuente."
+  "Número exacto de pliegos de la tanda del 30/10-03/11/2026: 29 en la lista de Parlamentario (19/11), 27 según Examedia y Palabras del Derecho.",
+  "Cantidad exacta de pliegos aprobados el 16/07/2026: entre 29 y 36, según la fuente.",
+  "Audiencia de Acuerdos del 17/11/2026: no se encontró cobertura; tampoco dictámenes de las audiencias del 17 y 18/11. Queda la del 27/11.",
+  "ENRGE: no se encontró designación de nuevo presidente tras el concurso abierto en julio de 2026."
  ]
 }

@@ -265,3 +265,57 @@ Actualizado: 2026-10-25. Esta sección completa los campos `tna` e `indicadores.
 ## Corte del 13/11/2026 · senadores
 - **Sin cambios en `senadores.json`:** no hubo sesiones en el recinto del Senado entre el 07 y el 13/11/2026. Noticias Argentinas (12/11) ubica la próxima sesión, con la ley de Discapacidad, el jueves de la semana siguiente; Infobae (12/11) y Perfil (13/11) no registran sesiones en la semana. No se corrió `build_senadores.py`.
 - **Pendientes:** sigue sin lista nominal la reforma de Salud Mental (29/10, 42-21-0); la búsqueda de la semana no encontró ninguna lista uno por uno y senado.gob.ar sigue con 403 desde la shell (13/11/2026). Siguen los faltantes de arriba.
+
+## Corte del 20/11/2026 — transferencias
+- **Fuente:** Presupuesto Abierto, consultado el 20/11/2026 con el mismo endpoint documentado (`donde-se-gasta/2026/filter`). El ejercicio 2026 se actualizó el 18/11/2026 (`rest-api/ejercicio/allForVisualizaciones`). Las respuestas crudas quedaron en el scratchpad de la sesión, no en el repo.
+- **ATN:** el ATN pagado de 2026 sigue en 197.500 millones y coincide provincia por provincia con `atn.acumulado_2026_al_11_11_millones`. No hubo giros nuevos después de los 13.500 de comienzos de noviembre. La búsqueda en prensa del 13 al 20/11 tampoco encontró giros nuevos: solo notas sobre esos 13.500. Noviembre no cerró, así que no cambian la ventana de 12 meses (nov-2025 a oct-2026), `total_12m_millones` ni los indicadores `atn_*`. Se agregó `meta.control_2026_11_20`.
+- **TNA 2026:** se actualizó el acumulado al 18/11/2026: 1.103.931,4 millones, contra 1.097.403,1 al 04/11 (+6.528,3). Municipios excluidos: 14.689,6. Subieron Salta (+3.299,6), Catamarca (+1.362,5), Córdoba (+767,6), Chaco (+319,2), Jujuy (+287,7), Santiago del Estero (+148,7), CABA (+127,3), Neuquén (+92,0), Formosa (+50,5), Entre Ríos (+42,6) y Mendoza (+30,7). Las demás no cambian. Se recalcularon `tna.acumulado_2026_millones`, `sin_atn_2026_millones`, `por_partida_2026_millones`, `participacion_2026_pct` y `indicadores.discrecionales_2026_acum_*` con los mismos denominadores. En `totales_nacionales.tna_presupuesto_abierto` se agregaron los campos `*_al_18_11`. TNA 2025 e indicadores `discrecionales_*` sin cambios.
+- **TNA nacional de octubre confirmado:** 89.259 millones pagados (-70,2 % real interanual, -45 % contra septiembre). Ahora lo atribuye a Politikon Chaco una segunda fuente, [Contexto Tucumán, 04/11/2026](https://www.contextotucuman.com/nota/427467/fuerte-torniquete-fiscal-las-transferencias-discrecionales-a-tucuman-cayeron-un-93-9_por_ciento-en-octubre.html), además de Economis (03/11). Se agregó a `tna_fuentes` y se ajustó `tna_nota`.
+
+### Pendientes
+- Al cierre de noviembre (próximo corte o cuando Presupuesto Abierto y Politikon publiquen el mes):
+  - pasar noviembre a `por_mes_millones["2026-11"]`;
+  - mover la ventana a dic-2025 a nov-2026 (273.500 si no hay más giros);
+  - recalcular `atn_pct_gasto` y `atn_por_habitante_pesos`.
+- La apertura mensual de las TNA por provincia sigue sin poder bajarse: dgsiaf-repo da 403 y la API pide token.
+
+## Corte del 20/11/2026 — senadores
+- **Revisión desde el 25/10/2026 (último `meta.actualizado`):** en ese lapso hubo dos sesiones del Senado con votaciones, el 29/10 y el 19/11. Ninguna tiene acta oficial ni lista nominal completa publicada, así que **no se agregó ninguna votación a `senadores.json`**. No se corrió `build_senadores.py`: depende de `raw/*.txt`, que no está en el repo (las rutas apuntan a `/home/claude/sociopolitica/...`). Solo se cambió `meta.actualizado` a 2026-11-20 y se sumó una advertencia en `meta.advertencias`.
+- **29/10/2026, Salud Mental (42-21-0):** sigue sin lista nominal. Solo hay bloques (elDiarioAR).
+- **19/11/2026, Propiedad Privada, sanción con los cambios de Diputados (42-26-0; A24, La Nación, Diario Río Negro):** el gobierno votó afirmativo. **No hay lista nominal completa**; las notas «uno por uno» que aparecen en los buscadores son de la media sanción de agosto (37-33). Los votos individuales publicados, que no se cargaron, son estos:
+  - Catamarca: Fama A, Andrada A, Corpacci N ([FM Open, 20/11](https://fm-open.com.ar/2026/11/20/el-senado-aprobo-la-ley-de-propiedad-privada-como-votaron-los-representantes-de-catamarca/)).
+  - Neuquén: Márquez A, Cervi A, Corroza N. Río Negro: Fullone A, Soria N, Marks N ([Mejor Informado](https://www.mejorinformado.com/nacionales/leyes-discapacidad-propiedad-privada-votaron-senadores-neuquen-rio-negro_1795193825) y [La Tecla Patagonia](https://www.lateclapatagonia.com.ar/102406-propiedad-privada-como-votaron-los-patagonicos-y-que-impacto-tendra-en-la-region), que coinciden).
+  - Santa Cruz: A. Kirchner N, Carambia N, Gadano N. Chubut: Cristina A, Terenzi A, Linares N (solo La Tecla Patagonia).
+  - Por bloque (Radio Franca/NA): a favor LLA, UCR, PRO, Despierta Chubut, Provincias Unidas, Convicción Federal y Movimiento por Misiones; en contra el bloque Justicialista, Moveré Santa Cruz, La Neuquinidad, Primero los Salteños, Frente Cívico de Santiago del Estero y Justicia Social.
+- **19/11/2026, Discapacidad (71-0-0):** unánime. El único ausente (Fernández Sagasti) sale solo de Perfil. No se carga: la lista nominal no está publicada; habría que deducirla del único ausente, que tiene una sola fuente. Además sería una votación casi unánime, que no entra en el índice de las disputadas.
+- **Otras votaciones del 19/11 sin nominal:** Tratado de Patentes (PCT), 47-22-0; cabotaje y marina mercante (media sanción), 42-24; Ley Joaquín, 68 afirmativos.
+
+### Pendientes
+- **Listas nominales:** Propiedad Privada (sanción, 19/11), Salud Mental (29/10) y, si se decide incluirlas, Patentes y cabotaje (19/11). Hace falta el acta oficial de senado.gob.ar o una lista de prensa completa verificada en dos medios.
+- **Carta Orgánica del BCRA en el Senado (24/09/2026):** es anterior al 25/10, pero no figura en la tabla de votaciones incluidas ni en la de excluidas. Hay que revisar si hubo votación nominal.
+- **`raw/` y scripts:** para volver a correr `build_senadores.py`, hay que recuperar la carpeta `raw/` y corregir las rutas.
+- Siguen los faltantes de arriba (Inocencia Fiscal I y II, pliegos de julio y agosto).
+
+## Corte del 20/11/2026 — gobernadores
+`gobernadores.json` tiene ahora `meta.actualizado` 2026-11-20. Hechos del 14/11 al 20/11/2026 (WebSearch + WebFetch).
+
+### Cambios de categoría
+- **Ninguno.** Conteo sin cambios: 6 afines, 13 neutrales y 5 opositoras. Lectura propia: dejar sin quórum una sesión (Córdoba, Santa Fe, Catamarca) y firmar con disidencias el Presupuesto (Catamarca, Tucumán) encaja en «neutral»: acompañan algunas iniciativas y se oponen a otras.
+
+### Hechos cargados
+- **Córdoba (Llaryora) y Santa Fe (Pullaro), 18/11:** sus diputados de Provincias Unidas no se sentaron y la sesión del oficialismo por la ley Malvinas y el Banco Central se cayó por falta de quórum (126 de 129), en reclamo por el Consejo de la Magistratura, los biocombustibles y el Presupuesto 2027 ([Perfil Córdoba](https://perfil.com/cordoba/llaryora-y-pullaro-dejaron-al-gobierno-sin-quorum-en-diputados-y-endurecieron-sus-reclamos-asstd5X43x3c), [Contexto Tucumán](https://www.contextotucuman.com/nota/428774/diputados-el-oficialismo-no-consiguio-quorum-y-se-cayo-la-sesion-por-la-ley-malvinas-y-la-reforma-del-banco-central.html), [Perfil](https://perfil.com/politica/la-pelea-por-el-consejo-de-la-magistratura-biocombustibles-y-quejas-de-los-aliados-por-que-se-cayo-la-sesion-de-la-ley-malvinas-aEdaW8m56MUP) y [El Litoral](https://www.ellitoral.com/politica/provinciasunidas-leydebiocombustibles-giselascaglia-quorum-santafe-biocombustibles_0_HTFjVxey0K.html), 18/11). En Córdoba se suma que Vigo firmó en disidencia el dictamen de las PASO y lo llamó «una pésima ley» (Parlamentario, 17/11; Perfil, 18/11).
+- **Catamarca (Jalil), 17-18/11:** Nóblega firmó con disidencias el dictamen del Presupuesto (Parlamentario y Perfil, 17/11) y, según Perfil (18/11), los tres diputados de Jalil no dieron quórum el 18/11.
+- **CABA (Jorge Macri), Entre Ríos (Frigerio) y Chubut (Torres), 17/11:** participaron de la Mesa Ejecutiva del PRO que resolvió acompañar la suspensión de las PASO y pidió Ficha Limpia (Perfil e iProfesional, 17/11).
+- **Salta (Sáenz), 16/11:** Decreto 762, elecciones provinciales el 16/05/2027 (TodoJujuy, 16/11; Noticias NQN, 17/11). El Ancasti (14/11) lo ubica a favor de suspender las PASO nacionales; antes, Los Andes (02/11) decía que condicionaba su apoyo. Se cargó como dato del medio.
+- **Tucumán (Jaldo), 17/11:** Independencia firmó con disidencias el dictamen del Presupuesto (Parlamentario y Perfil); sigue en contra de suspender las PASO según El Ancasti (14/11) y La Política Online (12/11).
+- **San Juan (Orrego), 17/11:** Producción y Trabajo firmó el dictamen del Presupuesto sin disidencias (Parlamentario y Perfil).
+- **Mendoza (Cornejo), 18/11:** el senador Rodolfo Suárez firmó el dictamen de las PASO (Perfil y Diario Panorama, 18/11). Según El Ancasti (14/11), su voto dependía de un acuerdo con Cornejo. El dictamen del Presupuesto exime de impuestos a la Sociedad de Transporte de Mendoza (Parlamentario, 17/11).
+- **Corrientes (Valdés), 18/11:** Vischi, que había hablado con Valdés y Cornejo, firmó el dictamen de las PASO; Espínola, en disidencia simple (Diario Panorama y Perfil, 18/11).
+
+### Pendientes
+- **Sin novedades con fuente en la semana:** Buenos Aires, Formosa, La Pampa, La Rioja, Santiago del Estero, Tierra del Fuego, San Luis, Chaco, Santa Cruz, Jujuy, Neuquén, Río Negro y Misiones. La entrevista de Sadir (Jujuy) que circuló el 18/11 (Perfil) es de septiembre: no se cargó.
+- **Misiones:** el diputado Herrera Ahuad (Argentina Federal) no firmó el dictamen del Presupuesto y Argentina Federal no dio quórum el 18/11 (Perfil), pero no se encontró una fuente que vincule ese bloque con Passalacqua: no se cargó.
+- **Catamarca:** la ausencia de sus diputados el 18/11 tiene una sola fuente (Perfil).
+- **Formosa:** sigue faltando una segunda fuente para los hechos del 17/10 y el 04/11.
+- **Kicillof:** el acto en Palpalá (Jujuy) del 31/10 (iProfesional) es anterior al período y no se había cargado; queda para revisar.
+- **iProfesional (18/11)** sobre la caída de la sesión no abrió (permiso no respondido).

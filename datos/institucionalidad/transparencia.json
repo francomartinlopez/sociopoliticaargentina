@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Falta de transparencia: acceso a la información, secreto, datos públicos y prensa",
-  "actualizado": "2026-11-13",
+  "actualizado": "2026-11-20",
   "tipos": [
    "Acceso a la información",
    "Secreto",
@@ -32,7 +32,7 @@
    "id": "informes_jgm_no_presentados",
    "label": "Informes del jefe de Gabinete al Congreso no presentados",
    "valor": 19,
-   "nota": "Cálculo propio: 26 meses de sesiones ordinarias (mar. 2024 – oct. 2026) menos 7 informes presentados (Posse 1, Francos 5, Adorni 1, Santilli 0). Ver incumplimientos.json.",
+   "nota": "Cálculo propio: 26 meses de sesiones ordinarias (mar. 2024 – oct. 2026) menos 7 informes presentados (Posse 1, Francos 5, Adorni 1, Santilli 0). No incluye noviembre de 2026: se recalcula tras el informe previsto para el 25/11. Ver incumplimientos.json.",
    "fuentes": [
     "https://chequeado.com/el-explicador/manuel-adorni-ira-por-primera-vez-al-congreso-los-jefes-de-gabinete-que-mas-cumplieron-con-esta-obligacion-constitucional/",
     "https://www.lanacion.com.ar/politica/crece-el-malestar-en-el-senado-por-la-demora-de-santilli-en-concurrir-a-brindar-su-informe-nid20102026/"
@@ -145,13 +145,37 @@
     "https://fopea.org/fopea-pidio-la-intervencion-del-relator-especial-de-la-onu-por-la-escalada-de-agresiones-contra-el-periodismo/",
     "https://www.analisisdigital.com.ar/nacionales/2026/10/26/fopea-pidio-la-intervencion-de-la-onu-por-la-escalada-de-agresiones-contra-el-periodismo"
    ]
+  },
+  {
+   "fecha": "2026-11-09",
+   "hecho": "FOPEA denunció que periodistas de varias provincias con acreditación confirmada para la misa del papa León XIV en Buenos Aires no pudieron entrar a la zona de prensa y quedaron entre el público. Según información que recibió FOPEA (no confirmada oficialmente), el cupo de acreditaciones bajó de 1.600 a 300. La responsabilidad no está establecida: según un periodista afectado, Presidencia la atribuyó a la Conferencia Episcopal y a la UCA.",
+   "tipo": "Prensa",
+   "que_establece_la_norma": "Arts. 14 y 32 CN (libertad de prensa).",
+   "posicion_gobierno": "No se encontró una respuesta oficial en las notas consultadas.",
+   "fuentes": [
+    "https://inforama.com.ar/actualidad/2026/11/09/fopea-alerto-por-las-dificultades-para-acreditar-a-periodistas-en-la-visita-del-papa-leon-xiv/",
+    "https://www.agencianova.com/politica/2026/11/09/175026/la-libertad-no-avanza-denuncian-que-el-gobierno-dejo-a-cientos-de-periodistas-acreditados-afuera-de-la-misa-papal/"
+   ],
+   "nota": "Hecho del 09/11, anterior al período, que faltaba; se incorpora en el corte del 20/11/2026. La nota de El Destape no abrió (bucle de redirección)."
+  },
+  {
+   "fecha": "2026-11-20",
+   "hecho": "Se confirmó que Santilli presentará el 25/11 su primer informe de gestión en el Senado, con 1.659 preguntas de doce bloques (Perfil; más de 1.600 según Parlamentario), entre ellas sobre ANDIS, los créditos del Banco Nación, la Ley de Financiamiento Universitario, la salida de Flávio Bolsonaro y la «carpa VIP» de la visita del Papa. Sería el primero de un jefe de Gabinete en el Senado desde el 26/06/2025.",
+   "tipo": "Informes de gestión",
+   "que_establece_la_norma": "Art. 101 CN: el jefe de Gabinete debe concurrir al Congreso al menos una vez por mes, alternando las cámaras.",
+   "posicion_gobierno": "El senador oficialista Bartolomé Abdala dijo que «no hay ninguna irregularidad» en la fecha elegida.",
+   "fuentes": [
+    "https://www.perfil.com/politica/diego-santilli-llega-al-congreso-para-responder-1659-preguntas-sobre-la-gestion-de-javier-milei-aLVv39y4gnx4",
+    "https://www.parlamentario.com/2026/11/20/santilli-dara-su-primer-informe-de-gestion-en-el-senado/"
+   ]
   }
  ],
  "faltantes": [
   "Tasa de pedidos de acceso denegados y serie posterior a abril de 2025: el dataset de la AAIP en descarga.aaip.gob.ar fue rechazado por el proxy (no se reintentó por otras vías).",
   "Conteo de decretos o resoluciones secretos o reservados del período.",
   "Relevamiento de estadísticas o bases discontinuadas (ACIJ, Poder Ciudadano o similares): no se encontró.",
-  "Conducción de la AAIP: Beatriz de Anchorena firma como titular la Resolución AAIP 104/2026 (BO 21/05/2026). No hay dato posterior.",
-  "Declaraciones juradas 2025: los principales funcionarios las presentaron ante la OA a fines de agosto de 2026 (iProfesional 31/08, Chequeado 01/09). Falta saber si el ministro de Defensa, Carlos Presti, la presentó: al 01/09 no lo había hecho, según Chequeado."
+  "Conducción de la AAIP: Beatriz de Anchorena firma como titular la Resolución AAIP 104/2026 (BO 21/05/2026). No hay dato posterior; la búsqueda del 14 al 20/11 no dio novedades de la AAIP.",
+  "Declaraciones juradas 2025: los principales funcionarios las presentaron ante la OA a fines de agosto de 2026 (iProfesional 31/08, Chequeado 01/09). Falta saber si el ministro de Defensa, Carlos Presti, la presentó: al 01/09 no lo había hecho, según Chequeado.",
+  "Acreditaciones de prensa en la visita del Papa: quién decidió reducir el cupo y respuesta oficial; el pedido de informes del diputado Paulón (Conclusión) no se pudo abrir."
  ]
 }

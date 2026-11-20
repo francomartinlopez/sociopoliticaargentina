@@ -1,6 +1,6 @@
 # Fuentes y faltantes · datos/opinion
 
-Actualizado: 2026-11-13. Cubre `encuestas.json`. Cada encuesta lleva al lado su `fuente_url`, su `fuente_fecha` y, cuando hay, `fuentes_cruce`.
+Actualizado: 2026-11-20. Cubre `encuestas.json`. Cada encuesta lleva al lado su `fuente_url`, su `fuente_fecha` y, cuando hay, `fuentes_cruce`.
 
 ## Criterio
 - Encuestas nacionales con campo entre el 01/11/2025 y el 25/10/2026, de consultoras que publican ficha técnica (n, campo, método o margen).
@@ -80,3 +80,24 @@ Actualizado: 2026-11-13. Cubre `encuestas.json`. Cada encuesta lleva al lado su 
 - **Management & Fit de octubre:** sigue sin aparecer.
 - **Páginas que no abrieron:** El Destape (13/11, «nueva encuesta revela que su imagen negativa trepó»; consultora no identificada, la redirección no se pudo seguir), Diario El Norte («fuerte rechazo a Milei», probablemente Pulso Research, sin confirmar) y MDZ (11/11).
 - Siguen pendientes de la semana anterior: M&F feb-2026, Analogías sep-2026 y Poliarquía sep-2026 (fuera del alcance del corte); método y margen de Analogías oct-2026.
+
+## Corte del 20/11/2026
+- **Noviembre 2026 pasa a 3 encuestadoras:** promedio 33,7 % de aprobación y 59,2 % de desaprobación (AtlasIntel, ESPOP-UdeSA y Equipo Mide). Se quita la alerta. Antes: 36,2 / 60,6 con una sola.
+- **ESPOP (UdeSA) nov-2026 (cargada como `espop-2026-11`):** campo 4 al 12/11, 1.003 casos, online, estratificada por región con cuotas de NSE y edad, ponderada por voto oct-2025, ±3,15; aprueba 34, desaprueba 62. Coinciden [El Argentino Diario (19/11)](https://elargentinodiario.com.ar/politica/19/11/2026/encuesta-udesa-62-reprueba-a-milei-y-4-de-cada-10-no-llegan-a-fin-de-mes/), [InfoBAN (16/11)](https://infoban.com.ar/16/11/2026/encuesta-de-la-universidad-de-san-andres-el-62-desaprueba-a-milei-y-crece-el-malestar-por-la-situacion-economica), [Urgente24 (18/11)](https://urgente24.com/actualidad/otra-encuesta-datos-preocupantes-milei-insatisfaccion-y-pesimismo-n637025) y [Noticias (20/11)](https://noticias.perfil.com/noticias/politica/encuesta-milei-tiene-62-por-ciento-de-imagen-negativa-y-31-de-positiva.phtml). Problemas: falta de trabajo 41, bajos salarios 36, corrupción 32, pobreza 29. Satisfacción con los poderes: Ejecutivo 23 (dos fuentes), Judicial 17, Senado 15 y Diputados 14 (solo Urgente24). Pasa a ser la última encuesta con problemas.
+- **Equipo Mide (cargada como `mide-2026-10w`):** informe rotulado «octubre 2026», campo 28/10 al 6/11, 1.911 casos, ±2,1; gestión 31 positiva, 14 regular, 55 negativa. Cuenta en noviembre por el fin de campo. Coinciden [Perfil (17/11)](https://perfil.com/politica/una-nueva-encuesta-midio-un-escenario-de-balotaje-entre-javier-milei-y-axel-kicillof-aeQal6n8OmaF) y [El Ágora (11/11)](https://elagora.digital/argentina/encuesta-mide-2026-balotaje-javier-milei-axel-kicillof/). Modo no informado; el margen solo en Perfil. Imagen de Milei 39/59.
+- **Giacobbe (cargada como `giacobbe-2026-11`, fuera del promedio):** campo 28/10 al 2/11, 2.500 casos, dispositivos móviles, ±2. Mide imagen, no gestión: Milei 34,9/56,8. [Perfil (18/11)](https://perfil.com/reperfilar/una-encuesta-midio-la-imagen-de-milei-y-otros-dirigentes-el-presidente-tiene-un-568-de-opinion-negativa-ah5hI4S6fvMC) y [El Destape (20/11)](https://eldestapeweb.com/politica/milei-sigue-cayendo-encuestas-conocio-ultimo-ranking-imagen-20261120165830).
+- **AtlasIntel nov-2026 (`atlas-2026-10w`):** [Perfil (18/11)](https://www.perfil.com/politica/encuesta-javier-milei-cae-en-aprobacion-pero-ningun-dirigente-opositor-logra-una-imagen-mayoritariamente-positiva-aW60R8o7bUON) confirma ficha y cifras; se agregaron diez dirigentes a la imagen (solo esa fuente).
+- **Intención de voto:** el esquema no tiene campo propio; la de ESPOP (peronismo 25, LLA 24, indecisos 25) y el balotaje de Mide (Kicillof 42, Milei 39) quedan en `notas`.
+- **Índice UTDT de noviembre:** no publicado al 20/11 (la página del ICG en utdt.edu muestra como último el de octubre).
+- **Confianza en instituciones:** sin mediciones nuevas; sigue QSocial (may-2026).
+- `meta.generado`, `meta.actualizado` y fin de `meta.periodo`: 2026-11-20.
+
+### No cargadas
+- **Zentrix oct-2026 en El Destape (19/11) y Perfil (04/11):** misma ola ya cargada (36,2/55,5).
+- **Zuban Córdoba, Management & Fit, D'Alessio, Synopsis, Analogías, Pulso Research, Opina Argentina, Poliarquía y CB Consultora:** no se encontraron olas con campo en noviembre. Las notas de Zuban que aparecieron en la búsqueda (Ámbito, Canal 12 Misiones) son de agosto y septiembre.
+
+### Pendientes
+- **Índice UTDT de noviembre:** sale hacia fin de mes.
+- **Páginas que no abrieron:** El Destape, 17/11 («Encuesta de noviembre: Milei cayó fuerte y Cristina Kirchner es la sorpresa») y 18/11 («Mano a mano entre Milei y Kicillof»): redirección en bucle, consultora sin identificar. MDZ (16/11, «Las encuestas complican a Milei») no abrió. La nota de El Destape del 13/11 (imagen negativa que «trepó») probablemente sea la de Mide (El Ágora, 11/11, «imagen negativa trepó al 59 %»), sin confirmar.
+- **Siguen faltando:** Management & Fit de octubre y noviembre; modo de la encuesta de Mide; segunda fuente para las negativas de CFK, Macri y Massa en ESPOP y para los poderes Judicial, Senado y Diputados.
+- Siguen pendientes de cortes anteriores: M&F feb-2026, Analogías sep-2026 y Poliarquía sep-2026; método y margen de Analogías oct-2026.

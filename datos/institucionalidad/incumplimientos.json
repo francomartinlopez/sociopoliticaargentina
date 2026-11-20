@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Incumplimientos legales: leyes no ejecutadas, fallos y plazos",
-  "actualizado": "2026-11-13",
+  "actualizado": "2026-11-20",
   "estados_posibles": [
    "vigente sin cumplir",
    "suspendida",
@@ -17,12 +17,12 @@
    "que_establece": "Declara la emergencia en discapacidad hasta 2027. Entre otras cosas, ordena compensar el atraso de los aranceles de los prestadores frente a la inflación 2023-2024 (art. 13) y actualizar las pensiones.",
    "que_hizo_el_gobierno": "El Decreto 681/2025 (BO 22/09/2025) la promulgó, pero su art. 2 la declaró 'suspendida en su ejecución' hasta que el Congreso determine su financiamiento. El 12/12/2025 el Juzgado Federal de Campana declaró inválido ese artículo y ordenó aplicar la ley en todo el país. El 04/02/2026 el gobierno la reglamentó por Decreto 84/2026, al límite del plazo judicial. El decreto crea una nueva pensión no contributiva, ordena auditorías y pasa la Secretaría de Discapacidad a Salud, y aclara que no implica 'reconocer hechos ni derechos'. En febrero de 2026, el Foro Permanente de Discapacidad sostuvo que la compensación del art. 13 no se aplicó y que hay pagos atrasados en Incluir Salud.",
    "estado": "en litigio",
-   "estado_nota": "Lectura propia: hay reglamentación tras un fallo, pero los prestadores denuncian incumplimientos en aranceles. No se encontró si el fallo de Campana quedó firme.",
+   "estado_nota": "Lectura propia: hay reglamentación tras un fallo, pero los prestadores denuncian incumplimientos en aranceles. No se encontró si el fallo de Campana quedó firme. La nueva ley sancionada el 19/11/2026 reemplaza la emergencia por un régimen permanente; el estado se revisará cuando se promulgue y se vea si el Ejecutivo cumple los plazos de pago a prestadores.",
    "fecha": "2025-09-22",
    "ultima_novedad": {
-    "fecha": "2026-11-05",
-    "hecho": "Un plenario de comisiones del Senado (Presupuesto y Población) firmó dictamen del proyecto de 'Fortalecimiento, Sostenibilidad y Eficiencia Permanente del Sistema de Discapacidad', con media sanción de Diputados, que replica casi todo el esquema de la Ley 27.793 sin carácter transitorio y agrega un cronograma de pago de deudas con prestadores. Lo acompañaron LLA, el PJ, el PRO, la UCR y bloques provinciales; Alejandra Vigo anticipó pedidos de cambios porque no se consultó al COFEDIS. Iría al recinto el 19/11. La emergencia vence el 31/12/2026.",
-    "fuente": "https://elargentinodiario.com.ar/politica/05/11/2026/ley-discapacidad-senado-dictamen-19-noviembre/"
+    "fecha": "2026-11-19",
+    "hecho": "El Senado sancionó por unanimidad (71 votos; ausente con licencia Anabel Fernández Sagasti) la ley de Fortalecimiento, Sostenibilidad y Eficiencia Permanente del Sistema de Discapacidad, que ya tenía media sanción de Diputados (237-9-4, según Chequeado). Reemplaza el carácter transitorio de la emergencia de la Ley 27.793 (vence el 31/12/2026) por un régimen permanente: mantiene el nomenclador único con actualización automática de aranceles atada a la movilidad jubilatoria y obliga al Ejecutivo a presentar en 30 días un cronograma de pago de las deudas con prestadores, con un máximo de 90 días para regularizarlas (Minuto Uno). Alejandra Vigo objetó que no repara el atraso real de los aranceles, que estimó en casi 30 %. Falta la promulgación.",
+    "fuente": "https://www.ambito.com/politica/sesion-senado-aprobar-discapacidad-patentes-y-la-ley-tierras-n6346844"
    },
    "posicion_gobierno": "Aplicarla sin financiamiento pondría en riesgo la estabilidad fiscal; la ley no especifica fuentes de recursos (art. 38, Ley 24.156).",
    "fuentes": [
@@ -31,21 +31,24 @@
     "https://www.noticiasnqn.com.ar/noticias/2025/12/12/324912-la-justicia-ordeno-aplicar-de-inmediato-la-ley-de-emergencia-en-discapacidad-y-declaro-invalida-su-suspension",
     "https://www.lagaceta.com.ar/nota/1123041/politica/milei-reglamento-emergencia-discapacidad-reformo-sistema-pensiones.html",
     "https://www.minutouno.com/sociedad/foro-permanente-discapacidad-denuncia-que-persiste-la-crisis-del-sistema-prestacional-n6249330",
-    "https://elargentinodiario.com.ar/politica/05/11/2026/ley-discapacidad-senado-dictamen-19-noviembre/"
+    "https://elargentinodiario.com.ar/politica/05/11/2026/ley-discapacidad-senado-dictamen-19-noviembre/",
+    "https://www.ambito.com/politica/sesion-senado-aprobar-discapacidad-patentes-y-la-ley-tierras-n6346844",
+    "https://www.minutouno.com/politica/por-amplia-mayoria-el-senado-aprobo-la-nueva-ley-discapacidad-n6347277",
+    "https://chequeado.com/el-explicador/nueva-ley-de-discapacidad-que-propone-el-proyecto-que-debate-el-senado-y-cual-es-la-situacion-del-sector/"
    ]
   },
   {
    "id": "ley-27795-universidades",
    "norma_o_fallo": "Ley 27.795 – Financiamiento de la Educación Universitaria y Recomposición del Salario Docente (insistida: Diputados 17/09/2025, Senado 02/10/2025)",
    "que_establece": "Garantiza el financiamiento de las universidades públicas, la recomposición salarial de docentes y no docentes, becas e investigación (arts. 4 a 7).",
-   "que_hizo_el_gobierno": "El Decreto 759/2025 (BO 21/10/2025) la promulgó 'sin perjuicio de lo dispuesto por el artículo 5° de la Ley N° 24.629', lo que suspendió su ejecución hasta que el Congreso defina las fuentes de financiamiento. El 23/12/2025 el Juzgado Contencioso Administrativo Federal N° 11 (juez Martín Cormick) dictó una cautelar a favor del CIN. La Cámara (Sala III) la confirmó y el 25/06/2026 la Corte Suprema rechazó la queja del Estado. El 01/09/2026 el juez extendió la cautelar a la UBA, y el 06/10/2026 declaró inconstitucional el Decreto 759/2025 en la sentencia de fondo y ordenó cumplir la ley 'de inmediato'. En paralelo, el 10/06/2026 el gobierno firmó un acuerdo con el CIN y los gremios: 24,33 % de aumento salarial en dos tramos, 20 % más para gastos de funcionamiento y $50.000 millones para hospitales universitarios.",
+   "que_hizo_el_gobierno": "El Decreto 759/2025 (BO 21/10/2025) la promulgó 'sin perjuicio de lo dispuesto por el artículo 5° de la Ley N° 24.629', lo que suspendió su ejecución hasta que el Congreso defina las fuentes de financiamiento. El 23/12/2025 el Juzgado Contencioso Administrativo Federal N° 11 (juez Martín Cormick) dictó una cautelar a favor del CIN. La Cámara (Sala III) la confirmó y el 25/06/2026 la Corte Suprema rechazó la queja del Estado. El 01/09/2026 el juez extendió la cautelar a la UBA, y el 06/10/2026 declaró inconstitucional el Decreto 759/2025 en la sentencia de fondo y ordenó cumplir la ley 'de inmediato'. En paralelo, el 10/06/2026 el gobierno firmó un acuerdo con el CIN y los gremios: 24,33 % de aumento salarial en dos tramos, 20 % más para gastos de funcionamiento y $50.000 millones para hospitales universitarios. El 14/10/2026 Cormick impuso multas de $100.000 diarios al jefe de Gabinete, Diego Santilli, por no cumplir la cautelar en el plazo de cinco días fijado el 22/09; la Sala III de la Cámara las dejó en suspenso al día siguiente, al tramitar la apelación con efecto suspensivo. El 20/10 la misma Sala admitió una queja del Estado y habilitó la apelación contra la decisión de seguir ejecutando la cautelar, sin opinar sobre si se cumplió.",
    "estado": "en litigio",
-   "estado_nota": "Sentencia de primera instancia del 06/10/2026, apelada por el Estado: el juez concedió el recurso con efecto suspensivo sobre la sentencia, pero la cautelar (salarios, becas y gastos de funcionamiento) sigue en ejecución. Resuelve la Cámara Contencioso Administrativo Federal.",
+   "estado_nota": "Sentencia de primera instancia del 06/10/2026, apelada por el Estado (recurso concedido con efecto suspensivo). La cautelar sigue formalmente vigente, pero el Gobierno sostiene que ya la cumplió y la Sala III tiene en trámite dos apelaciones sobre su ejecución y las multas a Santilli (suspendidas desde el 15/10). Al 20/11 no se encontró resolución de la Cámara.",
    "fecha": "2025-10-21",
    "ultima_novedad": {
-    "fecha": "2026-10-09",
-    "hecho": "Cormick concedió la apelación del Estado contra la sentencia del 06/10 con efecto suspensivo, y aclaró que la cautelar sigue vigente. Los gremios universitarios (CONADU Histórica, FAGDUT, FATUN, COAD) iniciaron paros el 28/10 por el cumplimiento de la ley.",
-    "fuente": "https://www.iprofesional.com/legales/466299-fondos-universitarios-justicia-mantiene-salarios-becas-gobierno"
+    "fecha": "2026-10-20",
+    "hecho": "La Sala III de la Cámara Contencioso Administrativo Federal admitió la queja del Estado y habilitó su apelación contra la decisión de Cormick de seguir ejecutando la cautelar; antes (15/10) había suspendido las multas diarias a Santilli. Antecedente que faltaba; se incorpora en el corte del 20/11/2026. Sin novedades judiciales entre el 14/11 y el 20/11.",
+    "fuente": "https://www.a24.com/politica/ley-financiamiento-universitario-la-justicia-acepto-una-nueva-apelacion-del-gobierno-n1608235"
    },
    "posicion_gobierno": "La ley no tiene fuente de financiamiento. En el juicio, el Estado sostuvo que el acuerdo salarial del 10/06/2026 dejó sin sustento la cautelar.",
    "fuentes": [
@@ -53,7 +56,10 @@
     "https://www.palabrasdelderecho.com.ar/articulo/7040/La-Justicia-declaro-inconstitucional-el-decreto-que-freno-la-Ley-de-Financiamiento-Universitario-y-ordeno-aplicarla-de-inmediato",
     "https://www.palabrasdelderecho.com.ar/articulo/6953/Financiamiento-Universitario-admitieron-una-cautelar-en-favor-de-la-UBA",
     "https://www.losandes.com.ar/politica/financiamiento-universitario-la-corte-suprema-dejo-firme-la-cautelar-que-obliga-al-estado-aplicar-la-ley-n5996283",
-    "https://www.canal26.com/politica/2025/12/23/reves-para-milei-frenaron-el-decreto-del-gobierno-que-suspendia-la-ley-de-financiamiento-universitario/"
+    "https://www.canal26.com/politica/2025/12/23/reves-para-milei-frenaron-el-decreto-del-gobierno-que-suspendia-la-ley-de-financiamiento-universitario/",
+    "https://www.iprofesional.com/legales/466705-multas-gobierno-universidades-suspendida-respiro-inesperado",
+    "https://www.a24.com/politica/ley-financiamiento-universitario-la-justicia-acepto-una-nueva-apelacion-del-gobierno-n1608235",
+    "https://www.ellitoral.com/politica/financiamiento-universitario-medida-cautelar-universidades-publicas-leydefinanciamientouniversitario-medidacautelar-martincormick-salariosdocentes-ministeriodecapitalhumano-becasestudiantiles_0_lEHKaDNIpq.html"
    ]
   },
   {
@@ -94,15 +100,17 @@
     "nota": "Cálculo propio: 9 meses en 2024, 9 en 2025 y 8 en 2026 (marzo a octubre), menos 7 informes (1+5+1+0). No descuenta prórrogas ni sesiones extraordinarias."
    },
    "ultima_novedad": {
-    "fecha": "2026-10-28",
-    "hecho": "Santilli acordó presentar su primer informe en el Senado el 25/11/2026, a 17 meses del último informe de un jefe de Gabinete en esa cámara. Hasta el 13/11 no concurrió a ninguna cámara.",
-    "fuente": "https://www.infobae.com/politica/2026/10/29/diego-santilli-presentara-su-primer-informe-de-gestion-en-el-senado-el-25-de-noviembre/"
+    "fecha": "2026-11-20",
+    "hecho": "Se confirmó para el miércoles 25/11 (desde las 15) el primer informe de Santilli en el Senado. Recibió 1.659 preguntas de doce bloques, agrupadas en 1.287 consultas (Perfil); Parlamentario habla de más de 1.600. Hasta el 20/11 no concurrió a ninguna cámara, por lo que el conteo no cambia.",
+    "fuente": "https://www.parlamentario.com/2026/11/20/santilli-dara-su-primer-informe-de-gestion-en-el-senado/"
    },
    "posicion_gobierno": "El entorno de Santilli invoca su 'reciente desembarco en el ministerio'.",
    "fuentes": [
     "https://chequeado.com/el-explicador/manuel-adorni-ira-por-primera-vez-al-congreso-los-jefes-de-gabinete-que-mas-cumplieron-con-esta-obligacion-constitucional/",
     "https://www.lanacion.com.ar/politica/crece-el-malestar-en-el-senado-por-la-demora-de-santilli-en-concurrir-a-brindar-su-informe-nid20102026/",
-    "https://www.noticiasdelacalle.com.ar/noticias/2026/09/17/195202-el-pj-exige-que-santilli-vaya-al-senado-hace-15-meses-que-no-viene-un-jefe-de-gabinete"
+    "https://www.noticiasdelacalle.com.ar/noticias/2026/09/17/195202-el-pj-exige-que-santilli-vaya-al-senado-hace-15-meses-que-no-viene-un-jefe-de-gabinete",
+    "https://www.parlamentario.com/2026/11/20/santilli-dara-su-primer-informe-de-gestion-en-el-senado/",
+    "https://www.perfil.com/politica/diego-santilli-llega-al-congreso-para-responder-1659-preguntas-sobre-la-gestion-de-javier-milei-aLVv39y4gnx4"
    ]
   },
   {
@@ -121,11 +129,12 @@
   }
  ],
  "faltantes": [
-  "Grado de cumplimiento efectivo de la cautelar sobre la Ley 27.795 (los gremios universitarios reclaman su cumplimiento).",
+  "Grado de cumplimiento efectivo de la cautelar sobre la Ley 27.795 (el Gobierno dice que la cumplió; los gremios universitarios reclaman su cumplimiento).",
   "Si el fallo de Campana sobre la Ley 27.793 quedó firme o fue apelado, y el estado de los aranceles en 2026.",
   "No se encontraron otros fallos firmes incumplidos por el Ejecutivo con fuente verificable.",
-  "Resolución del amparo colectivo del Garrahan sobre la Ley 27.796 (la emergencia ya venció el 21/10/2026): no se encontró al 13/11.",
-  "Ley 27.795: no se encontró resolución de la Cámara sobre la apelación del Estado al 13/11.",
-  "Ley de discapacidad: tratamiento en el recinto del Senado, previsto para el 19/11 (sin cambios entre el 07/11 y el 13/11)."
+  "Resolución del amparo colectivo del Garrahan sobre la Ley 27.796 (la emergencia ya venció el 21/10/2026): no se encontró al 20/11.",
+  "Ley 27.795: no se encontró resolución de la Cámara (Sala III) sobre la apelación de la sentencia ni sobre la ejecución de la cautelar y las multas al 20/11.",
+  "Nueva ley de discapacidad (sancionada el 19/11/2026): promulgación, número de ley y si deroga expresamente la Ley 27.793; cumplimiento de los plazos de pago a prestadores.",
+  "Informe de Santilli en el Senado previsto para el 25/11/2026: se actualizará el conteo del art. 101 si ocurre."
  ]
 }

@@ -2,7 +2,7 @@
  "meta": {
   "titulo": "Alineamiento de los senadores con el gobierno nacional",
   "periodo": "desde el 10/12/2025",
-  "actualizado": "2026-10-25",
+  "actualizado": "2026-11-20",
   "regla": "Por senador: votos coincidentes con la postura del gobierno / votos emitidos (afirmativo, negativo o abstención). La abstención vale medio voto y las ausencias no cuentan. Por provincia: promedio simple de sus 3 senadores. Afín ≥ 2/3 (66,7 %), opositora ≤ 1/3 (33,3 %), neutral entre ambos.",
   "postura_gobierno": "En todas las votaciones incluidas el gobierno impulsaba el proyecto o el pliego, así que el voto alineado es siempre el afirmativo.",
   "indice_alternativo": "pct_alineado_solo_disputadas excluye las votaciones casi unánimes, en las que el lado ganador sumó 90 % o más de los votos emitidos (Mercosur–UE 69-3 y los dos bloques de pliegos judiciales 64-0). Esas votaciones suben el índice de todos por igual y no muestran alineamiento.",
@@ -10,7 +10,8 @@
   "advertencias": [
    "El sitio del Senado publica actas nominales solo hasta el 04/06/2026. Las votaciones posteriores salen de listas de prensa.",
    "Inocencia Fiscal (dic. 2025) e Inocencia Fiscal II (sep. 2026) no tienen lista nominal publicada; entran solo los votos individuales que se encontraron.",
-   "El senador Juan Carlos Pagotto (LLA, La Rioja) murió el 29/09/2026; sus votos se mantienen y su reemplazante se suma desde que asuma."
+   "El senador Juan Carlos Pagotto (LLA, La Rioja) murió el 29/09/2026; sus votos se mantienen y su reemplazante se suma desde que asuma.",
+   "Votaciones del Senado sin lista nominal completa al 20/11/2026, que no se computan: Salud Mental (29/10/2026, 42-21-0) y Propiedad Privada, sanción con los cambios de Diputados (19/11/2026, 42-26-0). La ley de Discapacidad (19/11/2026, 71-0-0) fue unánime entre los presentes. Detalle en FUENTES.md."
   ]
  },
  "votaciones": [

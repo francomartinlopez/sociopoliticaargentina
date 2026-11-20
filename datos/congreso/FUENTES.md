@@ -1,6 +1,6 @@
 # Fuentes y faltantes · datos/congreso
 
-Actualizado: 2026-11-13. Cada número de `votaciones.json` y `ejecutivo.json` lleva su URL al lado. Este archivo resume de dónde salió todo y qué falta.
+Actualizado: 2026-11-20. Cada número de `votaciones.json` y `ejecutivo.json` lleva su URL al lado. Este archivo resume de dónde salió todo y qué falta.
 
 ## Fuentes usadas
 
@@ -108,4 +108,28 @@ La Capital, Los Andes, El Economista, Ámbito, Chequeado, Noticias NQN, Diario d
 - **Base Infoleg de noviembre:** cuando se publique, cargar los decretos firmados el 30-31/10 y los DNU de noviembre.
 - **Lista nominal de Salud Mental (Senado, 29/10, 42-21-0):** senado.gob.ar sigue con 403 desde la shell (13/11).
 - **Presupuesto 2027:** dictamen del 17/11 y sesión del 25/11. **PASO 2027:** posible sesión del Senado. **Discapacidad:** posible sesión del Senado la semana del 16/11.
+- Siguen vigentes los faltantes de la sección «Faltantes».
+
+## Corte del 20/11/2026
+- **Propiedad Privada: sancionada.** El Senado aceptó el 19/11/2026 los cambios de Diputados (restituyen la Ley de Tierras Rurales 26.737 y dejan sin efecto el art. 154 del DNU 70/2023) con **42-26-0**. Fuentes: [A24](https://www.a24.com/politica/el-senado-aprobo-el-proyecto-inviolabilidad-la-propiedad-privada-n1618276) (0 abstenciones), [La Nación](https://www.lanacion.com.ar/politica/el-senado-aprobo-la-reforma-del-regimen-de-propiedad-privada-que-restablece-la-ley-de-tierras-nid19112026/), [Diario Río Negro](https://www.rionegro.com.ar/politica/en-vivo-senado-hoy-19-de-noviembre-cambios-en-discapacidad-ley-de-patentes-y-propiedad-privada-el-debate-minuto-a-minuto-4804270/) (0 abstenciones), [Mejor Informado](https://www.mejorinformado.com/nacionales/leyes-discapacidad-propiedad-privada-votaron-senadores-neuquen-rio-negro_1795193825) y [Desarrollo Zonal](https://desarrollozonal.com/el-senado-convirtio-en-ley-la-nueva-norma-de-discapacidad-y-otras-iniciativas/). Ausentes no publicados (4 por diferencia). Se agregó la votación al ítem `propiedad-privada-2026` y se cambió el `estado`.
+- **Nueva votación: Ley de Discapacidad** (régimen permanente; ítem nuevo `ley-discapacidad-2026`, impulsor gobierno: dictamen oficialista de LLA).
+  - Diputados, 21/10/2026: **237-9-4** ([Parlamentario](https://www.parlamentario.com/2026/10/22/con-amplio-con-consenso-se-aprobo-la-ley-de-fortalecimiento-al-sistema-de-discapacidad/), [Al Día Argentina](https://aldiaargentina.microjuris.com/2026/10/22/actualidad-diputados-aprobo-la-nueva-ley-de-discapacidad-y-giro-el-proyecto-al-senado/), El Litoral). Faltaba en los cortes anteriores. Las notas son del 22/10 y hablan de «este miércoles».
+  - Senado, 19/11/2026: **71-0-0**, sanción sin cambios ([Perfil](https://www.perfil.com/politica/el-senado-sanciono-por-unanimidad-la-ley-de-discapacidad-aDCMV1g8TxqC), Mejor Informado, [La Nación](https://www.lanacion.com.ar/politica/el-senado-sanciono-la-ley-de-discapacidad-y-la-oposicion-reclamo-al-gobierno-que-cumpla-con-su-nid19112026/), Desarrollo Zonal). Un ausente (Fernández Sagasti, licencia), **solo según Perfil**.
+- **Presupuesto 2027 (ítem nuevo `presupuesto-2027`, sin votaciones):** dictamen de mayoría del 17/11/2026 con 27 firmas (20 de LLA y 7 de aliados) y dictámenes de minoría de UxP y Provincias Unidas. La sesión en Diputados está prevista para el 25/11 ([Parlamentario](https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/), [El Sol](https://www.elsol.com.ar/el-pais/el-oficialismo-firmo-el-dictamen-de-mayoria-del-presupuesto-2027/), [Mundo Empresarial](https://mundoempresarial.ar/presupuesto-2027-dictamen-aprobado-y-debate-en-diputados-el-25-de-noviembre/)).
+- **PASO 2027:** sin votación, pero con dictamen. El 18/11 Asuntos Constitucionales del Senado firmó la suspensión de las PASO 2027, junto con la eliminación de la veda, Ficha Limpia permanente y la baja del financiamiento de campañas. Noticias NQN cuenta 11 firmas, 3 de ellas en disidencia; Parlamentario nombra 8 y dice que faltaban firmas. Va al recinto el 26/11 ([Parlamentario](https://www.parlamentario.com/2026/11/18/reforma-electoral-el-senado-dictamino-el-proyecto-y-lo-lleva-al-recinto-el-26-de-noviembre/), [Noticias NQN](https://www.noticiasnqn.com.ar/noticias/2026/11/18/361425-el-senado-firmo-el-dictamen-para-suspender-las-paso-de-2027-y-eliminar-la-veda-electoral)). Se actualizaron el `estado`, las `fuentes_estado` y la `nota`.
+- **Diputados, 18/11:** se cayó por falta de quórum la sesión especial por la Ley de Defensa de la Soberanía («Ley Malvinas») y la Carta Orgánica del BCRA. Hubo 126 presentes de 129 necesarios ([El Tribuno](https://eltribuno.com/nacionales/2026-11-19-0-0-0-sin-apoyo-aliado-se-cayo-la-sesion-en-diputados-para-trata-la-ley-malvinas), [El Esquiú](https://www.elesquiu.com/politica/2026/11/18/reves-para-el-gobierno-se-cayo-la-sesion-en-diputados-por-la-ley-malvinas-y-el-banco-central-603893.html)). No hubo votaciones.
+- **No cargadas (no están entre las más importantes, o les faltan datos):** se votaron en el Senado el 19/11:
+  - Tratado de Cooperación en materia de Patentes: 47-22-0 (Diario Río Negro, Desarrollo Zonal);
+  - cabotaje y marina mercante: media sanción 42-24 (solo Desarrollo Zonal);
+  - Ley Joaquín: 68 afirmativos;
+  - ascenso del jefe de la Casa Militar: 59-3-1.
+- **Salud Mental:** sigue sin lista nominal; no se encontró tratamiento en Diputados.
+- **DNU firmados:** la Base Infoleg **no tuvo versión nueva** (la API de datos.jus.gob.ar sigue dando el 02/11/2026; consulta del 20/11). Se agregó `serie_mensual[2026-11]` con `dnu_firmados` null y el **DNU 1391/2026** por prensa (firmado el 18/11 y publicado en el BO el 19/11): modifica el Presupuesto 2026, amplía en $78,7 billones la autorización de crédito público, refuerza ANSES y suma $6.157 millones a la SIDE ([Radio Estación](https://www.radioestacion.com.ar/el-gobierno-modifico-el-presupuesto-2026-y-amplio-en-787-billones-el-tope-de-endeudamiento/), [Análisis Digital](https://www.analisisdigital.com.ar/nacionales/2026/11/20/milei-dispuso-un-aumento-de-6157-millones-en-el-presupuesto-de-la-side)). No se validó con el texto. `meta.dnu_firmados_fuente.control_2026_11_20` y la nota de vetos quedaron actualizados.
+- **Vetos e insistencias:** no se encontró ninguno nuevo. Los vetos de 2026 siguen en null.
+
+### Pendientes
+- **Base Infoleg de noviembre:** cuando se publique, cargar los decretos firmados el 30-31/10 y los DNU de noviembre (incluido el 1391/2026), y validarlos con el texto.
+- **Validar octubre:** quedan los 141 textos que faltan en argentina.gob.ar. No se repitió la consulta en este corte.
+- **Ausentes de Propiedad Privada (19/11)** y segunda fuente del ausente de Discapacidad en el Senado. Faltan el acta oficial y las listas nominales de las dos votaciones.
+- **Próxima semana:** Presupuesto 2027 en Diputados (25/11) y PASO 2027 en el Senado (26/11). Carta Orgánica del BCRA y Ley Malvinas: sin nueva fecha.
 - Siguen vigentes los faltantes de la sección «Faltantes».

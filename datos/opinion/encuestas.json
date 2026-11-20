@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generado": "2026-11-13",
+  "generado": "2026-11-20",
   "periodo": [
    "2025-11-01",
-   "2026-11-13"
+   "2026-11-20"
   ],
   "criterio_inclusion": "Encuestas nacionales con al menos fechas de campo o n informados, de encuestadoras que publican ficha técnica. Cada número tiene URL y fecha de la fuente.",
   "metodo_promedio": "Promedio aritmético simple (sin ponderar por n ni por encuestadora) de aprobación y desaprobación de las encuestas con tipo_medicion='gestion' cuya fecha de fin de campo cae en el mes. Se excluyen: mediciones de imagen del presidente (Opina Argentina, Giacobbe), encuestas sin fecha de campo conocida, y olas sin cifras. Las olas de AtlasIntel y D'Alessio se asignan por fin de campo, no por el rótulo del informe (ver mes_etiqueta_informe). Redondeo a 1 decimal.",
@@ -15,12 +15,13 @@
    "Confianza en instituciones: la única medición nacional por institución con varias instituciones es QSocial (mayo 2026, sin Justicia ni Medios). Zentrix dic-2025 solo mide el INDEC. Latinobarómetro 2026 se publicó en octubre, pero no se encontraron las cifras de la Argentina por institución.",
    "Sin fecha de campo (fuera del promedio): Pulso Research mar-2026, Zuban Córdoba mar/jul/ago-2026, Zentrix ago-2026, D'Alessio jul-2026. Los informes de zubancordoba.com (PDF) no se pudieron abrir.",
    "Octubre 2026 incluye una encuesta con n y fechas de campo pero sin método ni margen informados (Analogías), con el mismo criterio que analogias-2026-02.",
-   "Noviembre 2026: al corte del 13/11 hay una sola encuesta con campo terminado en noviembre (AtlasIntel, 5 al 9/11). El promedio del mes figura con alerta por tener menos de tres encuestadoras."
+   "Noviembre 2026: al corte del 20/11 hay tres encuestas con campo terminado en noviembre (AtlasIntel 5-9/11, ESPOP-UdeSA 4-12/11 y Equipo Mide 28/10-6/11). Mide no informa el modo de la encuesta. Giacobbe (28/10-2/11) mide solo imagen y queda fuera del promedio."
   ],
   "verificacion_2026_10_25": "Revisado contra las fuentes primarias: dalessio-2025-12 (PDF de D'Alessio: 23-28/12, n=1.000, 46/53) y atlas-2025-11 (Bloomberg Línea: 22-27/11, n=3.111, ±2, 42,6/52). Se agregaron zentrix-2025-12, zentrix-2026-08, zentrix-2026-09, pulso-2026-03 y zuban-2026-03; se completaron las fichas de mf-2026-07, zentrix-2026-07, espop-2026-10, zuban-2026-07 y zuban-2026-09.",
-  "actualizado": "2026-11-13",
+  "actualizado": "2026-11-20",
   "cambios_2026_11_06": "Se agregaron zentrix-2026-10, analogias-2026-10 y pulso-2026-10 (todas con campo en octubre). Octubre pasa de 5 a 8 encuestadoras. Sin encuestas con campo en noviembre.",
-  "cambios_2026_11_13": "Se agregó atlas-2026-10w (campo 5 al 9/11, rotulada octubre). Noviembre entra en promedio_mensual con una sola encuestadora y alerta. Se corrigió la ficha de pulso-2026-10 (campo 10 al 17/10, 1.500 casos, online, ±3,0, según Perfil); sus cifras no cambian y octubre queda igual."
+  "cambios_2026_11_13": "Se agregó atlas-2026-10w (campo 5 al 9/11, rotulada octubre). Noviembre entra en promedio_mensual con una sola encuestadora y alerta. Se corrigió la ficha de pulso-2026-10 (campo 10 al 17/10, 1.500 casos, online, ±3,0, según Perfil); sus cifras no cambian y octubre queda igual.",
+  "cambios_2026_11_20": "Se agregaron espop-2026-11 (campo 4 al 12/11, 34/62), mide-2026-10w (campo 28/10 al 6/11, rotulada octubre, 31/55) y giacobbe-2026-11 (solo imagen, fuera del promedio). Noviembre pasa de 1 a 3 encuestadoras: 33,7 % de aprobación y 59,2 % de desaprobación, sin alerta. Se sumaron a atlas-2026-10w la imagen de diez dirigentes más y Perfil como cruce de la ficha. Índice UTDT de noviembre: no publicado al 20/11."
  },
  "promedio_mensual": [
   {
@@ -191,14 +192,16 @@
   },
   {
    "mes": "2026-11",
-   "aprobacion": 36.2,
-   "desaprobacion": 60.6,
-   "n_encuestas": 1,
-   "n_encuestadoras": 1,
+   "aprobacion": 33.7,
+   "desaprobacion": 59.2,
+   "n_encuestas": 3,
+   "n_encuestadoras": 3,
    "encuestas": [
-    "atlas-2026-10w"
+    "atlas-2026-10w",
+    "espop-2026-11",
+    "mide-2026-10w"
    ],
-   "alerta": "menos de 3 encuestadoras con ficha en el mes"
+   "alerta": null
   }
  ],
  "encuestas": [
@@ -2839,6 +2842,46 @@
     "Mauricio Macri": {
      "positiva": 24,
      "negativa": 66
+    },
+    "Sergio Massa": {
+     "positiva": 26,
+     "negativa": 63
+    },
+    "Jorge Macri": {
+     "positiva": 23,
+     "negativa": 63
+    },
+    "Martín Menem": {
+     "positiva": 22,
+     "negativa": 66
+    },
+    "Santiago Caputo": {
+     "positiva": 21,
+     "negativa": 64
+    },
+    "Victoria Villarruel": {
+     "positiva": 18,
+     "negativa": 59
+    },
+    "Juan Schiaretti": {
+     "positiva": 15,
+     "negativa": 54
+    },
+    "Karina Milei": {
+     "positiva": 14,
+     "negativa": 73
+    },
+    "Martín Lousteau": {
+     "positiva": 12,
+     "negativa": 67
+    },
+    "Horacio Rodríguez Larreta": {
+     "positiva": 12,
+     "negativa": 71
+    },
+    "Alberto Fernández": {
+     "positiva": 10,
+     "negativa": 81
     }
    },
    "problemas": {
@@ -2859,10 +2902,184 @@
     "https://eleconomista.com.ar/politica/encuesta-demoledora-milei-rechazo-supera-60-hay-dato-alarma-gobierno-n99658",
     "https://www.politicargentina.com/notas/202611/77131-milei-cae-en-las-encuestas-606-lo-desaprueba-y-lidera-cristina.html",
     "https://www.miperiodico.com.ar/2026/11/13/milei-pierde-apoyo-encuesta-noviembre/",
-    "https://www.bloomberg.com/news/articles/2026-11-13/argentina-milei-pierde-apoyo-y-desempleo-es-la-mayor-preocupacion-mwet2oi8"
+    "https://www.bloomberg.com/news/articles/2026-11-13/argentina-milei-pierde-apoyo-y-desempleo-es-la-mayor-preocupacion-mwet2oi8",
+    "https://www.perfil.com/politica/encuesta-javier-milei-cae-en-aprobacion-pero-ningun-dirigente-opositor-logra-una-imagen-mayoritariamente-positiva-aW60R8o7bUON"
    ],
-   "notas": "Rotulada 'octubre 2026' según El Economista; campo en noviembre, por eso cuenta en noviembre. Ficha (5 al 9/11, 2.364 casos, online, ±2 al 95 %) en Bloomberg Línea y Mi Periódico; campo y n coinciden en El Economista y Política Argentina. Aprobación 36,2 y desaprobación 60,6 (ns/nc 3,2) en El Economista y Política Argentina; Bloomberg Línea solo da imagen. Evaluación de la gestión (El Economista): 28,9 buena o excelente, 15,4 regular, 55,7 mala o muy mala. Imagen de Milei 36/62 (antes 38/59) en Bloomberg Línea y El Economista; Kicillof 39/54 en ambas; CFK, Bregman, Bullrich y Macri con negativa solo en El Economista (Política Argentina coincide en las positivas). Problemas (respuesta múltiple) de El Economista; Bloomberg Línea confirma desempleo primero, cerca de la mitad.",
+   "notas": "Rotulada 'octubre 2026' según El Economista; campo en noviembre, por eso cuenta en noviembre. Ficha (5 al 9/11, 2.364 casos, online, ±2 al 95 %) en Bloomberg Línea y Mi Periódico; campo y n coinciden en El Economista y Política Argentina. Aprobación 36,2 y desaprobación 60,6 (ns/nc 3,2) en El Economista y Política Argentina; Bloomberg Línea solo da imagen. Evaluación de la gestión (El Economista): 28,9 buena o excelente, 15,4 regular, 55,7 mala o muy mala. Imagen de Milei 36/62 (antes 38/59) en Bloomberg Línea y El Economista; Kicillof 39/54 en ambas; CFK, Bregman, Bullrich y Macri con negativa solo en El Economista (Política Argentina coincide en las positivas). Problemas (respuesta múltiple) de El Economista; Bloomberg Línea confirma desempleo primero, cerca de la mitad. Corte 20/11/2026: Perfil (18/11) confirma ficha (2.364 casos, 5 al 9/11, reclutamiento digital aleatorio Atlas RDR, ±2 al 95 %) y cifras (36,2/60,6/3,2; medición anterior 39/57), y publica la imagen de 16 dirigentes. Las seis ya cargadas coinciden; las diez nuevas (Massa a Alberto Fernández) salen solo de Perfil (replicada por Radio Franca, 18/11).",
    "en_promedio": true
+  },
+  {
+   "id": "espop-2026-11",
+   "encuestadora": "Universidad de San Andrés (ESPOP-LOOP)",
+   "campo_inicio": "2026-11-04",
+   "campo_fin": "2026-11-12",
+   "n": 1003,
+   "metodo": "online, mayores de 18 conectados a internet; muestra estratificada por región con cuotas de NSE y edad, ponderada por voto oct-2025",
+   "margen_error_pp": 3.15,
+   "aprobacion": 34,
+   "desaprobacion": 62,
+   "tipo_medicion": "gestion",
+   "mes_etiqueta_informe": null,
+   "imagen_dirigentes": {
+    "Patricia Bullrich": {
+     "positiva": 36,
+     "negativa": null
+    },
+    "Javier Milei": {
+     "positiva": 31,
+     "negativa": 62
+    },
+    "Cristina Fernández de Kirchner": {
+     "positiva": 31,
+     "negativa": 62
+    },
+    "Myriam Bregman": {
+     "positiva": 31,
+     "negativa": null
+    },
+    "Victoria Villarruel": {
+     "positiva": 31,
+     "negativa": null
+    },
+    "Axel Kicillof": {
+     "positiva": 30,
+     "negativa": null
+    },
+    "Mauricio Macri": {
+     "positiva": 28,
+     "negativa": 63
+    },
+    "Sergio Massa": {
+     "positiva": 23,
+     "negativa": 68
+    }
+   },
+   "problemas": {
+    "Falta de trabajo": 41,
+    "Bajos salarios": 36,
+    "Corrupción": 32,
+    "Pobreza": 29
+   },
+   "confianza_instituciones": {},
+   "fuente_url": "https://elargentinodiario.com.ar/politica/19/11/2026/encuesta-udesa-62-reprueba-a-milei-y-4-de-cada-10-no-llegan-a-fin-de-mes/",
+   "fuente_fecha": "2026-11-19",
+   "fuentes_cruce": [
+    "https://infoban.com.ar/16/11/2026/encuesta-de-la-universidad-de-san-andres-el-62-desaprueba-a-milei-y-crece-el-malestar-por-la-situacion-economica",
+    "https://urgente24.com/actualidad/otra-encuesta-datos-preocupantes-milei-insatisfaccion-y-pesimismo-n637025",
+    "https://noticias.perfil.com/noticias/politica/encuesta-milei-tiene-62-por-ciento-de-imagen-negativa-y-31-de-positiva.phtml"
+   ],
+   "notas": "Aprobación 34/62 (igual que desde abril, según El Argentino Diario), campo 4 al 12/11 y n = 1.003 coinciden en El Argentino Diario (19/11), InfoBAN (16/11), Urgente24 (18/11) y Noticias (20/11). Método y margen (±3,15 para 1.000 casos) de InfoBAN y Noticias. Satisfacción con la marcha del país 28/69 y con la política económica 26. Problemas: Pobreza 29 en El Argentino Diario y Urgente24, 31 en InfoBAN; se usa 29. Satisfacción con los poderes: Ejecutivo 23 en Urgente24 y Noticias; Judicial, Senado y Diputados solo en Urgente24 (coinciden con las variaciones contra octubre). Imagen: positivas de Bullrich, Milei, Bregman, Villarruel, CFK y Kicillof en varias fuentes; Milei negativa 62 en todas; negativas de CFK, Macri y Massa, y positivas de Macri y Massa, solo en Noticias. Karina Milei negativa 71 y Caputo negativa 59 (sin positiva). Intención de voto 2027 (El Argentino Diario): peronismo 25, LLA 24, FIT 4, Provincias Unidas 3, indecisos 25.",
+   "en_promedio": true,
+   "satisfaccion_poderes": {
+    "Poder Ejecutivo": 23,
+    "Poder Judicial": 17,
+    "Senado": 15,
+    "Cámara de Diputados": 14
+   }
+  },
+  {
+   "id": "mide-2026-10w",
+   "encuestadora": "Equipo Mide",
+   "campo_inicio": "2026-10-28",
+   "campo_fin": "2026-11-06",
+   "n": 1911,
+   "metodo": null,
+   "margen_error_pp": 2.1,
+   "aprobacion": 31,
+   "desaprobacion": 55,
+   "tipo_medicion": "gestion",
+   "mes_etiqueta_informe": "2026-10",
+   "imagen_dirigentes": {
+    "Axel Kicillof": {
+     "positiva": 41,
+     "negativa": 54
+    },
+    "Cristina Fernández de Kirchner": {
+     "positiva": 40,
+     "negativa": 58
+    },
+    "Javier Milei": {
+     "positiva": 39,
+     "negativa": 59
+    },
+    "Myriam Bregman": {
+     "positiva": 39,
+     "negativa": 46
+    },
+    "Sergio Massa": {
+     "positiva": 33,
+     "negativa": 63
+    },
+    "Mauricio Macri": {
+     "positiva": 31,
+     "negativa": 65
+    }
+   },
+   "problemas": {},
+   "confianza_instituciones": {},
+   "fuente_url": "https://perfil.com/politica/una-nueva-encuesta-midio-un-escenario-de-balotaje-entre-javier-milei-y-axel-kicillof-aeQal6n8OmaF",
+   "fuente_fecha": "2026-11-17",
+   "fuentes_cruce": [
+    "https://elagora.digital/argentina/encuesta-mide-2026-balotaje-javier-milei-axel-kicillof/"
+   ],
+   "notas": "Informe rotulado 'Estudio Nacional octubre 2026'; campo hasta el 6/11, por eso cuenta en noviembre. Gestión: 31 positiva, 14 regular, 55 negativa (45 muy mala); coinciden Perfil (17/11) y El Ágora (11/11), igual que n y campo. Margen ±2,1 y ponderación (género, región, edad, educación, NSE y voto 2023) solo en Perfil; modo no informado. Imagen de Milei 39/59 en ambas; resto de los dirigentes solo en El Ágora. Balotaje (El Ágora): Kicillof 42, Milei 39, blanco/nulo 12, indecisos 7. No está en la lista objetivo; entra con el mismo criterio que mide-2026-09.",
+   "en_promedio": true
+  },
+  {
+   "id": "giacobbe-2026-11",
+   "encuestadora": "Giacobbe & Asociados",
+   "campo_inicio": "2026-10-28",
+   "campo_fin": "2026-11-02",
+   "n": 2500,
+   "metodo": "encuesta a dispositivos móviles, cuestionario estructurado; cuotas de género, edad, estudios, ingresos y región (secciones electorales en PBA y comunas en CABA)",
+   "margen_error_pp": 2,
+   "aprobacion": 34.9,
+   "desaprobacion": 56.8,
+   "tipo_medicion": "imagen_presidente",
+   "mes_etiqueta_informe": null,
+   "imagen_dirigentes": {
+    "Axel Kicillof": {
+     "positiva": 35.1,
+     "negativa": 53.5
+    },
+    "Patricia Bullrich": {
+     "positiva": 35.1,
+     "negativa": 51.1
+    },
+    "Javier Milei": {
+     "positiva": 34.9,
+     "negativa": 56.8
+    },
+    "Cristina Fernández de Kirchner": {
+     "positiva": 26.6,
+     "negativa": 56.1
+    },
+    "Sergio Massa": {
+     "positiva": 21.8,
+     "negativa": 54
+    },
+    "Mauricio Macri": {
+     "positiva": 18.3,
+     "negativa": 58.9
+    },
+    "Victoria Villarruel": {
+     "positiva": 16.3,
+     "negativa": 51.7
+    },
+    "Máximo Kirchner": {
+     "positiva": 12.4,
+     "negativa": 60.7
+    }
+   },
+   "problemas": {},
+   "confianza_instituciones": {},
+   "fuente_url": "https://perfil.com/reperfilar/una-encuesta-midio-la-imagen-de-milei-y-otros-dirigentes-el-presidente-tiene-un-568-de-opinion-negativa-ah5hI4S6fvMC",
+   "fuente_fecha": "2026-11-18",
+   "fuentes_cruce": [
+    "https://eldestapeweb.com/politica/milei-sigue-cayendo-encuestas-conocio-ultimo-ranking-imagen-20261120165830"
+   ],
+   "notas": "Mide imagen del presidente, no aprobación de gestión: fuera del promedio (aprobacion/desaprobacion = imagen positiva/negativa de Milei, como en giacobbe-2026-05). Ficha e imágenes coinciden en Perfil (18/11) y El Destape (20/11); positivas de Macri y Máximo Kirchner solo en Perfil. Milei: 6,2 regular y 2,2 ns/nc. El 62,3 desaprueba sus formas (El Destape).",
+   "en_promedio": false
   }
  ],
  "indice_confianza_gobierno_utdt": {

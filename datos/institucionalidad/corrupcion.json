@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Causas judiciales que involucran a funcionarios del gobierno actual",
-  "actualizado": "2026-11-13",
+  "actualizado": "2026-11-20",
   "etapas": [
    "denuncia",
    "imputación",
@@ -46,8 +46,8 @@
    "estado": "sobreseimiento",
    "juzgado_fiscalia": "Juzgado Criminal y Correccional Federal N° 8 (Marcelo Martínez de Giorgi; antes María Servini; subrogado por Daniel Rafecas durante la licencia del titular a comienzos de noviembre de 2026) · Fiscalía de Eduardo Taiano · PIA (Sergio Rodríguez) desde el 29-30/10/2026",
    "ultima_novedad": {
-    "fecha": "2026-11-12",
-    "hecho": "El fiscal Taiano dictaminó contra el pedido de la PIA de reabrir la causa y de asumir la investigación: sostuvo su pedido de sobreseimiento y dijo que la PIA plantea una discrepancia en la valoración de la prueba. Lo había pedido el juez Rafecas (subrogante), que le corrió vista. Ahora decide el titular del Juzgado N° 8, Martínez de Giorgi, ya de regreso de su licencia; si rechaza la reapertura, la PIA apeló en subsidio ante la Cámara Federal. En Casación, la audiencia sobre las querellas podría hacerse antes de fin de año y la resolución se espera para 2027 (Examedia/NA). El sobreseimiento sigue sin estar firme."
+    "fecha": "2026-11-16",
+    "hecho": "En la Sala II de Casación, que debe decidir si los damnificados vuelven a la causa como querellantes, fueron recusados dos de sus tres jueces: Ángela Ledesma, por el investigado Mauricio Novelli (por su vínculo con el consejo consultivo del INECIP), y Guillermo Yacobucci, por el damnificado Juan Patricio Marchetto (patrocinado por Juan Grabois), porque su hijo fue designado en un cargo del Ministerio de Justicia por la Disposición 439/2026 (BO 29/09/2026). Solo Alejandro Slokar no está recusado; las recusaciones las resuelven otros dos jueces de Casación por sorteo. Al 20/11 no se encontró la decisión de Martínez de Giorgi sobre la reapertura pedida por la PIA (Taiano se opuso). El sobreseimiento sigue sin estar firme."
    },
    "otros_hitos": [
     {
@@ -69,6 +69,10 @@
     {
      "fecha": "2026-11-04",
      "hecho": "Casación (Sala II, mayoría Slokar-Ledesma) concedió el recurso de los damnificados contra su apartamiento como querellantes. No reabre la causa ni toca el sobreseimiento."
+    },
+    {
+     "fecha": "2026-11-12",
+     "hecho": "El fiscal Taiano dictaminó contra la reapertura pedida por la PIA y contra que la PIA asuma la investigación; decide el juez Martínez de Giorgi."
     }
    ],
    "respuesta_oficial": "Milei dijo que no estaba al tanto de los detalles del proyecto y borró la publicación (paráfrasis).",
@@ -87,10 +91,12 @@
     "https://www.lanacion.com.ar/politica/milei-impulsa-el-ascenso-del-juez-rafecas-y-se-podria-abrir-una-nueva-vacante-en-comodoro-py-nid03112026/",
     "https://www.iprofesional.com/legales/468937-taiano-rechazo-reabrir-la-causa-libra-y-cuestiono-el-pedido-de-la-pia",
     "https://examedia.com.ar/portada/post/88225537",
-    "https://cholilaonline.ar/2026/11/escandalo-libra-definiran-si-reabren-la-causa-contra-los-milei.html"
+    "https://cholilaonline.ar/2026/11/escandalo-libra-definiran-si-reabren-la-causa-contra-los-milei.html",
+    "https://perfil.com/politica/causa-libra-recusaron-a-dos-de-los-tres-jueces-de-casacion-que-deben-decidir-si-vuelve-a-abrirse-el-expediente-acecb7y6N6VS",
+    "https://lanoticiaweb.com.ar/caso-libra-recusaron-a-un-juez-clave-porque-su-hijo-fue-designado-en-un-alto-cargo-del-ministerio-de-justicia"
    ],
    "firme": false,
-   "estado_nota": "Sobreseimiento de primera instancia del 23/10/2026, no firme: lo apelaron las querellas apartadas (27/10) y la PIA pidió reabrir la causa y apeló en subsidio (29-30/10). El 04/11 Casación (Sala II) concedió el recurso de los damnificados contra su apartamiento, sin resolver el fondo. El 12/11 trascendió que Taiano se opuso a la reapertura; falta la decisión del juez.",
+   "estado_nota": "Sobreseimiento de primera instancia del 23/10/2026, no firme: lo apelaron las querellas apartadas (27/10) y la PIA pidió reabrir la causa y apeló en subsidio (29-30/10). El 04/11 Casación (Sala II) concedió el recurso de los damnificados contra su apartamiento, sin resolver el fondo; el 16/11 se conocieron recusaciones contra dos de sus tres jueces. El 12/11 trascendió que Taiano se opuso a la reapertura; al 20/11 falta la decisión del juez.",
    "discrepancias": "Casación (04/11/2026): LPO dice que 'readmitió a dos damnificados como querellantes'; El Destape dice que hizo lugar a la queja y concedió el recurso de casación, pero que el fondo (la reincorporación) está pendiente. Se usa la versión de El Destape, más prudente. Juzgado: La Capital (MdP) lo identifica como Juzgado Federal N° 8, hoy a cargo interinamente de Rafecas; La Nación explica que Rafecas lo subroga por la licencia de Martínez de Giorgi. Fecha del dictamen de Taiano: las notas del 12/11 no la precisan; se usa la de publicación."
   },
   {
@@ -111,8 +117,8 @@
    "estado": "en trámite",
    "juzgado_fiscalia": "Juzgado Criminal y Correccional Federal N° 11 según las fuentes: resolvió Sebastián Casanello y en 2026 quedó a cargo Ariel Lijo como subrogante · Fiscales Franco Picardi y José Luis Agüero Iturbe · Cámara Federal, Sala II (Boico, Farah)",
    "ultima_novedad": {
-    "fecha": "2026-11-12",
-    "hecho": "Se conoció la pericia final de Gendarmería sobre los audios, firmada por tres peritos de la División Acústica Forense y nueve peritos de parte; cinco integrantes de la fiscalía y de la Datip firmaron en disidencia. Concluye que 'no fue posible establecer' si las voces corresponden a Spagnuolo, detecta características 'compatibles con un proceso de regrabación' y 'posibles operaciones de edición', y no pudo emitir una conclusión sobre el uso de IA; solo 14 de 58 archivos se consideraron aptos. No afirma que los audios sean falsos. El fiscal Picardi sostiene que los audios no son determinantes, porque la causa se apoya también en informes oficiales sobre sobreprecios. Siguen las indagatorias durante noviembre; después Lijo debe resolver la situación procesal de los indagados. Jonathan Kovalivker pidió la nulidad de allanamientos y requisas."
+    "fecha": "2026-11-19",
+    "hecho": "La defensa de Diego Spagnuolo (Pablo Parera) pidió a Lijo su sobreseimiento, que se excluyan los audios y que se anule la resolución del 21/08/2025 (Casanello) que ordenó los primeros allanamientos, con el argumento de que todo lo actuado deriva de grabaciones sin garantías de origen ni cadena de custodia. Se apoya en la pericia de Gendarmería, ya incorporada al expediente (Tiempo Argentino), que no pudo establecer que la voz sea la de Spagnuolo pero tampoco concluyó que los audios sean falsos. El fiscal Picardi sostiene que los audios fueron la noticia del delito y no la prueba de los procesamientos. Es un pedido de la defensa: Lijo no resolvió. En la semana del 17 al 19/11 declararon 13 indagados del tramo de droguerías (Del Sud, Disval, 20 de Junio, Hemipharm, Medipharma); todos se negaron a declarar. Quedan unas 20 indagatorias entre el 23 y el 26/11, entre ellas las de Pablo Atchabahian (24/11) y Miguel Ángel Calvete (25/11)."
    },
    "respuesta_oficial": "Desplazamiento 'preventivo'; el decreto invocó 'reforzar los valores éticos en la función pública'.",
    "fuentes": [
@@ -127,7 +133,10 @@
     "https://noticiasargentinas.com/politica/abogado-de-spagnuolo-anticipo-que-pedira-la--nulidad-de-la-causa-andis-_a6ae3d31583a79a91f394da4e",
     "https://examedia.com.ar/portada/post/88179238",
     "https://eldestapeweb.com/politica/andis-comenzo-nueva-tanda-39-indagatorias-hechos-corrupcion-discapacidad-numero-2-kovalivker-202611320414",
-    "https://examedia.com.ar/portada/post/88228973"
+    "https://examedia.com.ar/portada/post/88228973",
+    "https://www.tiempoar.com.ar/ta_article/spagnuolo-pidio-ser-sobreseido-de-la-causa-andis-y-que-se-declare-la-nulidad-de-la-investigacion",
+    "https://diariopanorama.com/noticia/573525/causa-andis-spagnuolo-pidio-sobreseimiento-tras-peritaje-no-pudo-confirmar-voz-audios",
+    "https://eldestapeweb.com/politica/andis-avanzan-indagatorias-caso-investiga-corrupcion-discapacidad-2026111821439"
    ],
    "discrepancias": "Buenos Aires Times (23/09/2026) dice que la Cámara 'ordenó' el juicio; Perfil y otras fuentes hablan de confirmación de procesamientos. Se toma 'procesamiento'. Peritaje de los audios (29/10/2026): Infobae y MDZ titulan que «no son auténticos»; Página/12, Rosario3 y La Capital, que Gendarmería «no pudo determinar» su autenticidad. Según La Capital, no hay todavía un informe firmado en el expediente. Se usa la versión más prudente. Número de procesados: 19 confirmados por la Cámara el 22/09/2026 (Perfil); El Destape (03/11/2026) habla de 44 procesamientos en toda la causa, que incluye otros tramos. Pericia final (12/11/2026): se toma de La Nación reproducida por Examedia; una sola fuente con el detalle de las firmas. Diario Panorama (29/10) ya había anticipado que no había elementos para confirmar la autenticidad.",
    "otros_hitos": [
@@ -142,8 +151,13 @@
     {
      "fecha": "2026-11-03",
      "hecho": "Comenzó una tanda de 39 indagatorias (tramo Suizo Argentina), con cronograma hasta el 26/11."
+    },
+    {
+     "fecha": "2026-11-12",
+     "hecho": "Se conoció la pericia final de Gendarmería sobre los audios (no pudo establecer si las voces son de Spagnuolo; no afirma que sean falsos); firmaron en disidencia peritos de la fiscalía y de la Datip. Según Tiempo Argentino (19/11), quedó incorporada al expediente esa semana."
     }
-   ]
+   ],
+   "estado_nota": "Procesamientos confirmados por la Cámara (22/09/2026); la instrucción sigue. El pedido de sobreseimiento y nulidad de Spagnuolo (19/11/2026) es de la defensa y no está resuelto."
   },
   {
    "caso": "Manuel Adorni: presunto enriquecimiento ilícito",
@@ -164,7 +178,7 @@
    "juzgado_fiscalia": "Juzgado Criminal y Correccional Federal N° 4 (Ariel Lijo) · Fiscalía de Gerardo Pollicita",
    "ultima_novedad": {
     "fecha": "2026-11-06",
-    "hecho": "El fiscal Pollicita dictaminó que no hay 'elementos suficientes' para sostener la imputación por enriquecimiento ilícito, porque no se pudo acreditar que el aumento patrimonial ocurriera durante la función pública. No pidió el archivo: planteó la incompetencia y pidió remitir el expediente a la Justicia Nacional en lo Penal Económico para investigar una posible evasión tributaria. Lo decide el juez Lijo. Al 13/11 Lijo no resolvió. Según MDZ y Perfil, con fuentes cercanas al juez (trascendido, no resolución), Lijo evalúa pedir más pruebas sobre las billeteras de bitcoin antes de decidir sobre la incompetencia."
+    "hecho": "El fiscal Pollicita dictaminó que no hay 'elementos suficientes' para sostener la imputación por enriquecimiento ilícito, porque no se pudo acreditar que el aumento patrimonial ocurriera durante la función pública. No pidió el archivo: planteó la incompetencia y pidió remitir el expediente a la Justicia Nacional en lo Penal Económico para investigar una posible evasión tributaria. Lo decide el juez Lijo. Al 13/11 Lijo no resolvió. Según MDZ y Perfil, con fuentes cercanas al juez (trascendido, no resolución), Lijo evalúa pedir más pruebas sobre las billeteras de bitcoin antes de decidir sobre la incompetencia. Entre el 14/11 y el 20/11 no se encontró resolución de Lijo."
    },
    "respuesta_oficial": "Adorni: no hay 'enriquecimiento apreciable alguno que no admita explicación'; atribuye su patrimonio a bitcoin comprado en 2017 y vendido en 2018, y a ahorros previos a diciembre de 2023.",
    "fuentes": [
@@ -236,7 +250,7 @@
    "juzgado_fiscalia": "Juzgado Criminal y Correccional Federal de Sebastián Ramos · Fiscal Ramiro González",
    "ultima_novedad": {
     "fecha": "2026-05-08",
-    "hecho": "Imputación y descargo espontáneo de Reidel ante el juez Ramos. No se encontró actividad posterior."
+    "hecho": "Imputación y descargo espontáneo de Reidel ante el juez Ramos. No se encontró actividad posterior (búsqueda al 20/11/2026)."
    },
    "respuesta_oficial": "Reidel niega haber hecho los consumos cuestionados y dice que no controlaba los gastos del personal; pidió investigar 'hasta el último peso' (paráfrasis y cita).",
    "fuentes": [
@@ -245,6 +259,42 @@
     "https://www.cronista.com/economia-politica/demian-reidel-fue-imputado-por-los-gastos-con-tarjetas-de-credito-en-nucleoelectrica/"
    ],
    "nota": "Se incorpora en el corte del 06/11/2026: la causa es de mayo de 2026 y faltaba en el archivo."
+  },
+  {
+   "caso": "Secretaría de Energía: habilitación de Harbour Energy, petrolera inhabilitada por operar en Malvinas",
+   "funcionarios": [
+    {
+     "nombre": "María del Carmen Tettamanti",
+     "rol": "secretaria de Energía"
+    },
+    {
+     "nombre": "Eduardo Rodríguez Chirillo",
+     "rol": "ex secretario de Energía"
+    },
+    {
+     "nombre": "Horacio Federico Veller",
+     "rol": "subsecretario de Combustibles Líquidos"
+    }
+   ],
+   "otros_investigados": [
+    "un apoderado de Harbour Argentina (nombre no publicado)"
+   ],
+   "delitos_investigados": "Según la denuncia de la PIA: incumplimiento de los deberes de funcionario público y negociaciones incompatibles con la función pública, entre otros. Se cuestiona la inscripción (14/02/2024) y reinscripción (26/12/2024) de Harbour Argentina en el Registro de Empresas Petroleras, pese a la inhabilitación hasta 2028 de su antecesora Premier Oil (Res. SE 481/13). La propia PIA aclara que no hay por ahora elementos que prueben pagos o beneficios indebidos.",
+   "etapa_maxima": "denuncia",
+   "etapa_nota": "Denuncia de la PIA (fiscal Sergio Rodríguez) del 29/09/2026, originada en una presentación de la legisladora rionegrina Magdalena Odarda. A pedido del fiscal Stornelli, Lijo ordenó medidas de prueba para reunir documentación. No se informaron imputaciones formales ni indagatorias.",
+   "estado": "en trámite",
+   "juzgado_fiscalia": "Juzgado Criminal y Correccional Federal N° 4 (Ariel Lijo) · Fiscal Carlos Stornelli · denuncia de la PIA (Sergio Rodríguez)",
+   "ultima_novedad": {
+    "fecha": "2026-11-17",
+    "hecho": "Se conoció la denuncia de la PIA (presentada el 29/09) y que Lijo ordenó medidas de prueba. La PIA dice que pidió cuatro veces, entre marzo y julio de 2026, el expediente de inscripción de Harbour a la Secretaría de Energía sin obtenerlo. Es una denuncia: no hay imputación ni procesamiento."
+   },
+   "respuesta_oficial": "La Secretaría de Energía no había respondido al cierre de la nota de La Nación. Fuentes del sector citadas por La Nación y Perfil sostienen que Harbour es una empresa nueva, con otros accionistas, que no continúa a Premier Oil y que dejó el proyecto Sea Lion en 2021 (paráfrasis).",
+   "fuentes": [
+    "https://www.lanacion.com.ar/politica/un-fiscal-anticorrupcion-denuncio-a-la-secretaria-de-energia-la-acuso-de-favorecer-a-una-empresa-nid17112026/",
+    "https://perfil.com/actualidad/denunciaron-a-maria-tettamanti-y-eduardo-rodriguez-chirillo-por-habilitar-a-una-petrolera-inhabilitada-por-operar-en-malvinas-azZup3y1u9t8"
+   ],
+   "estado_nota": "Etapa inicial: denuncia con medidas de prueba ordenadas. Una denuncia no es una acusación probada.",
+   "nota": "Se incorpora en el corte del 20/11/2026. La Nación (17/11) habla del «29 de septiembre pasado», es decir, de 2026. Las notas no dan el número del juzgado: se usa el de Lijo, titular del N° 4."
   }
  ],
  "denuncias_sin_avance_relevado": [
@@ -255,12 +305,13 @@
   }
  ],
  "faltantes": [
-  "$LIBRA: decisión de Martínez de Giorgi sobre la reapertura pedida por la PIA (Taiano se opuso el 12/11) y, si la rechaza, de la Cámara Federal; resolución de fondo de Casación sobre las querellas (esperada para 2027); admisibilidad de la apelación del inversor Juan Patricio Marchetto.",
-  "ANDIS: si la pericia final de Gendarmería ya está incorporada formalmente al expediente (no hay segunda fuente que lo diga) y si Lijo cita a Spagnuolo por el tramo Suizo Argentina.",
-  "Espert: sin novedades entre el 07/11 y el 13/11; falta la resolución de la Cámara Federal de San Martín sobre el procesamiento.",
-  "Adorni: decisión de Lijo sobre la incompetencia pedida por Pollicita (06/11/2026); al 13/11 solo hay trascendidos.",
+  "$LIBRA: decisión de Martínez de Giorgi sobre la reapertura pedida por la PIA (Taiano se opuso el 12/11) y, si la rechaza, de la Cámara Federal; resolución de las recusaciones contra Ledesma y Yacobucci y luego del fondo en Casación (esperado para 2027). Al 20/11 sin novedades del juzgado.",
+  "ANDIS: decisión de Lijo sobre el pedido de sobreseimiento y nulidad de Spagnuolo (19/11); si cita a Spagnuolo por el tramo Suizo Argentina; resultado de las indagatorias del 23 al 26/11.",
+  "Espert: sin novedades entre el 14/11 y el 20/11; falta la resolución de la Cámara Federal de San Martín sobre el procesamiento.",
+  "Adorni: decisión de Lijo sobre la incompetencia pedida por Pollicita (06/11/2026); al 20/11 no se encontró resolución.",
   "Reidel/Nucleoeléctrica: no se encontró actividad posterior al 08/05/2026.",
+  "Secretaría de Energía (Harbour): si hay requerimiento de instrucción o imputación formal; respuesta de la Secretaría de Energía.",
   "Créditos hipotecarios del Banco Nación a funcionarios: la Cámara unificó la causa en el juzgado de Capuchetti (Perfil, Cronista); no se cargó porque no se verificó su etapa actual.",
-  "Francisco Adorni: según Tiempo de San Juan (06/07/2026) tiene una causa por presunta malversación ligada al IOSFA (juez Ramos, fiscal González, sin medidas de prueba) y otra por enriquecimiento ilícito (Rafecas subrogante, fiscal Marijuán, con pedido de indagatoria). No se verificó su estado actual."
+  "Francisco Adorni: según Tiempo de San Juan (06/07/2026) tiene una causa por presunta malversación ligada al IOSFA (juez Ramos, fiscal González, sin medidas de prueba) y otra por enriquecimiento ilícito (Rafecas subrogante, fiscal Marijuán, con pedido de indagatoria y medidas ordenadas en julio, según Tiempo Argentino del 08/07/2026). No se verificó su estado actual."
  ]
 }

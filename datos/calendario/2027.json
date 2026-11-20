@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-11-13",
+  "actualizado": "2026-11-20",
   "descripcion": "Elecciones 2027: calendario nacional y qué elige cada distrito. Ver FUENTES.md."
  },
  "nacional": {
@@ -8,7 +8,7 @@
    "estado": "vigentes por ley; eliminación o suspensión en debate (a confirmar)",
    "fecha_legal": "2027-08-08",
    "regla": "Ley 26.571: segundo domingo de agosto del año de la elección nacional.",
-   "det": "Al 13/11/2026 no hay ley que elimine ni suspenda las PASO 2027. El proyecto del Ejecutivo (ingresó en abril) sigue sin dictamen, pero la Comisión de Asuntos Constitucionales del Senado fue convocada para el martes 17/11 a las 15, con la reforma electoral como único tema; el oficialismo busca dictamen ese día y llevarla al recinto el 26/11 (La Gaceta y 0264 Noticias, 12-13/11/2026). El Gobierno apunta a suspenderlas, no a eliminarlas, y a tratarlas separadas del resto de la reforma. Hacen falta 37 votos (art. 77 de la Constitución): según El Cronista (12/11/2026), la cuenta oficial llega justo a 37 (21 de LLA, 8 de gobernadores que apoyan, 5 de gobernadores que condicionan y 3 no asegurados); la jefa del bloque de LLA, Patricia Bullrich, sostiene que todavía no están, el bloque peronista (21) las rechaza y el PRO y la UCR proponen que dejen de ser obligatorias (Perfil, vía infogoya, 12/11/2026). Las sesiones ordinarias terminan el 30/11: si el Senado aprueba, Diputados la trataría en extraordinarias. La Cámara Nacional Electoral pidió que cualquier cambio se apruebe con anticipación (Seprin, 03/11/2026). Si no se sanciona una ley, se hacen el 8/8/2027.",
+   "det": "Al 20/11/2026 no hay ley que elimine ni suspenda las PASO 2027. El 17/11 la Comisión de Asuntos Constitucionales del Senado pasó a cuarto intermedio sin firmas y el 18/11 emitió dictamen con 11 firmas (8 plenas: Bullrich, Coto, Monte de Oca, Márquez, Juez, Arrascaeta, Vischi y Suárez; Fama en disidencia parcial; Espínola y Vigo en disidencia simple). El texto suspende las PASO «durante el año 2027» (los candidatos se definen por las cartas orgánicas de cada partido y la Cámara Nacional Electoral publicará el calendario), deroga el debate presidencial obligatorio salvo en un balotaje, incorpora Ficha Limpia y elimina las listas colectoras (Perfil y Diario Panorama, 18/11/2026). El 17/11 el PRO resolvió acompañar la suspensión. El oficialismo busca tratarla en el recinto el jueves 26/11: hacen falta 37 votos (art. 77 de la Constitución), que al corte no estaban confirmados. Las sesiones ordinarias terminan el 30/11: si el Senado aprueba, Diputados (129 votos) la trataría probablemente en extraordinarias. La Cámara Nacional Electoral pidió que cualquier cambio se apruebe con anticipación (Seprin, 03/11/2026). Si no se sanciona una ley, se hacen el 8/8/2027.",
    "fuentes": [
     "https://aldiaargentina.microjuris.com/2019/05/10/elecciones-nacionales-se-determina-la-fecha-de-las-paso-y-las-elecciones-generales-primera-y-segunda-vuelta/",
     "https://www.tiempoar.com.ar/ta_article/el-senado-retomo-en-comision-el-debate-sobre-reforma-politica-sin-consenso-todavia-para-eliminar-las-paso/amp/",
@@ -23,7 +23,12 @@
     "https://www.lagaceta.com.ar/nota/1162394/politica/senado-puso-fecha-al-debate-suspension-paso-medio-disputa-entre-menem-bullrich.html",
     "https://www.0264noticias.com.ar/noticias/2026/11/12/117044-suspension-de-las-paso-el-gobierno-nacional-destrabo-las-negociaciones-con-los-aliados-y-convoco-a-la-comision-del-senado",
     "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/",
-    "https://infogoya.com/senado-el-gobierno-presiona-a-bullrich-para-suspender-las-paso-pero-dudan-de-que-esten-los-votos-necesarios/"
+    "https://infogoya.com/senado-el-gobierno-presiona-a-bullrich-para-suspender-las-paso-pero-dudan-de-que-esten-los-votos-necesarios/",
+    "https://www.parlamentario.com/2026/11/17/se-dilata-la-firma-del-dictamen-de-la-reforma-electoral-en-el-senado/",
+    "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD",
+    "https://diariopanorama.com/noticia/573444/gobierno-logro-dictamen-para-suspender-paso-2027-senado-debatira-reforma-electoral-proximo-jueves",
+    "https://www.ellitoral.com/politica/reformaelectoral-senado-paso-patriciabullrich-josemayans-fichalimpia-javiermilei-ahora-hoy_0_NEoSF7H1yv.html",
+    "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU"
    ]
   },
   "generales": {
@@ -144,11 +149,12 @@
     "fecha": null,
     "estado_fecha": "a confirmar",
     "desdobla": true,
-    "det": "La ley obliga a votar en fecha distinta de la nacional, según la prensa. Fecha sin fijar. La Legislatura suspendió por un año la ley de PASO provinciales (Ley 2073-Q) para 2027, con 17 votos y la ausencia de la mayoría del peronismo (sesión del 02/09/2026).",
+    "det": "La ley obliga a votar en fecha distinta de la nacional, según la prensa. Fecha sin fijar. La Legislatura suspendió por un año la ley de PASO provinciales (Ley 2073-Q) para 2027, con 17 votos y la ausencia de la mayoría del peronismo (sesión del 02/09/2026). Según Perfil (15/11/2026), Zdero apunta a la segunda quincena de septiembre de 2027; es una sola fuente y no hay decreto.",
     "fuentes": [
      "https://cholilaonline.ar/2026/09/elecciones-2027-que-provincias-desdoblan-y-cuales-votaran-junto-con-la-nacion.html",
      "https://www.parlamentario.com/2026/09/02/chaco-suspendio-las-paso-para-2027/",
-     "https://www.ambito.com/ambito-nacional/chaco-se-adelanto-nacion-y-es-la-primera-provincia-suspender-las-paso-rumbo-al-2027-n6317585"
+     "https://www.ambito.com/ambito-nacional/chaco-se-adelanto-nacion-y-es-la-primera-provincia-suspender-las-paso-rumbo-al-2027-n6317585",
+     "https://perfil.com/politica/el-cronograma-electoral-de-2027-comienza-en-febrero-y-llegara-hasta-fines-de-octubre-a17o13W71AcB"
     ]
    },
    "leg": {
@@ -267,10 +273,11 @@
     "fecha": null,
     "estado_fecha": "a confirmar",
     "desdobla": null,
-    "det": "A confirmar: muestra señales de desdoblar; sin fecha. Según Infobae (13/11/2026), Llaryora evalúa una fecha entre marzo y mayo de 2027.",
+    "det": "A confirmar: muestra señales de desdoblar; sin fecha ni decreto. Según Infobae (13/11/2026), Llaryora evalúa una fecha entre marzo y mayo de 2027; Perfil Córdoba (16/11/2026) dice que la opción de junio gana espacio. El Código Electoral provincial (Ley 9571, art. 44) exige convocar con al menos 90 días corridos de anticipación.",
     "fuentes": [
      "https://cholilaonline.ar/2026/09/elecciones-2027-que-provincias-desdoblan-y-cuales-votaran-junto-con-la-nacion.html",
-     "https://www.infobae.com/politica/2026/11/13/hay-que-acelerar-el-gobierno-presiona-a-los-gobernadores-para-suspender-las-paso-y-define-el-calendario-electoral/"
+     "https://www.infobae.com/politica/2026/11/13/hay-que-acelerar-el-gobierno-presiona-a-los-gobernadores-para-suspender-las-paso-y-define-el-calendario-electoral/",
+     "https://perfil.com/cordoba/llaryora-y-el-reloj-electoral-por-que-mas-cerca-de-junio-gana-espacio-como-posible-fecha-aBINR5x2i6Bn"
     ]
    },
    "leg": {
@@ -321,9 +328,10 @@
     "fuentes": [
      "https://es.wikipedia.org/wiki/Legislaturas_provinciales_de_Argentina",
      "https://www.infobae.com/politica/2025/04/13/elecciones-2025-cuantas-bancas-hay-en-juego-en-los-13-distritos-que-eligen-legisladores-provinciales-este-ano/",
-     "https://cholilaonline.ar/2026/09/elecciones-2027-que-provincias-desdoblan-y-cuales-votaran-junto-con-la-nacion.html"
+     "https://cholilaonline.ar/2026/09/elecciones-2027-que-provincias-desdoblan-y-cuales-votaran-junto-con-la-nacion.html",
+     "https://perfil.com/politica/el-cronograma-electoral-de-2027-comienza-en-febrero-y-llegara-hasta-fines-de-octubre-a17o13W71AcB"
     ],
-    "nota": "A confirmar: Corrientes podría desdoblar la fecha de su elección legislativa (gobernador Valdés: 'seguramente')."
+    "nota": "A confirmar: Corrientes desdoblaría su elección legislativa (gobernador Valdés: «seguramente»). Según Perfil (15/11/2026), sería en junio o julio de 2027; es una sola fuente y no hay decreto."
    },
    "sen": {
     "vota": true,
@@ -713,24 +721,25 @@
   "SALTA": {
    "gob": {
     "vota": true,
-    "fecha": null,
-    "estado_fecha": "a confirmar",
+    "fecha": "2027-05-16",
+    "estado_fecha": "fijada",
     "desdobla": true,
-    "det": "A confirmar: elección desdoblada a mediados de mayo de 2027. Letra P (11/11/2026) la da prevista para el 16/05/2027, con plazo para publicar el decreto de convocatoria hasta el 16/11/2026; Infobae (13/11/2026) habla del 16 o el 23 de mayo y de un decreto «inminente». La Corte de Justicia de Salta rechazó los planteos de inconstitucionalidad contra la reforma electoral (Ley 8535: acumulación de votos dentro de cada fuerza, listas en al menos 15 departamentos para competir por la gobernación).",
+    "det": "Elección provincial el domingo 16 de mayo de 2027, separada de la nacional: convocada por el Decreto 762, publicado en el Boletín Oficial (16/11/2026), según la Ley 8463 (convocatoria con al menos seis meses de anticipación). Se eligen gobernador y vice, 11 senadores y 30 diputados provinciales, 60 intendentes y 222 concejales; con Boleta Única Electrónica y sin PASO. La Corte de Justicia de Salta rechazó los planteos de inconstitucionalidad contra la reforma electoral (Ley 8535: acumulación de votos dentro de cada fuerza, listas en al menos 15 departamentos para competir por la gobernación).",
     "fuentes": [
-     "https://www.eleco.com.ar/nacionales/elecciones-2027-que-provincias-desdoblan-sus-comicios-y-cual-es-el-estado-del-calendario",
-     "https://www.letrap.com.ar/politica/la-corte-justicia-salta-banco-la-reforma-electoral-gustavo-saenz-y-valido-la-ley-lemas-n5428133",
-     "https://www.infobae.com/politica/2026/11/13/hay-que-acelerar-el-gobierno-presiona-a-los-gobernadores-para-suspender-las-paso-y-define-el-calendario-electoral/"
+     "https://www.todojujuy.com/salta-confirmo-la-fecha-las-elecciones-2027-votaran-el-16-mayo-n298922",
+     "https://www.noticiasnqn.com.ar/noticias/2026/11/17/361131-elecciones-2027-salta-definio-su-fecha-y-ya-son-cuatro-las-provincias-con-calendario-confirmado",
+     "https://www.letrap.com.ar/politica/la-corte-justicia-salta-banco-la-reforma-electoral-gustavo-saenz-y-valido-la-ley-lemas-n5428133"
     ]
    },
    "leg": {
     "vota": true,
     "estructura": "bicameral",
     "renovacion": "parcial",
-    "det": "Renueva la mitad de Diputados y la mitad del Senado (la otra mitad se eligió en 2025).",
+    "det": "Renueva la mitad de Diputados (30 bancas) y la mitad del Senado (11 bancas), el 16/05/2027 junto con la elección de gobernador.",
     "fuentes": [
      "https://es.wikipedia.org/wiki/Legislaturas_provinciales_de_Argentina",
-     "https://www.infobae.com/politica/2025/04/13/elecciones-2025-cuantas-bancas-hay-en-juego-en-los-13-distritos-que-eligen-legisladores-provinciales-este-ano/"
+     "https://www.infobae.com/politica/2025/04/13/elecciones-2025-cuantas-bancas-hay-en-juego-en-los-13-distritos-que-eligen-legisladores-provinciales-este-ano/",
+     "https://www.todojujuy.com/salta-confirmo-la-fecha-las-elecciones-2027-votaran-el-16-mayo-n298922"
     ]
    },
    "sen": {
@@ -955,10 +964,12 @@
     "fecha": null,
     "estado_fecha": "a confirmar",
     "desdobla": true,
-    "det": "Debe votar en fecha distinta de la nacional por disposición constitucional/legal. Fecha sin fijar.",
+    "det": "Debe votar en fecha distinta de la nacional por disposición constitucional/legal. Fecha sin fijar. Según Chequeado, el artículo 43 de la ley electoral provincial fija la elección entre 3 y 5 meses antes de la nacional y Melella habló de mayo o junio de 2027; Letra P (11/11/2026) la ubica en el primer semestre. Sin decreto.",
     "fuentes": [
      "https://www.eleco.com.ar/nacionales/elecciones-2027-que-provincias-desdoblan-sus-comicios-y-cual-es-el-estado-del-calendario",
-     "https://cholilaonline.ar/2026/09/elecciones-2027-que-provincias-desdoblan-y-cuales-votaran-junto-con-la-nacion.html"
+     "https://cholilaonline.ar/2026/09/elecciones-2027-que-provincias-desdoblan-y-cuales-votaran-junto-con-la-nacion.html",
+     "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/",
+     "https://www.letrap.com.ar/politica/melella-suma-obstaculos-tierra-del-fuego-el-portazo-sciurano-forja-altera-el-tablero-rumbo-2027-n5428113"
     ]
    },
    "leg": {

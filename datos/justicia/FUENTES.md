@@ -55,3 +55,15 @@ Consulta: 25/10/2026. Archivo: `estado.json`.
 - **Vacantes:** no hay medición posterior al 18/10.
 - **Pliegos aprobados:** falta la cifra exacta del 16/07, y no se encontraron sesiones con pliegos entre el 28/08 y el 13/11. Hay que verificarlo en senado.gob.ar.
 - **Última tanda:** sigue sin cerrarse si fueron 27, 28 o 30 pliegos.
+
+## Corte del 20/11/2026
+- **Pliegos:** el 19/11/2026 tomaron estado parlamentario en el Senado 29 postulaciones para cargos judiciales, del Ministerio Público y de la Defensa, entre ellas la de Daniel Rafecas para la vocalía 7 de la Cámara Nacional de Casación en lo Criminal y Correccional ([Parlamentario, 19/11](https://www.parlamentario.com/2026/11/19/tomo-estado-parlamentario-el-pliego-de-daniel-rafecas-propuesto-para-integrar-la-camara-nacional-de-casacion/)). Puede ser la misma tanda de fines de octubre (27, 28 o 30 según la fuente): se anotó en ese envío, no como uno nuevo.
+- **Sesión del 19/11:** no se votaron pliegos judiciales. Solo se aprobó el ascenso del jefe de la Casa Militar, 59-3-1 ([Diario Río Negro](https://www.rionegro.com.ar/politica/en-vivo-senado-hoy-19-de-noviembre-cambios-en-discapacidad-ley-de-patentes-y-propiedad-privada-el-debate-minuto-a-minuto-4804270/)).
+- **Audiencias de Acuerdos:** se hicieron el 17/11 y el 18/11, presididas por el vicepresidente Maximiliano Abad (UCR) ([Parlamentario, 17/11](https://www.parlamentario.com/2026/11/17/la-comision-de-acuerdos-avanzo-con-el-analisis-de-21-pliegos-judiciales-y-del-ministerio-publico/); [Parlamentario, 18/11](https://www.parlamentario.com/2026/11/18/una-treintena-de-candidatos-al-poder-judicial-expusieron-en-el-senado/)). Las cifras no coinciden: el 17/11 Parlamentario titula 21 pliegos pero nombra 27 postulantes, y [Perfil (15/11)](https://perfil.com/politica/con-urgencia-el-gobierno-envia-al-senado-63-pliegos-de-jueces-aysV92h0stRv) habla de 63 candidatos para las dos audiencias. Se pusieron a la firma los dictámenes de la audiencia del 07/10 y los de unos cien ascensos diplomáticos. Queda la audiencia del 27/11. Se cargó en `audiencias_programadas.realizadas`.
+- **Corte Suprema y Procurador:** la búsqueda de la semana no encontró novedades. La Corte sigue con 3 de 5 miembros y sin candidatos enviados; Casal sigue como interino.
+- **Vacantes:** no hay medición nueva; se mantiene la de 298 al 18/10.
+
+### Pendientes
+- **Vacantes:** no hay medición posterior al 18/10.
+- **Pliegos aprobados en 2026:** sigue sin cerrarse la cifra (170 a 177). No hubo sesiones con pliegos judiciales entre el 28/08 y el 20/11.
+- **Tanda de fines de octubre:** no está claro si las 29 postulaciones del 19/11 son esa misma tanda (27, 28 o 30 pliegos) o incluyen otras.
