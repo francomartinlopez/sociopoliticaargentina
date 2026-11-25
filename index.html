@@ -499,6 +499,11 @@ const CATS = [
   ['mil','Conflictos militares','#2E7BC4'], ['mpac','Manifestaciones pacíficas','#5BC08A'], ['mvio','Manifestaciones con violencia','#F0675F'],
   ['aten','Atentados e intentos de asesinato','#E05AA0'], ['carc','Motines en cárceles y comisarías','#A98BE8'], ['saq','Saqueos','#E8E05A']
 ];
+const RUBROS = [
+  ['industria','Industria','#E8A05F'], ['agro','Agro','#9CCB5B'], ['mineria','Minería','#C9A27A'], ['energia','Energía','#F0D55A'],
+  ['construccion','Construcción','#E07A4F'], ['comercio_servicios','Comercio y servicios','#4CC3A8'], ['publico','Sector público','#74B9EA'],
+  ['multisectorial','Multisectorial','#B48BE8'], ['sin_rubro','Sin rubro (no laboral)','#8A97A0']
+];
 const TRAMOS = [[100, 2.2, '< 100'], [1000, 3.4, '100 – 1.000'], [10000, 5, '1.000 – 10.000'], [100000, 7, '10.000 – 100.000'], [1e9, 9.5, '> 100.000']];
 function initConflict(){
   const ev = []; const r = rnd('conf');
@@ -792,35 +797,54 @@ function initSenadores(){
 function initConflictReal(){
   const H = DATA.conflict, P = DATA.conflictPts; if(!H || !P) return;
   const hoy = new Date((H.meta.actualizado || '2026-10-25') + 'T12:00:00');
-  const ev = H.hechos.filter(h => P[h.id]).map(h => ({ ...h, x:P[h.id][0], y:P[h.id][1], cat: CATS.find(c => c[0] === h.categoria) || CATS[4], dias: Math.round((hoy - new Date(h.fecha + 'T12:00:00')) / 864e5) }));
+  const ev = H.hechos.filter(h => P[h.id]).map(h => ({ ...h, x:P[h.id][0], y:P[h.id][1], cat: CATS.find(c => c[0] === h.categoria) || CATS[4], rub: RUBROS.find(r => r[0] === h.rubro) || RUBROS[8], dias: Math.round((hoy - new Date(h.fecha + 'T12:00:00')) / 864e5) }));
   const per = h => Math.max(h.personas_max || 0, h.personas_min || 0) || null;
   // Hechos en el mismo lugar: se abren en espiral para que no se tapen (se ven al acercar)
   const seen = {}; ev.forEach(e => { const k = e.x + ',' + e.y, i = seen[k] = (seen[k] || 0) + 1; if(i > 1){ const a = i * 2.4, r = .35 * Math.sqrt(i); e.x += r * Math.cos(a); e.y += r * Math.sin(a); } });
-  const st = { cats:new Set(CATS.map(c => c[0])), per:366 };
+  const st = { cats:new Set(CATS.map(c => c[0])), rubs:new Set(RUBROS.map(r => r[0])), per:366, color:'cat' };
   $('#cf-ctrl').innerHTML = `<div class="crow"><span class="clab">Período</span>${seg('per', [['31','Último mes'],['92','3 meses'],['366','12 meses']], '366')}</div>
+    <div class="crow"><span class="clab">Color de los puntos</span>${seg('color', [['cat','Por categoría'],['rub','Por rubro']], 'cat')}</div>
+    <div class="crow"><span class="clab">Rubros</span><div class="pills" data-name="rub">${RUBROS.map(r => `<button type="button" data-v="${r[0]}" aria-pressed="true"><i style="background:${r[2]}"></i>${r[1]} (${ev.filter(e => e.rub[0] === r[0]).length})</button>`).join('')}</div></div>
     <div class="crow"><span class="clab">Categorías</span><div class="pills" data-name="cat">${CATS.map(c => `<button type="button" data-v="${c[0]}" aria-pressed="true"><i style="background:${c[2]}"></i>${c[1]} (${ev.filter(e => e.categoria === c[0]).length})</button>`).join('')}</div></div>`;
-  const ficha = e => `<div class="panel2"><span class="eyebrow">${fecha(e.fecha)} · ${esc(nameProv(e.provincia))}</span><h3>${esc(e.cat[1])} · ${esc(e.lugar)}</h3><p style="font-size:.92rem">${esc(e.descripcion)}</p>
+  const ficha = e => `<div class="panel2"><span class="eyebrow">${fecha(e.fecha)} · ${esc(nameProv(e.provincia))}</span><h3>${esc(e.cat[1])} · ${esc(e.lugar)}</h3><p style="margin:0 0 6px;font-size:.84rem"><span style="display:inline-block;border:1px solid ${e.rub[2]};color:${e.rub[2]};border-radius:999px;padding:2px 9px">Rubro: ${esc(e.rub[1])}</span></p><p style="font-size:.92rem">${esc(e.descripcion)}</p>
     <div class="kpis"><div class="kpi"><span class="l">Personas</span><span class="v" style="font-size:1.15rem">${(() => { const a = e.personas_min, b = e.personas_max; if(a == null && b == null) return '—'; if(a == null || b == null || a === b) return (a ?? b).toLocaleString('es-AR'); return a.toLocaleString('es-AR') + ' – ' + b.toLocaleString('es-AR'); })()}</span><span class="d">según fuente</span></div>
     <div class="kpi"><span class="l">Detenidos</span><span class="v">${e.detenidos ?? '—'}</span></div><div class="kpi"><span class="l">Con proceso judicial</span><span class="v">${e.procesados ?? '—'}</span></div>
     <div class="kpi"><span class="l">Heridos</span><span class="v">${e.heridos ?? '—'}</span></div><div class="kpi"><span class="l">Muertos</span><span class="v">${e.muertos ?? '—'}</span></div>
     <div class="kpi"><span class="l">Daños materiales</span><span class="v" style="font-size:1.05rem">${esc(e.danos ? e.danos.nivel : '—')}</span><span class="d">${esc(e.danos ? e.danos.justificacion || '' : '')}</span></div></div>
     ${e.nota ? `<p class="muted" style="font-size:.8rem">${esc(e.nota)}</p>` : ''}<span class="src">Fuente: ${srcLinks(e.fuentes)}</span></div>`;
   const draw = () => {
-    const vis = ev.filter(e => st.cats.has(e.categoria) && e.dias >= 0 && e.dias <= st.per);
-    const pts = vis.map(e => { const n = per(e); return { x:e.x, y:e.y, r: n ? TRAMOS.find(t => n < t[0])[1] : 2.6, c:e.cat[2], ring:(e.muertos || 0) > 0, t:`${fecha(e.fecha)} · ${e.cat[1]} · ${e.lugar}`, e }; });
+    const vis = ev.filter(e => st.cats.has(e.categoria) && st.rubs.has(e.rub[0]) && e.dias >= 0 && e.dias <= st.per);
+    const pts = vis.map(e => { const n = per(e); return { x:e.x, y:e.y, r: n ? TRAMOS.find(t => n < t[0])[1] : 2.6, c:(st.color === 'rub' ? e.rub : e.cat)[2], ring:(e.muertos || 0) > 0, t:`${fecha(e.fecha)} · ${e.cat[1]} · ${e.rub[1]} · ${e.lugar}`, e }; });
+    const LEG = st.color === 'rub' ? RUBROS : CATS;
+    $('#cf-leg').innerHTML = LEG.filter(c => vis.some(e => (st.color === 'rub' ? e.rub : e.cat)[0] === c[0])).map(c => `<span><i style="background:${c[2]}"></i>${esc(c[1])}</span>`).join('')
+      + TRAMOS.map(t => `<span><svg width="${t[1] * 2 + 2}" height="${t[1] * 2 + 2}"><circle cx="${t[1] + 1}" cy="${t[1] + 1}" r="${t[1]}" fill="#8FA1AC"/></svg>${t[2]} personas</span>`).join('')
+      + '<span class="muted">· borde blanco: hubo muertos</span>';
     makeMap($('#cf-map'), { level:'prov', tag:'', fill: () => '#1A2832', points:pts, zoom:true, onPick: u => {
       if(u.point){ $('#cf-side').innerHTML = ficha(u.point.e); return; }
       const enP = vis.filter(e => e.provincia === u.p).sort((a, b) => a.fecha < b.fecha ? 1 : -1);
+      const porR = RUBROS.map(r => [r, enP.filter(e => e.rub[0] === r[0]).length]).filter(x => x[1]);
       $('#cf-side').innerHTML = `<div class="panel2"><span class="eyebrow">Provincia · ${enP.length} hechos en el período</span><h3>${esc(u.n)}</h3>
-        ${enP.length ? `<div class="rows">${enP.slice(0, 12).map(e => `<div style="font-size:.86rem;border-top:1px solid var(--line);padding-top:6px"><span style="color:${e.cat[2]}">●</span> <strong>${fecha(e.fecha)}</strong> · ${esc(e.cat[1])} · ${esc(e.lugar)}<br><span class="muted">${esc(e.descripcion)}</span></div>`).join('')}</div>` : '<p class="muted">Sin hechos relevados en el período.</p>'}
+        ${porR.length ? `<p style="font-size:.84rem;margin:0 0 8px">${porR.map(([r, n]) => `<span style="color:${r[2]}">●</span> ${esc(r[1])}: <strong>${n}</strong>`).join(' · ')}</p>` : ''}
+        ${enP.length ? `<div class="rows">${enP.slice(0, 12).map(e => `<div style="font-size:.86rem;border-top:1px solid var(--line);padding-top:6px"><span style="color:${e.cat[2]}">●</span> <strong>${fecha(e.fecha)}</strong> · ${esc(e.cat[1])} · ${esc(e.rub[1])} · ${esc(e.lugar)}<br><span class="muted">${esc(e.descripcion)}</span></div>`).join('')}</div>` : '<p class="muted">Sin hechos relevados en el período.</p>'}
         <p class="muted" style="font-size:.78rem">Tocá un punto para ver la ficha completa.</p></div>`; } });
     const sum = k => vis.reduce((a, e) => a + (e[k] || 0), 0);
     $('#cf-kpi').innerHTML = [['Hechos relevados', vis.length], ['Personas (suma de las estimaciones más altas, en general de organizadores)', vis.reduce((a, e) => a + (per(e) || 0), 0)], ['Detenidos', sum('detenidos')], ['Con proceso judicial', sum('procesados')], ['Heridos', sum('heridos')], ['Muertos', sum('muertos')]]
       .map(([l, v]) => `<div class="kpi"><span class="l">${l}</span><span class="v">${v.toLocaleString('es-AR')}</span></div>`).join('')
       + (H.piquetes ? `<div class="kpi"><span class="l">Cortes de ruta y piquetes por año</span><span class="v" style="font-size:1rem">${Object.entries(H.piquetes.anual).map(([a, v]) => `${a}: ${v.toLocaleString('es-AR')}`).join(' · ')}</span><span class="d">Diagnóstico Político</span></div>` : '');
+    const RU = RUBROS.filter(r => st.rubs.has(r[0])), cnt = (f) => vis.filter(f).length;
+    const tot = RU.map(r => [r, cnt(e => e.rub[0] === r[0])]), mx = Math.max(1, ...tot.map(x => x[1]));
+    $('#cf-rub').innerHTML = rows(tot.map(([r, n]) => ({ n:`${r[1]}${n ? ` · ${Math.round(n / (vis.length || 1) * 100)} %` : ''}`, v:n, c:r[2], max:mx * 1.1, d:0, u:'' })));
+    const provs = [...new Set(vis.map(e => e.provincia))].map(p => [p, nameProv(p), cnt(e => e.provincia === p)]).sort((a, b) => b[2] - a[2] || a[1].localeCompare(b[1]));
+    const cmax = Math.max(1, ...provs.flatMap(([p]) => RU.map(r => cnt(e => e.provincia === p && e.rub[0] === r[0]))));
+    const cell = (n, col) => n ? `<td class="n" style="background:${col}${Math.round(20 + n / cmax * 60).toString(16).padStart(2, '0')};font-weight:600">${n}</td>` : '<td class="n muted">·</td>';
+    $('#cf-mat').innerHTML = provs.length ? `<table style="font-size:.82rem;margin-top:12px"><thead><tr><th>Provincia</th>${RU.map(r => `<th class="n" style="color:${r[2]}">${esc(r[1])}</th>`).join('')}<th class="n">Total</th></tr></thead>
+      <tbody>${provs.map(([p, n, t]) => `<tr><td>${esc(n)}</td>${RU.map(r => cell(cnt(e => e.provincia === p && e.rub[0] === r[0]), r[2])).join('')}<td class="n"><strong>${t}</strong></td></tr>`).join('')}
+      <tr><td><strong>Total</strong></td>${tot.map(([r, n]) => `<td class="n"><strong>${n}</strong></td>`).join('')}<td class="n"><strong>${vis.length}</strong></td></tr></tbody></table>` : '<p class="muted">No hay hechos con los filtros elegidos.</p>';
+    $('#cf-rub-nota').textContent = (H.meta.criterio_rubros || '') + ' La clasificación es una lectura propia hecha a partir de la crónica de cada hecho. El peso del sector público refleja también lo que cubren los medios: los conflictos en empresas privadas, el campo y la minería suelen tener menos cobertura.';
   };
   $('#cf-ctrl').addEventListener('click', e => { const b = e.target.closest('button[data-v]'); if(!b) return; const g = b.closest('[data-name]').dataset.name;
-    if(g === 'per'){ st.per = +b.dataset.v; b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); }
+    if(g === 'per' || g === 'color'){ if(g === 'per') st.per = +b.dataset.v; else st.color = b.dataset.v; b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); }
+    else if(g === 'rub'){ const on = b.getAttribute('aria-pressed') === 'true'; b.setAttribute('aria-pressed', !on); on ? st.rubs.delete(b.dataset.v) : st.rubs.add(b.dataset.v); }
     else { const on = b.getAttribute('aria-pressed') === 'true'; b.setAttribute('aria-pressed', !on); on ? st.cats.delete(b.dataset.v) : st.cats.add(b.dataset.v); }
     draw(); });
   const dos = ev.filter(e => (e.fuentes || []).length >= 2).length;
@@ -960,10 +984,11 @@ const PAGES = [
   { id:'votaciones', t:'Votaciones en el Congreso', p:'Las votaciones que marcaron la gestión desde el 10 de diciembre de 2023: leyes, decretos y pliegos, con el resultado en cada cámara.',
     html: () => `<div class="grid"><div class="b">${head('Elegí una votación')}<select id="ley" aria-label="Votación"></select><div class="crow" id="vot-et"></div><div id="vot-out" class="ctrls"></div>
       <p class="note">Cada votación lleva su fuente. Los resultados se verificaron en al menos dos medios cuando fue posible.</p></div></div>` },
-  { id:'conflictividad', t:'Conflictividad social', p:'Paros, tomas, protestas, conflictos de fuerzas de seguridad, atentados, motines y saqueos. Tamaño del punto: personas involucradas.',
+  { id:'conflictividad', t:'Conflictividad social', p:'Paros, tomas, protestas, conflictos de fuerzas de seguridad, atentados, motines y saqueos, separados por rubro y provincia. Tamaño del punto: personas involucradas.',
     html: () => `<div class="grid"><div class="b">${head('Mapa de conflictos', 'seguimiento de medios · fuentes en cada ficha')}<div class="ctrls" id="cf-ctrl"></div>
       <div class="kpis" id="cf-kpi"></div>
-      <div class="mapwrap"><div><div class="map" id="cf-map"></div><div class="legend" id="cf-leg" style="margin-top:8px"></div><p class="note" id="cf-nota"></p></div><div class="side" id="cf-side"><p class="muted" style="font-size:.86rem">Tocá una provincia para acercarte y ver el resumen, o un punto para ver la ficha del hecho.</p></div></div></div></div>` },
+      <div class="mapwrap"><div><div class="map" id="cf-map"></div><div class="legend" id="cf-leg" style="margin-top:8px"></div><p class="note" id="cf-nota"></p></div><div class="side" id="cf-side"><p class="muted" style="font-size:.86rem">Tocá una provincia para acercarte y ver el resumen, o un punto para ver la ficha del hecho.</p></div></div></div>
+      <div class="b">${head('Conflictos por rubro y provincia', 'mismos hechos del mapa · respeta los filtros de arriba')}<div id="cf-rub"></div><div class="scroll" id="cf-mat"></div><p class="note" id="cf-rub-nota"></p></div></div>` },
   { id:'opinion', t:'Opinión pública', p:'Promedio mensual de encuestas públicas con ficha técnica. Se ve cada encuesta y la línea del promedio; los meses con menos de tres encuestadoras se señalan.',
     html: () => `<div class="grid"><div class="b">${head('Aprobación del gobierno', 'promedio mensual de encuestas')}<div class="chart" id="op-ap"></div>
       <div class="legend"><span><i style="background:#74B9EA"></i>Aprueba</span><span><i style="background:#E8A05F"></i>Desaprueba</span><span class="muted">· puntos: cada encuesta</span></div><p class="note" id="op-ap-nota"></p></div>

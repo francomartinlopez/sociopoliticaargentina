@@ -7,6 +7,9 @@ DESDE=str(int(CORTE[:4])-1)+CORTE[4:]
 PROV={'BUENOS AIRES','CATAMARCA','CHACO','CHUBUT','CIUDAD AUTONOMA DE BUENOS AIRES','CORDOBA','CORRIENTES','ENTRE RIOS','FORMOSA','JUJUY','LA PAMPA','LA RIOJA','MENDOZA','MISIONES','NEUQUEN','RIO NEGRO','SALTA','SAN JUAN','SAN LUIS','SANTA CRUZ','SANTA FE','SANTIAGO DEL ESTERO','TIERRA DEL FUEGO','TUCUMAN'}
 CATS={'paro','toma','pol','mil','mpac','mvio','aten','carc','saq'}
 DANOS={'sin daños','menores','importantes','graves'}
+# Rubro: sector de actividad en el que se origina el conflicto (ver meta.rubros y GUIA.md)
+RUBROS={'industria':'Industria','agro':'Agro','mineria':'Minería','energia':'Energía','construccion':'Construcción','comercio_servicios':'Comercio y servicios',
+ 'publico':'Sector público','multisectorial':'Multisectorial','sin_rubro':'Sin rubro (no laboral)'}
 # coordenadas de ciudad (centro urbano), por prefijo de 'lugar'
 COORD=[('San Fernando del Valle de Catamarca',-28.4696,-65.7795),('San Miguel de Tucumán',-26.8083,-65.2176),('Santa Fe',-31.6333,-60.7000),
  ('Santiago del Estero',-27.7951,-64.2615),('Santa Rosa',-36.6167,-64.2833),('La Plata',-34.9214,-57.9545),('La Rioja',-29.4131,-66.8558),
@@ -28,11 +31,11 @@ L=[json.loads(l) for l in open(os.path.join(BASE,'ev.jsonl'))]
 out=[];err=[]
 L=[e for e in L if DESDE<=e['fecha']<=CORTE]
 for i,e in enumerate(sorted(L,key=lambda x:(x['fecha'],x['lugar']))):
-    assert e['provincia'] in PROV, e; assert e['categoria'] in CATS, e
+    assert e['provincia'] in PROV, e; assert e['categoria'] in CATS, e; assert e.get('rubro') in RUBROS, ('rubro', e['fecha'], e['lugar'])
     c=[x for x in COORD if e['lugar'].startswith(x[0])]
     if not c: err.append(e['lugar']); continue
     nivel,just=e['danos']; nivel=None if nivel not in DANOS else nivel
-    r=dict(id=f"h{i+1:03d}",fecha=e['fecha'],categoria=e['categoria'],lugar=e['lugar'],provincia=e['provincia'],lat=c[0][1],lon=c[0][2],
+    r=dict(id=f"h{i+1:03d}",fecha=e['fecha'],categoria=e['categoria'],rubro=e['rubro'],lugar=e['lugar'],provincia=e['provincia'],lat=c[0][1],lon=c[0][2],
        personas_min=e['personas_min'],personas_max=e['personas_max'],detenidos=e['detenidos'],procesados=e['procesados'],muertos=e['muertos'],heridos=e['heridos'],
        danos=dict(nivel=nivel,justificacion=just),descripcion=e['descripcion'],fuentes=e['fuentes'])
     if e.get('nota'): r['nota']=e['nota']
@@ -40,6 +43,14 @@ for i,e in enumerate(sorted(L,key=lambda x:(x['fecha'],x['lugar']))):
 if err: print('SIN COORD',err); sys.exit(1)
 meta=dict(titulo='Conflictividad social en Argentina: hechos significativos',periodo=DESDE+' a '+CORTE,actualizado=CORTE,
   categorias={'paro':'Paros sindicales','toma':'Tomas de empresas (y de organismos, aclarado en nota)','pol':'Conflictos policiales (incluye acuartelamientos)','mil':'Conflictos militares','mpac':'Manifestaciones pacíficas','mvio':'Manifestaciones con violencia o incidentes','aten':'Atentados e intentos de asesinato','carc':'Motines en cárceles y comisarías','saq':'Saqueos'},
+  rubros=RUBROS,
+  criterio_rubros=('Rubro = sector de actividad en el que se origina el conflicto, no la categoría del hecho. Industria: fábricas, frigoríficos, ingenios y otra agroindustria, autopartes, metalúrgicos. '
+   'Agro: productores, tareferos, peones y cooperativas rurales. Minería: trabajadores, proveedores y comunidades frente a proyectos mineros, incluidas las protestas ambientales contra la minería y por la Ley de Glaciares. '
+   'Energía: petróleo, gas, electricidad y combustibles (empresas privadas o mixtas). Construcción: obra pública o privada, UOCRA, cooperativas de obra. '
+   'Comercio y servicios: comercio, gastronomía, transporte, logística, bancos, servicios portuarios y otros servicios privados. '
+   'Sector público: administración nacional, provincial y municipal, educación, salud, justicia, universidades, organismos científicos y fuerzas de seguridad que reclaman como trabajadores. '
+   'Multisectorial: paros generales y marchas de la CGT, las CTA u otras centrales que reúnen gremios de varios sectores. '
+   'Sin rubro (no laboral): jubilados, derechos humanos, género, motines en cárceles, atentados, reclamos de comunidades por servicios y protestas políticas.'),
   convenciones={'personas_min/personas_max':'Rango entre la estimación más baja (policía o prensa) y la más alta (organizadores). Si hay una sola cifra, va en las dos puntas o solo en la que corresponde según quién la dio; ver nota. null = ninguna fuente dio una cifra.',
    'detenidos/heridos/muertos':'Cifra publicada; si las fuentes difieren se toma la más completa y las demás van en nota. null = no informado. 0 = la fuente dice expresamente que no hubo, o la crónica completa no menciona ninguno (en ese caso está aclarado).',
    'procesados':'Personas con imputación o cargos formales informados; null si no se informó. Ver nota en cada caso.',
