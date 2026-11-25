@@ -1,0 +1,1061 @@
+{
+ "web": "Monitor Sociopolítico",
+ "version": "1.0",
+ "generado": "2026-11-25T10:50:08-03:00",
+ "indicadores": [
+  {
+   "id": "conflictividad-mes-nacional",
+   "nombre": "Conflictos relevados en el mes · total del país",
+   "valor": 34,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 26,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-buenos-aires",
+   "nombre": "Conflictos relevados en el mes · Buenos Aires",
+   "valor": 5,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 5,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Buenos Aires",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-caba",
+   "nombre": "Conflictos relevados en el mes · CABA",
+   "valor": 7,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 6,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "CABA",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-catamarca",
+   "nombre": "Conflictos relevados en el mes · Catamarca",
+   "valor": 2,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Catamarca",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-chaco",
+   "nombre": "Conflictos relevados en el mes · Chaco",
+   "valor": 0,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 0,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Chaco",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-chubut",
+   "nombre": "Conflictos relevados en el mes · Chubut",
+   "valor": 0,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 0,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Chubut",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-cordoba",
+   "nombre": "Conflictos relevados en el mes · Córdoba",
+   "valor": 0,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 0,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Córdoba",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-corrientes",
+   "nombre": "Conflictos relevados en el mes · Corrientes",
+   "valor": 2,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Corrientes",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-entre-rios",
+   "nombre": "Conflictos relevados en el mes · Entre Ríos",
+   "valor": 1,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": -1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Entre Ríos",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-formosa",
+   "nombre": "Conflictos relevados en el mes · Formosa",
+   "valor": 2,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Formosa",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-jujuy",
+   "nombre": "Conflictos relevados en el mes · Jujuy",
+   "valor": 1,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Jujuy",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-la-pampa",
+   "nombre": "Conflictos relevados en el mes · La Pampa",
+   "valor": 0,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 0,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "La Pampa",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-la-rioja",
+   "nombre": "Conflictos relevados en el mes · La Rioja",
+   "valor": 2,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "La Rioja",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-mendoza",
+   "nombre": "Conflictos relevados en el mes · Mendoza",
+   "valor": 1,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 0,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Mendoza",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-misiones",
+   "nombre": "Conflictos relevados en el mes · Misiones",
+   "valor": 2,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Misiones",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-neuquen",
+   "nombre": "Conflictos relevados en el mes · Neuquén",
+   "valor": 1,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Neuquén",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-rio-negro",
+   "nombre": "Conflictos relevados en el mes · Río Negro",
+   "valor": 0,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": -1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Río Negro",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-salta",
+   "nombre": "Conflictos relevados en el mes · Salta",
+   "valor": 0,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": -2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Salta",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-san-juan",
+   "nombre": "Conflictos relevados en el mes · San Juan",
+   "valor": 0,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 0,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "San Juan",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-san-luis",
+   "nombre": "Conflictos relevados en el mes · San Luis",
+   "valor": 2,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "San Luis",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-santa-cruz",
+   "nombre": "Conflictos relevados en el mes · Santa Cruz",
+   "valor": 1,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Santa Cruz",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-santa-fe",
+   "nombre": "Conflictos relevados en el mes · Santa Fe",
+   "valor": 2,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Santa Fe",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-santiago-del-estero",
+   "nombre": "Conflictos relevados en el mes · Santiago del Estero",
+   "valor": 1,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Santiago del Estero",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-tierra-del-fuego",
+   "nombre": "Conflictos relevados en el mes · Tierra del Fuego",
+   "valor": 0,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 0,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Tierra del Fuego",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-tucuman",
+   "nombre": "Conflictos relevados en el mes · Tucumán",
+   "valor": 2,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Tucumán",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-rubro-industria",
+   "nombre": "Conflictos relevados en el mes · Industria",
+   "valor": 1,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-rubro-agro",
+   "nombre": "Conflictos relevados en el mes · Agro",
+   "valor": 0,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": -1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Agro"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-rubro-mineria",
+   "nombre": "Conflictos relevados en el mes · Minería",
+   "valor": 2,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Minería"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-rubro-energia",
+   "nombre": "Conflictos relevados en el mes · Energía",
+   "valor": 1,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Energía"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-rubro-construccion",
+   "nombre": "Conflictos relevados en el mes · Construcción",
+   "valor": 0,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": -1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Construcción"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  },
+  {
+   "id": "conflictividad-mes-rubro-comercio-y-servicios",
+   "nombre": "Conflictos relevados en el mes · Comercio y servicios",
+   "valor": 1,
+   "unidad": "hechos relevados",
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "fecha_dato": "2026-10-31",
+   "periodo": "2026-10",
+   "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Comercio y servicios"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+  }
+ ],
+ "novedades": [
+  {
+   "id": "2026-11-16-bariloche-marcha-de-uthgra-3b5cb0",
+   "fecha_dato": "2026-11-16",
+   "titulo": "Movilización · Comercio y servicios · Bariloche (Río Negro)",
+   "resumen": "La seccional Bariloche de UTHGRA, encabezada por Nelson Rasini, marchó por la ciudad desde Moreno y Onelli hacia la delegación del Ministerio de Trabajo de la Nación y el Centro Cívico, en la jornada nacional por la homologación de los aumentos salariales.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Río Negro",
+    "localidad": "Bariloche",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Comercio y servicios"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.elcordillerano.com.ar/noticias/2026/11/16/273495-uthgra-marcho-en-bariloche-y-exigio-al-gobierno-que-homologue-los-aumentos-salariales"
+  },
+  {
+   "id": "2026-11-16-caba-uthgra-frente-al-ministerio-de-capital-humano-a4c4e2",
+   "fecha_dato": "2026-11-16",
+   "titulo": "Movilización · Comercio y servicios · CABA",
+   "resumen": "La UTHGRA, que conduce Luis Barrionuevo, se concentró en su sede de Avenida de Mayo y marchó al Ministerio de Capital Humano (Carlos Pellegrini 1285) para reclamar la homologación de los acuerdos salariales firmados entre marzo y octubre y la certificación de sus autoridades electas. Hubo réplicas en Mar del Plata, Bariloche, Comodoro Rivadavia y Catamarca.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "CABA",
+    "localidad": "CABA",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Comercio y servicios"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.infobae.com/politica/2026/11/16/una-denuncia-penal-y-acusaciones-sobre-la-marcha-de-gastronomicos-crece-la-pelea-entre-barrionuevo-y-pettovello/"
+  },
+  {
+   "id": "2026-11-12-caba-paro-total-del-subte-y-el-premetro-eb6a81",
+   "fecha_dato": "2026-11-12",
+   "titulo": "Paro · Comercio y servicios · CABA",
+   "resumen": "La AGTSyP (metrodelegados) paró las seis líneas del subte y el Premetro desde las 21 hasta el cierre del servicio por la muerte de Oscar Pauer, ex operario del taller Rancagua de la línea B, que el gremio atribuye a la exposición al asbesto (el séptimo caso según el sindicato).",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "CABA",
+    "localidad": "CABA",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Comercio y servicios"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.a24.com/actualidad/paro-total-subtes-cuando-no-habra-servicio-n1616073"
+  },
+  {
+   "id": "2026-11-11-concepcion-del-uruguay-corte-de-ruta-de-extrabajadores-de-granja-tres-arroyos-7daad3",
+   "fecha_dato": "2026-11-11",
+   "titulo": "Movilización · Industria · Concepción del Uruguay (Entre Ríos)",
+   "resumen": "Extrabajadores de Granja Tres Arroyos, con familiares y vecinos, volvieron a cortar totalmente la ruta frente al Monumento a Urquiza para exigir el pago del 100 % de las indemnizaciones tras el cierre de la planta.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Entre Ríos",
+    "localidad": "Concepción del Uruguay",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lapiramide.net/noticias/2026/11/11/364931-trabajadores-de-granja-tres-arroyos-volvieron-al-monumento-urquiza-y-reclaman-el-pago-total-de-las-indemnizaciones"
+  },
+  {
+   "id": "2026-11-04-la-banda-planta-de-pauny-d717df",
+   "fecha_dato": "2026-11-04",
+   "titulo": "Toma de empresa · Industria · La Banda (Santiago del Estero)",
+   "resumen": "Medio centenar de operarios de la planta de autopartes de Pauny en La Banda tomaron las instalaciones en las primeras horas del miércoles por salarios adeudados (unas cuatro quincenas), incumplimientos de pagos acordados y falta de cobertura de la obra social. En la sede de Las Varillas (Córdoba) los trabajadores hacían retención de tareas.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Santiago del Estero",
+    "localidad": "La Banda",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.infobae.com/economia/2026/11/04/crisis-en-una-reconocida-fabrica-de-tractores-los-trabajadores-tomaron-las-plantas-y-exigen-el-pago-de-sueldos/"
+  },
+  {
+   "id": "2026-10-23-san-fernando-frigorifico-ecocarnes-354795",
+   "fecha_dato": "2026-10-23",
+   "titulo": "Toma de empresa · Industria · San Fernando (Buenos Aires)",
+   "resumen": "Trabajadores del frigorífico Ecocarnes (ex Cocarsa), en paro desde el día anterior por el pago parcial de los salarios, bloquearon los camiones con los que el dueño quería llevar animales a faenar a otra planta y ocuparon el establecimiento.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Buenos Aires",
+    "localidad": "San Fernando",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.canal26.com/politica/2026/10/23/tension-en-un-frigorifico-de-san-fernando-trabajadores-tomaron-la-planta-por-falta-de-pago-de-salarios/"
+  },
+  {
+   "id": "2026-10-22-rio-gallegos-legislatura-7c95c8",
+   "fecha_dato": "2026-10-22",
+   "titulo": "Movilización · Energía · Río Gallegos (Santa Cruz)",
+   "resumen": "El sindicato petrolero SIPGER se movilizó frente a la Legislatura contra la prórroga de la emergencia económica que impulsa el gobernador Vidal.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Santa Cruz",
+    "localidad": "Río Gallegos",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Energía"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://noticiasargentinas.com/politica/santa-cruz--petroleros-marcharon-contra-la-prorroga-de-la-emergencia-que-impulsa-vidal_a6ada504d6877f7c84a07d9ac"
+  },
+  {
+   "id": "2026-10-13-andalgala-rp-46-c29379",
+   "fecha_dato": "2026-10-13",
+   "titulo": "Movilización · Minería · Andalgalá (Catamarca)",
+   "resumen": "Artesanos de la Asociación Rosa del Inca cortaron totalmente la RP 46 en el acceso a Andalgalá para exigir a la minera estatal CAMYEN acceso a la rodocrosita de Minas Capillitas.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Catamarca",
+    "localidad": "Andalgalá",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Minería"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://noticiasargentinas.com/politica/catamarca--artesanos-mantienen-el-corte-de-una-ruta-y-reclaman-a-la-minera-estatal_a6ace67bc06650845db77314b"
+  },
+  {
+   "id": "2026-10-07-fiambala-planta-de-litio-de-zijin-liex-d6b591",
+   "fecha_dato": "2026-10-07",
+   "titulo": "Movilización · Minería · Fiambalá (Catamarca)",
+   "resumen": "Proveedores mineros del departamento Tinogasta, encabezados por la cámara CAPROMITI, bloquearon el ingreso a la planta de litio de Zijin-Liex en Fiambalá para exigir más participación de proveedores y trabajadores locales; días antes habían cortado la RN 60.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Catamarca",
+    "localidad": "Fiambalá",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Minería"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://inforama.com.ar/economia/2026/10/07/fiambala-manifestantes-cortan-el-ingreso-a-la-planta-de-litio"
+  },
+  {
+   "id": "2026-09-19-caba-congreso-plaza-de-mayo-62239f",
+   "fecha_dato": "2026-09-19",
+   "titulo": "Movilización · Multisectorial · CABA",
+   "resumen": "'Marcha de la Bronca' del FIT-U, el Polo Obrero y gremios de base contra el plan económico, con réplicas en unas 30 ciudades.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "CABA",
+    "localidad": "CABA",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.infobae.com/politica/2026/09/15/los-detalles-de-la-marcha-de-la-bronca-organizada-por-piqueteros-y-partidos-de-izquierda-contra-las-politicas-de-javier-milei/"
+  },
+  {
+   "id": "2026-09-19-mendoza-090d2e",
+   "fecha_dato": "2026-09-19",
+   "titulo": "Movilización · Multisectorial · Mendoza",
+   "resumen": "Réplica de la 'Marcha de la Bronca' en la ciudad de Mendoza.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Mendoza",
+    "localidad": "Mendoza",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.laizquierdadiario.com/La-Marcha-de-la-Bronca-en-Mendoza-en-imagenes"
+  },
+  {
+   "id": "2026-09-18-tartagal-rn-34-acceso-norte-5265a7",
+   "fecha_dato": "2026-09-18",
+   "titulo": "Movilización con incidentes · Construcción · Tartagal (Salta)",
+   "resumen": "Cooperativistas, trabajadores y familias cortaron la ruta en el acceso norte de Tartagal para reclamar trabajo y obras paralizadas; intervino Gendarmería, una persona fue detenida y el caso se informó a la Fiscalía Federal.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Salta",
+    "localidad": "Tartagal",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Construcción"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.diarioinclusion.com/tartagal/corte-de-ruta-y-un-detenido-crece-la-tension-por-los-reclamos-de-trabajo-y-obras-en-tartagal/"
+  },
+  {
+   "id": "2026-09-05-san-vicente-tractorazo-de-yerbateros-665c45",
+   "fecha_dato": "2026-09-05",
+   "titulo": "Movilización · Agro · San Vicente (Misiones)",
+   "resumen": "Durante la visita del presidente Milei a Misiones, productores yerbateros hicieron un tractorazo y entregaron un petitorio que pedía precios mínimos, trazabilidad y crédito.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Misiones",
+    "localidad": "San Vicente",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Agro"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://elintransigente.com/2026/09/la-otra-cara-de-la-visita-de-javier-milei-a-misiones-tractorazo-de-yerbateros-y-fuerte-reclamo-del-sector/"
+  }
+ ],
+ "agenda": [],
+ "faltantes": [
+  {
+   "id": "paritarias-por-gremio",
+   "nombre": "Paritarias por gremio",
+   "motivo": "El sitio todavía no publica paritarias: no hay sección ni fuente cargada.",
+   "ultimo_dato": null
+  }
+ ]
+}
