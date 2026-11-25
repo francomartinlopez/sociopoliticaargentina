@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Genera datos-informe.json (raíz del sitio) para la web de informes de Plexum.
 
-Especificación: «Datos que cada web publica para la web de informes de Plexum», v1.2,
+Especificación: «Datos que cada web publica para la web de informes de Plexum», v1.3,
 parte común y apartado 5 (Monitor Sociopolítico). No cambia nada de lo que se ve en el sitio.
 
 Uso, desde la raíz del repositorio y después de build_hechos.py:
@@ -9,7 +9,9 @@ Uso, desde la raíz del repositorio y después de build_hechos.py:
 
 Publica solo lo que el sitio ya muestra:
 - Indicadores: hechos de conflictividad relevados en el último mes completo, total nacional,
-  por provincia (las 24) y por rubro productivo.
+  por provincia (las 24, grupo «provincia») y por rubro productivo (grupo «rubro»), cada uno con su serie
+  mensual desde el primer mes completo del relevamiento (COBERTURA_DESDE), hasta 25 meses.
+  Los conteos salen de ev.jsonl, que guarda todos los hechos cargados (hechos.json solo tiene los últimos 12 meses).
 - Novedades «conflicto»: paros, tomas y movilizaciones de los últimos 90 días de rubros productivos
   (industria, agro, minería, energía, construcción, comercio y servicios) y multisectoriales.
 - Faltantes: paritarias por gremio (el sitio no las publica).
@@ -24,6 +26,9 @@ SITIO = 'https://francomartinlopez.github.io/sociopoliticaargentina/'
 URL_CONF = SITIO + '#conflictividad'
 FUENTE = 'Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)'
 EJE = 'Política nacional'
+# el relevamiento empezó el 20/11/2025: el primer mes completo es diciembre de 2025.
+# Los meses anteriores no se publican porque su conteo estaría incompleto.
+COBERTURA_DESDE = '2025-12'
 
 PROV = {
     'BUENOS AIRES': 'Buenos Aires', 'CIUDAD AUTONOMA DE BUENOS AIRES': 'CABA', 'CATAMARCA': 'Catamarca', 'CHACO': 'Chaco',
@@ -60,31 +65,51 @@ def alcance(nivel, prov='', loc=''):
 def main():
     d = json.loads((RAIZ / 'datos/conflictividad/hechos.json').read_text(encoding='utf-8'))
     H = d['hechos']
+    EV = [json.loads(l) for l in (RAIZ / 'datos/conflictividad/ev.jsonl').read_text(encoding='utf-8').splitlines() if l.strip()]
     corte = date.fromisoformat(d['meta']['actualizado'][:10])
 
     # último mes completo al corte y el anterior
     fin = corte.replace(day=1) - timedelta(days=1)
     ini = fin.replace(day=1)
-    fin_ant = ini - timedelta(days=1)
-    per, per_ant = ini.strftime('%Y-%m'), fin_ant.strftime('%Y-%m')
-    mes = lambda h, p: h['fecha'][:7] == p
+    per = ini.strftime('%Y-%m')
 
-    def ind(id_, nombre, filtro, alc, rubros=()):
-        v = sum(1 for h in H if mes(h, per) and filtro(h))
-        a = sum(1 for h in H if mes(h, per_ant) and filtro(h))
-        return {'id': id_, 'nombre': nombre, 'valor': v, 'unidad': 'hechos relevados',
-                'variacion': {'valor': v - a, 'unidad': 'hechos', 'contra': 'mes anterior'},
-                'fecha_dato': fin.isoformat(), 'periodo': per, 'fuente_original': FUENTE, 'eje': EJE,
-                'alcance': alc, 'rubros': list(rubros), 'subrubros': [], 'exposicion': [], 'url': URL_CONF}
+    # meses de la serie: desde el primer mes completo del relevamiento hasta el último mes completo, máx. 25
+    meses, m = [], date.fromisoformat(COBERTURA_DESDE + '-01')
+    while m <= ini:
+        meses.append(m)
+        m = (m + timedelta(days=32)).replace(day=1)
+    meses = meses[-25:]
+    ultimo_dia = lambda m: m.replace(day=calendar.monthrange(m.year, m.month)[1]).isoformat()
+    interanual = len(meses) >= 13
+
+    def ind(id_, nombre, filtro, alc, rubros=(), grupo=None):
+        cuenta = lambda m: sum(1 for h in EV if h['fecha'][:7] == m.strftime('%Y-%m') and filtro(h))
+        serie = [{'fecha': ultimo_dia(m), 'valor': cuenta(m)} for m in meses]
+        v = serie[-1]['valor']
+        r = {'id': id_, 'nombre': nombre, 'valor': v, 'unidad': 'hechos relevados',
+             'tipo_valor': 'nivel', 'frecuencia': 'mensual',
+             'comparar': ['mensual', 'interanual'] if interanual else ['mensual'],
+             'fecha_dato': fin.isoformat(), 'periodo': per, 'fuente_original': FUENTE, 'eje': EJE,
+             'alcance': alc, 'rubros': list(rubros), 'subrubros': [], 'exposicion': [], 'url': URL_CONF,
+             'serie': serie}
+        if len(serie) >= 2:
+            r['variacion'] = {'valor': v - serie[-2]['valor'], 'unidad': 'hechos', 'contra': 'mes anterior'}
+        if grupo:
+            r['grupo'] = grupo
+        return r
 
     indicadores = [ind('conflictividad-mes-nacional', 'Conflictos relevados en el mes · total del país',
                        lambda h: True, alcance('nacional'))]
     for k, p in PROV.items():
         indicadores.append(ind(f'conflictividad-mes-{slug(p)}', f'Conflictos relevados en el mes · {p}',
-                               lambda h, k=k: h['provincia'] == k, alcance('provincia', p)))
+                               lambda h, k=k: h['provincia'] == k, alcance('provincia', p),
+                               grupo={'id': 'conflictividad-mes-por-provincia', 'nombre': 'Conflictos relevados en el mes por provincia',
+                                      'dimension': 'provincia', 'clave': p}))
     for k, r in RUBRO.items():
         indicadores.append(ind(f'conflictividad-mes-rubro-{slug(r)}', f'Conflictos relevados en el mes · {r}',
-                               lambda h, k=k: h.get('rubro') == k, alcance('nacional'), [r]))
+                               lambda h, k=k: h.get('rubro') == k, alcance('nacional'), [r],
+                               grupo={'id': 'conflictividad-mes-por-rubro', 'nombre': 'Conflictos relevados en el mes por rubro',
+                                      'dimension': 'rubro', 'clave': r}))
 
     # novedades: últimos 90 días, rubros productivos y multisectoriales, medidas de fuerza y movilizaciones
     desde = (corte - timedelta(days=90)).isoformat()
@@ -114,11 +139,11 @@ def main():
                   'motivo': 'El sitio todavía no publica paritarias: no hay sección ni fuente cargada.',
                   'ultimo_dato': None}]
 
-    out = {'web': 'Monitor Sociopolítico', 'version': '1.0',
+    out = {'web': 'Monitor Sociopolítico', 'version': '1.3',
            'generado': datetime.now(ZoneInfo('America/Argentina/Buenos_Aires')).isoformat(timespec='seconds'),
            'indicadores': indicadores, 'novedades': novedades, 'agenda': [], 'faltantes': faltantes}
     (RAIZ / 'datos-informe.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-    print(f'datos-informe.json: {len(indicadores)} indicadores ({per}), {len(novedades)} novedades desde {desde}, '
+    print(f'datos-informe.json: {len(indicadores)} indicadores ({per}, serie de {len(meses)} meses), {len(novedades)} novedades desde {desde}, '
           f'{len(faltantes)} faltantes')
 
 

@@ -1,18 +1,18 @@
 {
  "web": "Monitor Sociopolítico",
- "version": "1.0",
- "generado": "2026-11-25T10:50:08-03:00",
+ "version": "1.3",
+ "generado": "2026-11-25T14:06:24-03:00",
  "indicadores": [
   {
    "id": "conflictividad-mes-nacional",
    "nombre": "Conflictos relevados en el mes · total del país",
    "valor": 34,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 26,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -26,18 +26,69 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 11
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 3
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 27
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 29
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 20
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 19
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 10
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 11
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 8
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 8
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 34
+    }
+   ],
+   "variacion": {
+    "valor": 26,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   }
   },
   {
    "id": "conflictividad-mes-buenos-aires",
    "nombre": "Conflictos relevados en el mes · Buenos Aires",
    "valor": 5,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 5,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -51,18 +102,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 3
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 4
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 5
+    }
+   ],
+   "variacion": {
+    "valor": 5,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Buenos Aires"
+   }
   },
   {
    "id": "conflictividad-mes-caba",
    "nombre": "Conflictos relevados en el mes · CABA",
    "valor": 7,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 6,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -76,18 +184,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 5
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 6
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 4
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 5
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 3
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 4
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 7
+    }
+   ],
+   "variacion": {
+    "valor": 6,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "CABA"
+   }
   },
   {
    "id": "conflictividad-mes-catamarca",
    "nombre": "Conflictos relevados en el mes · Catamarca",
    "valor": 2,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 2,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -101,18 +266,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 2
+    }
+   ],
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Catamarca"
+   }
   },
   {
    "id": "conflictividad-mes-chaco",
    "nombre": "Conflictos relevados en el mes · Chaco",
    "valor": 0,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 0,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -126,18 +348,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 0
+    }
+   ],
+   "variacion": {
+    "valor": 0,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Chaco"
+   }
   },
   {
    "id": "conflictividad-mes-chubut",
    "nombre": "Conflictos relevados en el mes · Chubut",
    "valor": 0,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 0,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -151,18 +430,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 3
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 0
+    }
+   ],
+   "variacion": {
+    "valor": 0,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Chubut"
+   }
   },
   {
    "id": "conflictividad-mes-cordoba",
    "nombre": "Conflictos relevados en el mes · Córdoba",
    "valor": 0,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 0,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -176,18 +512,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 3
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 3
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 0
+    }
+   ],
+   "variacion": {
+    "valor": 0,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Córdoba"
+   }
   },
   {
    "id": "conflictividad-mes-corrientes",
    "nombre": "Conflictos relevados en el mes · Corrientes",
    "valor": 2,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 2,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -201,18 +594,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 2
+    }
+   ],
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Corrientes"
+   }
   },
   {
    "id": "conflictividad-mes-entre-rios",
    "nombre": "Conflictos relevados en el mes · Entre Ríos",
    "valor": 1,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": -1,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -226,18 +676,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 1
+    }
+   ],
+   "variacion": {
+    "valor": -1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Entre Ríos"
+   }
   },
   {
    "id": "conflictividad-mes-formosa",
    "nombre": "Conflictos relevados en el mes · Formosa",
    "valor": 2,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 2,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -251,18 +758,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 2
+    }
+   ],
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Formosa"
+   }
   },
   {
    "id": "conflictividad-mes-jujuy",
    "nombre": "Conflictos relevados en el mes · Jujuy",
    "valor": 1,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 1,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -276,18 +840,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 1
+    }
+   ],
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Jujuy"
+   }
   },
   {
    "id": "conflictividad-mes-la-pampa",
    "nombre": "Conflictos relevados en el mes · La Pampa",
    "valor": 0,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 0,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -301,18 +922,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 0
+    }
+   ],
+   "variacion": {
+    "valor": 0,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "La Pampa"
+   }
   },
   {
    "id": "conflictividad-mes-la-rioja",
    "nombre": "Conflictos relevados en el mes · La Rioja",
    "valor": 2,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 2,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -326,18 +1004,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 2
+    }
+   ],
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "La Rioja"
+   }
   },
   {
    "id": "conflictividad-mes-mendoza",
    "nombre": "Conflictos relevados en el mes · Mendoza",
    "valor": 1,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 0,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -351,18 +1086,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 3
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 1
+    }
+   ],
+   "variacion": {
+    "valor": 0,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Mendoza"
+   }
   },
   {
    "id": "conflictividad-mes-misiones",
    "nombre": "Conflictos relevados en el mes · Misiones",
    "valor": 2,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 1,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -376,18 +1168,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 2
+    }
+   ],
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Misiones"
+   }
   },
   {
    "id": "conflictividad-mes-neuquen",
    "nombre": "Conflictos relevados en el mes · Neuquén",
    "valor": 1,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 1,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -401,18 +1250,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 1
+    }
+   ],
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Neuquén"
+   }
   },
   {
    "id": "conflictividad-mes-rio-negro",
    "nombre": "Conflictos relevados en el mes · Río Negro",
    "valor": 0,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": -1,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -426,18 +1332,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 0
+    }
+   ],
+   "variacion": {
+    "valor": -1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Río Negro"
+   }
   },
   {
    "id": "conflictividad-mes-salta",
    "nombre": "Conflictos relevados en el mes · Salta",
    "valor": 0,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": -2,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -451,18 +1414,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 0
+    }
+   ],
+   "variacion": {
+    "valor": -2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Salta"
+   }
   },
   {
    "id": "conflictividad-mes-san-juan",
    "nombre": "Conflictos relevados en el mes · San Juan",
    "valor": 0,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 0,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -476,18 +1496,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 3
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 0
+    }
+   ],
+   "variacion": {
+    "valor": 0,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "San Juan"
+   }
   },
   {
    "id": "conflictividad-mes-san-luis",
    "nombre": "Conflictos relevados en el mes · San Luis",
    "valor": 2,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 2,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -501,18 +1578,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 2
+    }
+   ],
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "San Luis"
+   }
   },
   {
    "id": "conflictividad-mes-santa-cruz",
    "nombre": "Conflictos relevados en el mes · Santa Cruz",
    "valor": 1,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 1,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -526,18 +1660,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 3
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 1
+    }
+   ],
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Santa Cruz"
+   }
   },
   {
    "id": "conflictividad-mes-santa-fe",
    "nombre": "Conflictos relevados en el mes · Santa Fe",
    "valor": 2,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 2,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -551,18 +1742,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 2
+    }
+   ],
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Santa Fe"
+   }
   },
   {
    "id": "conflictividad-mes-santiago-del-estero",
    "nombre": "Conflictos relevados en el mes · Santiago del Estero",
    "valor": 1,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 1,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -576,18 +1824,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 1
+    }
+   ],
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Santiago del Estero"
+   }
   },
   {
    "id": "conflictividad-mes-tierra-del-fuego",
    "nombre": "Conflictos relevados en el mes · Tierra del Fuego",
    "valor": 0,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 0,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -601,18 +1906,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 0
+    }
+   ],
+   "variacion": {
+    "valor": 0,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Tierra del Fuego"
+   }
   },
   {
    "id": "conflictividad-mes-tucuman",
    "nombre": "Conflictos relevados en el mes · Tucumán",
    "valor": 2,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 2,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -626,18 +1988,75 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 2
+    }
+   ],
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-provincia",
+    "nombre": "Conflictos relevados en el mes por provincia",
+    "dimension": "provincia",
+    "clave": "Tucumán"
+   }
   },
   {
    "id": "conflictividad-mes-rubro-industria",
    "nombre": "Conflictos relevados en el mes · Industria",
    "valor": 1,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 1,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -653,18 +2072,75 @@
    ],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 3
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 1
+    }
+   ],
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-rubro",
+    "nombre": "Conflictos relevados en el mes por rubro",
+    "dimension": "rubro",
+    "clave": "Industria"
+   }
   },
   {
    "id": "conflictividad-mes-rubro-agro",
    "nombre": "Conflictos relevados en el mes · Agro",
    "valor": 0,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": -1,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -680,18 +2156,75 @@
    ],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 0
+    }
+   ],
+   "variacion": {
+    "valor": -1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-rubro",
+    "nombre": "Conflictos relevados en el mes por rubro",
+    "dimension": "rubro",
+    "clave": "Agro"
+   }
   },
   {
    "id": "conflictividad-mes-rubro-mineria",
    "nombre": "Conflictos relevados en el mes · Minería",
    "valor": 2,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 2,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -707,18 +2240,75 @@
    ],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 3
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 2
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 2
+    }
+   ],
+   "variacion": {
+    "valor": 2,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-rubro",
+    "nombre": "Conflictos relevados en el mes por rubro",
+    "dimension": "rubro",
+    "clave": "Minería"
+   }
   },
   {
    "id": "conflictividad-mes-rubro-energia",
    "nombre": "Conflictos relevados en el mes · Energía",
    "valor": 1,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 1,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -734,18 +2324,75 @@
    ],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 1
+    }
+   ],
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-rubro",
+    "nombre": "Conflictos relevados en el mes por rubro",
+    "dimension": "rubro",
+    "clave": "Energía"
+   }
   },
   {
    "id": "conflictividad-mes-rubro-construccion",
    "nombre": "Conflictos relevados en el mes · Construcción",
    "valor": 0,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": -1,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -761,18 +2408,75 @@
    ],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 0
+    }
+   ],
+   "variacion": {
+    "valor": -1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-rubro",
+    "nombre": "Conflictos relevados en el mes por rubro",
+    "dimension": "rubro",
+    "clave": "Construcción"
+   }
   },
   {
    "id": "conflictividad-mes-rubro-comercio-y-servicios",
    "nombre": "Conflictos relevados en el mes · Comercio y servicios",
    "valor": 1,
    "unidad": "hechos relevados",
-   "variacion": {
-    "valor": 1,
-    "unidad": "hechos",
-    "contra": "mes anterior"
-   },
+   "tipo_valor": "nivel",
+   "frecuencia": "mensual",
+   "comparar": [
+    "mensual"
+   ],
    "fecha_dato": "2026-10-31",
    "periodo": "2026-10",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
@@ -788,7 +2492,64 @@
    ],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad"
+   "url": "https://francomartinlopez.github.io/sociopoliticaargentina/#conflictividad",
+   "serie": [
+    {
+     "fecha": "2025-12-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 0
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 1
+    }
+   ],
+   "variacion": {
+    "valor": 1,
+    "unidad": "hechos",
+    "contra": "mes anterior"
+   },
+   "grupo": {
+    "id": "conflictividad-mes-por-rubro",
+    "nombre": "Conflictos relevados en el mes por rubro",
+    "dimension": "rubro",
+    "clave": "Comercio y servicios"
+   }
   }
  ],
  "novedades": [
