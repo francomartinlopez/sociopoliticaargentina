@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Ejecutivo frente al Congreso: DNU, vetos e insistencias",
-  "actualizado": "2026-11-20",
+  "actualizado": "2026-11-27",
   "granularidad": {
    "dnu_firmados": "MENSUAL desde dic. 2023 hasta oct. 2026, por fecha de firma (fecha_sancion de Infoleg). Fuente: Base Infoleg de Normativa Nacional (datos.jus.gob.ar, act. 02/11/2026, último BO cargado 30/10/2026), decretos con clase_norma = DNU. Dic. 2023–sep. 2026 validado con el texto completo de cada norma en argentina.gob.ar/normativa; oct. 2026 es PRELIMINAR: al 13/11/2026 argentina.gob.ar tenía el texto de 36 de los 177 decretos publicados en octubre, entre ellos los dos DNU marcados (1157 y 1286/2026), que tienen la fórmula completa de DNU. Lista completa en dnu_lista.",
    "dnu_validados_rechazados": "Por evento, con fecha. Son los casos documentados en prensa y en el informe del ODCL; no es un conteo exhaustivo verificado contra los registros de la Bicameral. Los meses en 0 quieren decir «no se encontró ninguna votación», no «está confirmado que no hubo».",
@@ -41,7 +41,8 @@
    ],
    "validacion_oct_2026": "Preliminar. Consulta del 13/11/2026 a argentina.gob.ar/normativa/nacional/norma-<id>/texto sobre los 177 decretos publicados en el BO entre el 01/10 y el 30/10/2026 (lista de la Base Infoleg act. 02/11/2026): 36 devolvieron el texto y 141 siguen con error 404 (el 06/11 eran 10 y 167). Los dos DNU marcados por Infoleg ya tienen texto y quedan validados: 1157/2026 (norma 431081) y 1286/2026 (norma 431682) tienen la fórmula «en acuerdo general de ministros», invocan el art. 99 inc. 3 de la Constitución y citan la Ley 26.122. Ninguno de los otros 34 textos leídos tiene esas marcas. No se puede descartar un DNU sin marcar entre los 141 decretos sin texto. Los decretos firmados el 30 y el 31/10 que salgan en el BO de noviembre todavía no están en la base.",
    "control_2026_11_13": "La API de datos.jus.gob.ar (package_show del dataset, consultada el 13/11/2026) da la última modificación del recurso el 02/11/2026: no hubo versión nueva de la Base Infoleg desde el corte anterior. Noviembre no se carga.",
-   "control_2026_11_20": "La API de datos.jus.gob.ar (package_show del dataset, consultada el 20/11/2026) sigue dando la última modificación del recurso el 02/11/2026: no hubo versión nueva de la Base Infoleg. Noviembre no se cuenta: el mes va con dnu_firmados null y el DNU 1391/2026 se registra por prensa en serie_mensual[2026-11].dnu_conocidos_prensa. La validación de octubre no se repitió en este corte."
+   "control_2026_11_20": "La API de datos.jus.gob.ar (package_show del dataset, consultada el 20/11/2026) sigue dando la última modificación del recurso el 02/11/2026: no hubo versión nueva de la Base Infoleg. Noviembre no se cuenta: el mes va con dnu_firmados null y el DNU 1391/2026 se registra por prensa en serie_mensual[2026-11].dnu_conocidos_prensa. La validación de octubre no se repitió en este corte.",
+   "control_2026_11_27": "La API de datos.jus.gob.ar (resource_show del recurso, consultada el 27/11/2026) sigue dando la última modificación el 02/11/2026: no hubo versión nueva de la Base Infoleg. Noviembre sigue con dnu_firmados null. La búsqueda en prensa del 20 al 27/11 no encontró DNU nuevos (el último verificado es el 1391/2026, BO 19/11), vetos ni insistencias; la búsqueda quedó incompleta porque se agotó el cupo de búsquedas web del turno."
   }
  },
  "serie_mensual": [
@@ -837,7 +838,7 @@
    "vetos_detalle": [],
    "insistencias_completadas": null,
    "votos_insistencia_por_camara": [],
-   "dnu_firmados_nota": "Fuera del corte de la Base Infoleg (último BO cargado: 30/10/2026; sin versión nueva al 20/11/2026). Sin dato del total. DNU de noviembre conocidos por prensa, sin conteo exhaustivo: 1391/2026 (BO 19/11/2026).",
+   "dnu_firmados_nota": "Fuera del corte de la Base Infoleg (último BO cargado: 30/10/2026; sin versión nueva al 27/11/2026). Sin dato del total. DNU de noviembre conocidos por prensa, sin conteo exhaustivo: 1391/2026 (BO 19/11/2026). No se encontraron otros entre el 20 y el 27/11.",
    "dnu_conocidos_prensa": [
     {
      "numero": "1391/2026",

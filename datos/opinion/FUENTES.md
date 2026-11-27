@@ -101,3 +101,21 @@ Actualizado: 2026-11-20. Cubre `encuestas.json`. Cada encuesta lleva al lado su 
 - **Páginas que no abrieron:** El Destape, 17/11 («Encuesta de noviembre: Milei cayó fuerte y Cristina Kirchner es la sorpresa») y 18/11 («Mano a mano entre Milei y Kicillof»): redirección en bucle, consultora sin identificar. MDZ (16/11, «Las encuestas complican a Milei») no abrió. La nota de El Destape del 13/11 (imagen negativa que «trepó») probablemente sea la de Mide (El Ágora, 11/11, «imagen negativa trepó al 59 %»), sin confirmar.
 - **Siguen faltando:** Management & Fit de octubre y noviembre; modo de la encuesta de Mide; segunda fuente para las negativas de CFK, Macri y Massa en ESPOP y para los poderes Judicial, Senado y Diputados.
 - Siguen pendientes de cortes anteriores: M&F feb-2026, Analogías sep-2026 y Poliarquía sep-2026; método y margen de Analogías oct-2026.
+
+## Corte del 27/11/2026
+- **Noviembre pasa a 4 encuestadoras:** promedio 32,9 % de aprobación y 59,3 % de desaprobación (AtlasIntel, ESPOP-UdeSA, Equipo Mide y Analogías). Antes: 33,7 / 59,2 con tres.
+- **Analogías nov-2026 (`analogias-2026-11`, en el promedio):** campo 15 al 18/11, 2.786 casos, IVR a fijos y móviles, ±2. Escala de 1 a 5: las dos notas más bajas suman 59,7 y las dos más altas 30,3 (mismo criterio que octubre). Coinciden [Infonews (21/11)](https://infonews.com/encuesta-milei-crece-oposicion-cambio-gobierno-elecciones-2027.html) y [La Tecla (20/11)](https://www.latecla.info/171325-el-60-de-los-argentinos-reprueba-la-gestion-de-milei-y-el-peronismo-se-impone-en-ballotage); Perfil (25/11) y MendozaPost (22/11) confirman ficha y cifras. Intención de voto en `notas`.
+- **Management & Fit nov-2026 (`mfit-2026-11`, fuera del promedio):** campo 12 al 17/11, 2.600 casos, mixto, ±2,1; aprueba 37,6 y desaprueba 58,1 solo según [El Cronista (26/11)](https://www.cronista.com/economia-politica/milei-mejora-un-punto-su-aprobacion-y-bullrich-lidera-la-imagen-pero-el-humor-social-esta-en-rojo/). Perfil (27/11) y La Capital (26/11) coinciden en la ficha, la imagen y los problemas. Entra al promedio si aparece una segunda fuente para la gestión.
+- **Índice UTDT de noviembre:** 2,04 (+4,1 % mensual, -17,5 % interanual), según Infobae, La Nación e iProfesional (23/11). El campo (3 al 17/11) solo lo da Infobae.
+- `meta.generado`, `meta.actualizado` y fin de `meta.periodo`: 2026-11-27.
+
+### No cargadas
+- **Tendencias** (campo 26/10 al 02/11, 5.578 casos): sin modo ni margen y con la gestión (36,3/63,7) en una sola fuente (Urgente24).
+- **D'Alessio IROL/Berensztein «octubre»** (campo 29 al 31/10): es la ola ya cargada como `dalessio-2026-10`.
+- Resúmenes de El Destape del 22 y 23/11 (QSocial, PoliTech, CB Global Data, Afiches, Vozna, Reale Dalla Torre): sin ficha, y se contradicen sobre Reale Dalla Torre.
+
+### Pendientes
+- Segunda fuente para la gestión de M&F; ficha del ICG en utdt.edu.
+- Las notas de El Destape del 17/11, 18/11, 21/11 y 24/11 siguen sin abrir (bucle de redirección).
+- Sin olas de noviembre encontradas: Zuban Córdoba, Synopsis, Opina Argentina, Poliarquía, CB, Proyección, Trespuntozero, Isasi/Burdman, Pulso Research y Zentrix.
+- Confianza en instituciones: sin mediciones nuevas.

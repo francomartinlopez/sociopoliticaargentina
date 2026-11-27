@@ -1,8 +1,8 @@
 {
  "meta": {
   "titulo": "Conflictividad social en Argentina: hechos significativos",
-  "periodo": "2025-11-20 a 2026-11-20",
-  "actualizado": "2026-11-20",
+  "periodo": "2025-11-27 a 2026-11-27",
+  "actualizado": "2026-11-27",
   "categorias": {
    "paro": "Paros sindicales",
    "toma": "Tomas de empresas (y de organismos, aclarado en nota)",
@@ -34,7 +34,7 @@
    "lat/lon": "Coordenadas del centro de la ciudad, no del punto exacto. Los paros nacionales se ubican en CABA y llevan aclaración en nota."
   },
   "advertencias": [
-   "Cobertura parcial: 210 hechos. Es una selección de hechos significativos con crónica verificable, no un censo: faltan muchas marchas semanales de jubilados, cortes de ruta y paros provinciales. La Rioja tiene 4 casos; Santiago del Estero, Formosa, Entre Ríos, Salta, La Pampa, San Juan, Tucumán, San Luis y Corrientes, 5.",
+   "Cobertura parcial: 228 hechos. Es una selección de hechos significativos con crónica verificable, no un censo: faltan muchas marchas semanales de jubilados, cortes de ruta y paros provinciales. San Juan, Formosa, La Rioja y Santiago del Estero tienen 5 casos; La Pampa, Chaco, Jujuy, Salta, Tucumán, Tierra del Fuego, San Luis y Entre Ríos, 6.",
    "Muchos hechos tienen una sola fuente; algunos se apoyan en medios partidarios o militantes (La Izquierda Diario, FARCO, El Cohete a la Luna) y otros en crónicas previas del mismo día. Está indicado en cada nota.",
    "No se encontraron saqueos ni conflictos militares en el período con las búsquedas hechas. Eso no prueba que no los haya habido."
   ]
@@ -42,30 +42,6 @@
  "hechos": [
   {
    "id": "h001",
-   "fecha": "2025-11-24",
-   "categoria": "carc",
-   "rubro": "sin_rubro",
-   "lugar": "General Roca",
-   "provincia": "RIO NEGRO",
-   "lat": -39.0333,
-   "lon": -67.5833,
-   "personas_min": null,
-   "personas_max": null,
-   "detenidos": null,
-   "procesados": null,
-   "muertos": null,
-   "heridos": null,
-   "danos": {
-    "nivel": null,
-    "justificacion": "El parte oficial sobre daños no se había difundido"
-   },
-   "descripcion": "Motín de un grupo de internos en el Pabellón 2 del Establecimiento de Ejecución Penal N° 2, que activó el protocolo de emergencia.",
-   "fuentes": [
-    "https://www.noticiasnqn.com.ar/noticias/2025/11/24/323804-tension-y-desmanes-en-la-carcel-n2-se-activo-el-protocolo-de-emergencia"
-   ]
-  },
-  {
-   "id": "h002",
    "fecha": "2025-12-04",
    "categoria": "paro",
    "rubro": "publico",
@@ -90,7 +66,7 @@
    "nota": "Crónica previa (Letra P, martes 02/12/2025, «este jueves» = 04/12). Sin cifras de adhesión. El gobierno descontó el día, lo que motivó la protesta del 02/02/2026."
   },
   {
-   "id": "h003",
+   "id": "h002",
    "fecha": "2025-12-09",
    "categoria": "mpac",
    "rubro": "multisectorial",
@@ -115,7 +91,7 @@
    "nota": "La cifra de 800 efectivos es de Crónica TV, citada por Infobae. Según el artículo, 'no se registraron incidentes'."
   },
   {
-   "id": "h004",
+   "id": "h003",
    "fecha": "2025-12-09",
    "categoria": "mpac",
    "rubro": "mineria",
@@ -142,7 +118,7 @@
    "nota": "«Miles» según Diario Huarpe, sin cifra precisa. Yahoo/AP habla de «tensas protestas» sin incidentes concretos."
   },
   {
-   "id": "h005",
+   "id": "h004",
    "fecha": "2025-12-09",
    "categoria": "paro",
    "rubro": "publico",
@@ -167,7 +143,7 @@
    "nota": "La única fuente es la crónica del corte en Neuquén–Cipolletti, que menciona el 'paro nacional convocado por ATE'. No hay cifra de adhesión. Evento nacional ubicado en CABA."
   },
   {
-   "id": "h006",
+   "id": "h005",
    "fecha": "2025-12-09",
    "categoria": "mpac",
    "rubro": "publico",
@@ -192,7 +168,7 @@
    "nota": "Corte en el peaje, del lado de Cipolletti (Río Negro)."
   },
   {
-   "id": "h007",
+   "id": "h006",
    "fecha": "2025-12-11",
    "categoria": "mvio",
    "rubro": "mineria",
@@ -217,7 +193,7 @@
    "nota": "17 detenidos según policía y organizaciones (13 en la capital y 4 en Godoy Cruz). Heridos: 7 policías según la policía; el abogado de Franco habla de 7 heridos entre los detenidos; se carga 7 sin sumar. El Sindicato de Prensa denunció violación de la libertad de expresión. Una sola fuente leída; el FIT presentó un proyecto de repudio."
   },
   {
-   "id": "h008",
+   "id": "h007",
    "fecha": "2025-12-15",
    "categoria": "aten",
    "rubro": "industria",
@@ -242,7 +218,7 @@
    "nota": "Se clasifica 'aten' como ataque intimidatorio a una sede sindical, sin intento de homicidio. Personas = los 3 atacantes. No se informaron detenidos."
   },
   {
-   "id": "h009",
+   "id": "h008",
    "fecha": "2025-12-17",
    "categoria": "mvio",
    "rubro": "sin_rubro",
@@ -267,7 +243,7 @@
    "nota": "Sin cifras de detenidos ni heridos en la nota. Una sola fuente."
   },
   {
-   "id": "h010",
+   "id": "h009",
    "fecha": "2025-12-18",
    "categoria": "mpac",
    "rubro": "multisectorial",
@@ -292,7 +268,7 @@
    ]
   },
   {
-   "id": "h011",
+   "id": "h010",
    "fecha": "2025-12-18",
    "categoria": "paro",
    "rubro": "publico",
@@ -317,7 +293,7 @@
    ]
   },
   {
-   "id": "h012",
+   "id": "h011",
    "fecha": "2025-12-29",
    "categoria": "mpac",
    "rubro": "publico",
@@ -342,7 +318,7 @@
    "nota": "Una sola fuente; no informa cantidad de asistentes ni incidentes."
   },
   {
-   "id": "h013",
+   "id": "h012",
    "fecha": "2026-01-12",
    "categoria": "mpac",
    "rubro": "publico",
@@ -367,7 +343,7 @@
    "nota": "Detenidos: ninguno mencionado. La denuncia penal de la concesionaria no es una imputación judicial, por eso procesados = null."
   },
   {
-   "id": "h014",
+   "id": "h013",
    "fecha": "2026-01-14",
    "categoria": "mpac",
    "rubro": "comercio_servicios",
@@ -392,7 +368,7 @@
    "nota": "Fue el segundo corte de esa semana. Corte de ruta pacífico."
   },
   {
-   "id": "h015",
+   "id": "h014",
    "fecha": "2026-01-21",
    "categoria": "mvio",
    "rubro": "sin_rubro",
@@ -417,7 +393,7 @@
    "nota": "Una mujer herida, asistida en las postas de salud; otros manifestantes necesitaron atención. No hubo detenciones; se identificó a dos personas."
   },
   {
-   "id": "h016",
+   "id": "h015",
    "fecha": "2026-02-02",
    "categoria": "mpac",
    "rubro": "publico",
@@ -442,7 +418,7 @@
    "nota": "Crónica previa del mismo día (convocatoria a las 10); sin cifras ni incidentes. Una sola fuente."
   },
   {
-   "id": "h017",
+   "id": "h016",
    "fecha": "2026-02-03",
    "categoria": "mpac",
    "rubro": "publico",
@@ -467,7 +443,7 @@
    "nota": "Fecha deducida de «este martes» (nota del 04/02). Sin cifra de asistentes. Una sola fuente."
   },
   {
-   "id": "h018",
+   "id": "h017",
    "fecha": "2026-02-04",
    "categoria": "mvio",
    "rubro": "sin_rubro",
@@ -492,7 +468,7 @@
    "nota": "Detenidos: 'al menos cuatro', entre ellos el Padre Paco Olveira. Heridos: 5 policías y 1 manifestante atendido."
   },
   {
-   "id": "h019",
+   "id": "h018",
    "fecha": "2026-02-04",
    "categoria": "mpac",
    "rubro": "publico",
@@ -517,7 +493,7 @@
    "nota": "23 = gremios participantes según Sergio Castro (SEP); no hay cifra de asistentes. Sin incidentes informados."
   },
   {
-   "id": "h020",
+   "id": "h019",
    "fecha": "2026-02-04",
    "categoria": "mvio",
    "rubro": "mineria",
@@ -543,7 +519,7 @@
    "nota": "Más de 3.000 en la marcha central según FARCO (agencia de radios comunitarias). Fecha: FARCO (06/02) habla del «miércoles» = 04/02. Noticias Ambientales publica los nueve nombres de los detenidos. Se denunciaron golpes sin cifra de heridos."
   },
   {
-   "id": "h021",
+   "id": "h020",
    "fecha": "2026-02-06",
    "categoria": "mpac",
    "rubro": "industria",
@@ -569,7 +545,7 @@
    "nota": "Fecha deducida: «el viernes» previo a la nota del lunes 09/02. Más de medio centenar de despedidos sostenía el acampe (BAE, 23/12/2025); la empresa despidió entre 230 (BAE) y más de 300 (Jujuy Dice) trabajadores en 2025. No se encontró la fecha exacta de inicio del acampe."
   },
   {
-   "id": "h022",
+   "id": "h021",
    "fecha": "2026-02-10",
    "categoria": "pol",
    "rubro": "publico",
@@ -596,7 +572,7 @@
    "nota": "La protesta duró varios días (sábado 7 a miércoles 11/02 al menos). Al menos 20 efectivos quedaron bajo investigación (El Ancasti, 11/02). El gobernador Pullaro reconoció el reclamo y anunció aumentos. Según Infobae (12/02), empezó la noche del lunes 9/02 y se levantó después del anuncio de Pullaro, la tarde del 11/02: mínimo de $1.350.000 para policías y penitenciarios."
   },
   {
-   "id": "h023",
+   "id": "h022",
    "fecha": "2026-02-11",
    "categoria": "mvio",
    "rubro": "multisectorial",
@@ -624,7 +600,7 @@
    "nota": "Detenidos: 71 según la ministra Monteoliva (EFE vía Última Hora, 12/02). Otras cifras: 'al menos 37' (20 Policía de la Ciudad y 17 PFA) según Diario de Cuyo; al menos 31 según la Comisión Provincial por la Memoria; 15 según Jorge Macri. Heridos: 12 efectivos (7 federales y 5 de la Ciudad) según EFE; no hay cifra de manifestantes heridos. La votación terminó en la madrugada del 12/02. Infobae (14/02): la Policía de la Ciudad liberó a 15 de sus 16 detenidos (cargos de incendio, lesiones, resistencia, atentado y daño); el gobierno identificó a 17 prófugos y al 14/02 había detenido a dos."
   },
   {
-   "id": "h024",
+   "id": "h023",
    "fecha": "2026-02-11",
    "categoria": "mpac",
    "rubro": "multisectorial",
@@ -649,7 +625,7 @@
    "nota": "Ampliación de provincias con pocos hechos. Réplica de la marcha del 11/02 al Congreso. Una sola fuente (cobertura en vivo de El Tribuno), sin cifras."
   },
   {
-   "id": "h025",
+   "id": "h024",
    "fecha": "2026-02-11",
    "categoria": "mpac",
    "rubro": "multisectorial",
@@ -675,7 +651,7 @@
    "nota": "«Más de 3000 manifestantes» según Canal 13 San Juan, sin atribuir el conteo; Diario Huarpe no da cifra. Canal 13 dice expresamente que no hubo incidentes en San Juan."
   },
   {
-   "id": "h026",
+   "id": "h025",
    "fecha": "2026-02-16",
    "categoria": "pol",
    "rubro": "publico",
@@ -700,7 +676,7 @@
    "nota": "La Matanza: no más de 10 personas, y 5 ex efectivos investigados por averiguación de ilícito ('procesados' = investigados). La Plata: 6 personas; un ex penitenciario detenido por resistencia a la autoridad y liberado, y un agente pasado a disponibilidad."
   },
   {
-   "id": "h027",
+   "id": "h026",
    "fecha": "2026-02-18",
    "categoria": "toma",
    "rubro": "industria",
@@ -727,7 +703,7 @@
    "nota": "16 = ocupantes según el juzgado; unos 20 trabajadores estaban en los techos. El gobierno dictó la conciliación obligatoria. Al día siguiente hubo un corte en la Panamericana (Diario de Cuyo, 19/02). La toma seguía el 18/09/2026, cuando la Cámara de Apelaciones de San Isidro (Sala 2) ordenó el desalojo; los trabajadores siguieron dentro de la planta (Crónica)."
   },
   {
-   "id": "h028",
+   "id": "h027",
    "fecha": "2026-02-19",
    "categoria": "mvio",
    "rubro": "multisectorial",
@@ -754,7 +730,7 @@
    "nota": "Detenidos: 16 según Infobae a las 23:15 (8 de la PFA y 8 de la Policía de la Ciudad); a la tarde Los Andes y Canal 26 informaban 12 (8 de la Ciudad, 2 de ellos menores, y 4 de la PFA). A tres hombres se les imputó daño y resistencia a la autoridad en sede policial; no consta proceso judicial."
   },
   {
-   "id": "h029",
+   "id": "h028",
    "fecha": "2026-02-19",
    "categoria": "mvio",
    "rubro": "multisectorial",
@@ -779,7 +755,7 @@
    "nota": "Episodio informado por El Doce TV, citado por Infobae; sin heridos ni detenidos mencionados. Sin cifra de asistentes. Una sola fuente leída."
   },
   {
-   "id": "h030",
+   "id": "h029",
    "fecha": "2026-02-19",
    "categoria": "mpac",
    "rubro": "multisectorial",
@@ -804,7 +780,7 @@
    "nota": "Sin cifra de asistentes. Infobae cita a MDZ. Una sola fuente leída."
   },
   {
-   "id": "h031",
+   "id": "h030",
    "fecha": "2026-02-19",
    "categoria": "mvio",
    "rubro": "multisectorial",
@@ -830,7 +806,7 @@
    "nota": "Ambas fuentes son de Infobae. No hay cifras de detenidos ni de heridos."
   },
   {
-   "id": "h032",
+   "id": "h031",
    "fecha": "2026-02-19",
    "categoria": "paro",
    "rubro": "multisectorial",
@@ -857,7 +833,7 @@
    "nota": "Evento nacional ubicado en CABA. Aerolíneas Argentinas canceló 255 vuelos (TodoJujuy, 18/02). No se publicaron cifras de adhesión, ni sindicales ni oficiales."
   },
   {
-   "id": "h033",
+   "id": "h032",
    "fecha": "2026-02-19",
    "categoria": "mpac",
    "rubro": "multisectorial",
@@ -882,7 +858,7 @@
    "nota": "Concentración «multitudinaria» según Infobae, sin cifra. Una sola fuente."
   },
   {
-   "id": "h034",
+   "id": "h033",
    "fecha": "2026-02-19",
    "categoria": "mpac",
    "rubro": "multisectorial",
@@ -907,7 +883,7 @@
    "nota": "Sin cifra de asistentes en Tucumán. Infobae cita a La Gaceta sobre el vallado y los cortes intermitentes. Una sola fuente leída."
   },
   {
-   "id": "h035",
+   "id": "h034",
    "fecha": "2026-02-20",
    "categoria": "aten",
    "rubro": "sin_rubro",
@@ -932,7 +908,7 @@
    "nota": "Según la policía, la encomienda había llegado cuatro meses antes. No se informaron autores ni detenidos. Hace falta una segunda fuente."
   },
   {
-   "id": "h036",
+   "id": "h035",
    "fecha": "2026-02-24",
    "categoria": "toma",
    "rubro": "industria",
@@ -958,7 +934,7 @@
    "nota": "Fecha = primera crónica que la informa en curso (Cadena 3, 24/02); no se halló la fecha exacta de inicio. 110 trabajadores según Cadena 3 y 140 según Anticipos."
   },
   {
-   "id": "h037",
+   "id": "h036",
    "fecha": "2026-02-25",
    "categoria": "mpac",
    "rubro": "publico",
@@ -983,7 +959,7 @@
    "nota": "Perfil la califica de «masiva», sin cifra. Fecha deducida de «este miércoles» (nota del 26/02). Una sola fuente."
   },
   {
-   "id": "h038",
+   "id": "h037",
    "fecha": "2026-02-27",
    "categoria": "mvio",
    "rubro": "multisectorial",
@@ -1009,7 +985,7 @@
    "nota": "Detenidos: 4 en Rivadavia al 1200 (3 por agresión a efectivos y 1 por resistencia). Heridos: 3 policías con lesiones leves. Operativo de unos 800 efectivos de la Policía de la Ciudad. Ese mismo día hubo un corte casi total de la Panamericana (ramal Tigre)."
   },
   {
-   "id": "h039",
+   "id": "h038",
    "fecha": "2026-02-27",
    "categoria": "mpac",
    "rubro": "mineria",
@@ -1034,7 +1010,7 @@
    "nota": "200 personas según Leonardo Gómez, de la Asamblea por el Agua (organizador). Una sola fuente."
   },
   {
-   "id": "h040",
+   "id": "h039",
    "fecha": "2026-02-27",
    "categoria": "mvio",
    "rubro": "mineria",
@@ -1059,7 +1035,7 @@
    "nota": "Una sola fuente leída (FARCO, agencia de radios comunitarias); MendoVoz publicó el mismo día «Manifestantes aseguran haber sido reprimidos», pero la página no se pudo abrir. Sin cifras de asistentes, detenidos ni heridos."
   },
   {
-   "id": "h041",
+   "id": "h040",
    "fecha": "2026-02-27",
    "categoria": "pol",
    "rubro": "publico",
@@ -1084,7 +1060,7 @@
    "nota": "Sin cifra de participantes. Detenidos y heridos en 0 porque la crónica completa no menciona ninguno. Una sola fuente."
   },
   {
-   "id": "h042",
+   "id": "h041",
    "fecha": "2026-02-27",
    "categoria": "mpac",
    "rubro": "publico",
@@ -1109,7 +1085,7 @@
    "nota": "Una sola fuente. Sin cifras: la nota habla de «una nutrida columna de trabajadores»."
   },
   {
-   "id": "h043",
+   "id": "h042",
    "fecha": "2026-03-02",
    "categoria": "paro",
    "rubro": "publico",
@@ -1134,7 +1110,7 @@
    "nota": "Adhesión de 70 % a 80 % según la UEPC (Roberto Cristalli). Sin cifra de asistentes a la marcha ni incidentes."
   },
   {
-   "id": "h044",
+   "id": "h043",
    "fecha": "2026-03-02",
    "categoria": "paro",
    "rubro": "publico",
@@ -1160,7 +1136,7 @@
    "nota": "Se ubica en La Plata, sede del gobierno provincial. Sin cifras de adhesión. Según La Nación (13/02), fue la primera vez que los gremios bonaerenses desafiaron a Kicillof con un paro; el informe de CEPA lo describe como el primer paro provincial en seis años."
   },
   {
-   "id": "h045",
+   "id": "h044",
    "fecha": "2026-03-02",
    "categoria": "paro",
    "rubro": "publico",
@@ -1186,7 +1162,7 @@
    "nota": "Sin cifra de adhesión. Evento nacional ubicado en CABA."
   },
   {
-   "id": "h046",
+   "id": "h045",
    "fecha": "2026-03-02",
    "categoria": "paro",
    "rubro": "publico",
@@ -1211,7 +1187,7 @@
    "nota": "Adhesión «mayor al 90 %» y más de 500 manifestantes, ambos según UnTER. Una sola fuente."
   },
   {
-   "id": "h047",
+   "id": "h046",
    "fecha": "2026-03-02",
    "categoria": "paro",
    "rubro": "publico",
@@ -1236,7 +1212,7 @@
    "nota": "Crónica del mismo día: informa el paro en curso; de la marcha de antorchas solo hay convocatoria. Una sola fuente. Sin cifras de adhesión."
   },
   {
-   "id": "h048",
+   "id": "h047",
    "fecha": "2026-03-02",
    "categoria": "mpac",
    "rubro": "publico",
@@ -1261,7 +1237,7 @@
    "nota": "Sin cifras de asistentes. Cortes con paso cada dos horas. Una sola fuente."
   },
   {
-   "id": "h049",
+   "id": "h048",
    "fecha": "2026-03-02",
    "categoria": "paro",
    "rubro": "publico",
@@ -1288,7 +1264,7 @@
    "nota": "Adhesión: 'más del 70 %' según AMSAFE; según el ministro Goity, abrió el 98 % de las escuelas. Ambas fuentes son de Aire de Santa Fe. Más de 10.000 en la marcha central según AMSAFE (Política de Santa Fe); va solo en personas_max por ser cifra sindical."
   },
   {
-   "id": "h050",
+   "id": "h049",
    "fecha": "2026-03-04",
    "categoria": "mvio",
    "rubro": "industria",
@@ -1313,7 +1289,7 @@
    "nota": "Detenido: Eduardo Belliboni (Polo Obrero). No se informaron heridos."
   },
   {
-   "id": "h051",
+   "id": "h050",
    "fecha": "2026-03-04",
    "categoria": "mpac",
    "rubro": "mineria",
@@ -1338,7 +1314,7 @@
    "nota": "Se carga como muestra de una protesta recurrente (los días 4 de cada mes); hubo otras el 04/06 y el 04/09 según Diario La Portada. Sin cifra de asistentes. Una sola fuente."
   },
   {
-   "id": "h052",
+   "id": "h051",
    "fecha": "2026-03-04",
    "categoria": "mpac",
    "rubro": "publico",
@@ -1363,7 +1339,7 @@
    "nota": "El Esquiú la llama «multitudinaria», sin cifras. Una sola fuente."
   },
   {
-   "id": "h053",
+   "id": "h052",
    "fecha": "2026-03-07",
    "categoria": "pol",
    "rubro": "publico",
@@ -1388,7 +1364,7 @@
    "nota": "Fecha deducida de «este sábado» (nota del 08/03). Sin cifra de participantes. Los policías se declararon en asamblea permanente. Una sola fuente."
   },
   {
-   "id": "h054",
+   "id": "h053",
    "fecha": "2026-03-09",
    "categoria": "paro",
    "rubro": "publico",
@@ -1413,7 +1389,7 @@
    "nota": "Crónica previa del mismo día. El paro del 11/03 se suspendió tras una nueva oferta (La Voz de San Justo)."
   },
   {
-   "id": "h055",
+   "id": "h054",
    "fecha": "2026-03-09",
    "categoria": "pol",
    "rubro": "publico",
@@ -1439,7 +1415,7 @@
    "nota": "La nota es del 10/03/2026 10:37 y describe la protesta 'durante la noche', es decir, la noche del 9 al 10. La fecha es aproximada."
   },
   {
-   "id": "h056",
+   "id": "h055",
    "fecha": "2026-03-11",
    "categoria": "mpac",
    "rubro": "publico",
@@ -1464,7 +1440,7 @@
    "nota": "Unos 500 manifestantes según Diario de Cuyo. Una sola fuente."
   },
   {
-   "id": "h057",
+   "id": "h056",
    "fecha": "2026-03-12",
    "categoria": "mpac",
    "rubro": "publico",
@@ -1490,7 +1466,7 @@
    "nota": "Sin cifra de asistentes. Una diputada pidió informes sobre tensión entre manifestantes y personal de seguridad, que la crónica no confirma."
   },
   {
-   "id": "h058",
+   "id": "h057",
    "fecha": "2026-03-18",
    "categoria": "mvio",
    "rubro": "sin_rubro",
@@ -1515,7 +1491,57 @@
    "nota": "Los tres detenidos fueron liberados. El Destape dice «este martes», pero el 18/03/2026 fue miércoles, día habitual de la marcha. Una sola fuente."
   },
   {
+   "id": "h058",
+   "fecha": "2026-03-19",
+   "categoria": "mpac",
+   "rubro": "publico",
+   "lugar": "Corrientes (marcha de antorchas de docentes autoconvocados frente a Casa de Gobierno y acto de SUTECO y ACDP)",
+   "provincia": "CORRIENTES",
+   "lat": -27.4692,
+   "lon": -58.8306,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "Fuerte operativo policial, sin incidentes informados"
+   },
+   "descripcion": "Docentes autoconvocados rodearon Casa de Gobierno con antorchas en rechazo al aumento del 6 %; SUTECO y ACDP hicieron un acto en Plaza Vera.",
+   "fuentes": [
+    "https://www.perfil.com/noticias/nea/conflicto-docente-en-corrientes-marchas-contra-el-aumento-del-6-y-denuncias-de-apriete-y-un-pedido-directo-al-gobernador.phtml"
+   ],
+   "nota": "Ampliación de provincias con pocos hechos. Una sola fuente: Perfil NEA (20/03/2026). Fecha deducida: la nota del viernes 20/03 dice «este jueves»."
+  },
+  {
    "id": "h059",
+   "fecha": "2026-03-23",
+   "categoria": "mpac",
+   "rubro": "publico",
+   "lugar": "Paso de los Libres (docentes autoconvocados frente a la casa de la ministra de Educación)",
+   "provincia": "CORRIENTES",
+   "lat": -29.713,
+   "lon": -57.087,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "Sin incidentes informados"
+   },
+   "descripcion": "Docentes autoconvocados marcharon en varias localidades y, con epicentro en Paso de los Libres, protestaron frente a la casa de la ministra Ana Miño por descuentos y el aumento del 6 %.",
+   "fuentes": [
+    "https://www.perfil.com/noticias/nea/tension-en-corrientes-docentes-autoconvocados-marcharon-frente-a-la-casa-de-la-ministra-de-educacion.phtml"
+   ],
+   "nota": "Ampliación de provincias con pocos hechos. Una sola fuente: Perfil NEA (24/03/2026), que dice «lunes» (23/03/2026). Los descuentos de hasta $800.000 son la cifra que da la nota."
+  },
+  {
+   "id": "h060",
    "fecha": "2026-03-24",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -1540,7 +1566,7 @@
    "nota": "Tiempo Argentino dice que la convocatoria «sorprendió», sin cifra. Una sola fuente."
   },
   {
-   "id": "h060",
+   "id": "h061",
    "fecha": "2026-03-24",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -1567,7 +1593,7 @@
    "nota": "100.000 = estimación del gobierno nacional (Canal 26). AFP habla de 'decenas de miles'. No se encontró una cifra de los organizadores."
   },
   {
-   "id": "h061",
+   "id": "h062",
    "fecha": "2026-03-24",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -1592,7 +1618,7 @@
    "nota": "'Más de 200.000 personas' según la Mesa de Trabajo por los Derechos Humanos de Córdoba (organizadora). No hay cifra policial."
   },
   {
-   "id": "h062",
+   "id": "h063",
    "fecha": "2026-03-24",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -1617,7 +1643,7 @@
    "nota": "«Masiva convocatoria» según 0221, sin cifra. Una sola fuente leída (La Izquierda Diario, medio del PTS, también la cubrió)."
   },
   {
-   "id": "h063",
+   "id": "h064",
    "fecha": "2026-03-24",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -1643,7 +1669,7 @@
    "nota": "100.000 según Tiempo Argentino, que cita a 0223; La Capital MdP habla de 'miles' en 24 cuadras."
   },
   {
-   "id": "h064",
+   "id": "h065",
    "fecha": "2026-03-24",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -1668,7 +1694,7 @@
    ]
   },
   {
-   "id": "h065",
+   "id": "h066",
    "fecha": "2026-03-24",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -1695,7 +1721,7 @@
    "nota": "«Miles de personas» y plaza San Martín «desbordada»; ninguna fuente da cifra."
   },
   {
-   "id": "h066",
+   "id": "h067",
    "fecha": "2026-03-24",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -1720,7 +1746,7 @@
    "nota": "Sin cifra de asistentes. El Tribuno dice que el grupo de la camioneta «parecía vinculado» al PJ. Una sola fuente."
   },
   {
-   "id": "h067",
+   "id": "h068",
    "fecha": "2026-03-24",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -1744,7 +1770,7 @@
    ]
   },
   {
-   "id": "h068",
+   "id": "h069",
    "fecha": "2026-03-24",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -1770,7 +1796,7 @@
    "nota": "«Cientos» según Contexto Tucumán, sin cifra precisa."
   },
   {
-   "id": "h069",
+   "id": "h070",
    "fecha": "2026-03-24",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -1796,7 +1822,7 @@
    "nota": "Sin cifra de asistentes; Perfil dice que la convocatoria de la tarde en la capital fue mayor que la de Guerrero."
   },
   {
-   "id": "h070",
+   "id": "h071",
    "fecha": "2026-03-26",
    "categoria": "mpac",
    "rubro": "publico",
@@ -1821,7 +1847,32 @@
    "nota": "Unas 100 personas en la capital según fuentes policiales (Diario Huarpe). Una sola fuente."
   },
   {
-   "id": "h071",
+   "id": "h072",
+   "fecha": "2026-03-26",
+   "categoria": "mpac",
+   "rubro": "publico",
+   "lugar": "San Luis (residentes de salud en huelga protestan en el Hospital Pediátrico y en Terrazas del Portezuelo)",
+   "provincia": "SAN LUIS",
+   "lat": -33.3017,
+   "lon": -66.3378,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "Protesta ruidosa, sin incidentes"
+   },
+   "descripcion": "Médicos residentes en huelga por salarios protestaron el jueves 26/03 en el Hospital Pediátrico y el viernes 27/03 en la sede del gobierno, con respaldo de ATSA.",
+   "fuentes": [
+    "https://www.eldiariodelarepublica.com/nota/2026-3-27-13-49-0-los-residentes-trasladaron-su-reclamo-a-terrazas-del-portezuelo"
+   ],
+   "nota": "Ampliación de provincias con pocos hechos. Una sola fuente: El Diario de la República (27/03/2026). Fechas deducidas del texto. Un registro para los dos días. Sin cifras."
+  },
+  {
+   "id": "h073",
    "fecha": "2026-03-28",
    "categoria": "mpac",
    "rubro": "publico",
@@ -1846,7 +1897,7 @@
    "nota": "Fecha deducida de «este sábado» (nota del 29/03). Sin cifras. Diario Ahora la calificó de «masiva movilización en capital e interior», pero la página no se pudo abrir."
   },
   {
-   "id": "h072",
+   "id": "h074",
    "fecha": "2026-04-01",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -1871,7 +1922,7 @@
    "nota": "La nota es del 02/04/2026 y la marcha fue el miércoles 01/04. 'Decenas' de jubilados."
   },
   {
-   "id": "h073",
+   "id": "h075",
    "fecha": "2026-04-01",
    "categoria": "mvio",
    "rubro": "publico",
@@ -1898,7 +1949,7 @@
    "nota": "El relato viene de ATE; ninguna nota trae versión oficial. ATE nacional (fuente de parte) habla de «decenas de heridos», sin número exacto, por eso heridos queda en null. SanLuis24 menciona detenciones sin cantidad."
   },
   {
-   "id": "h074",
+   "id": "h076",
    "fecha": "2026-04-02",
    "categoria": "pol",
    "rubro": "publico",
@@ -1924,7 +1975,7 @@
    "nota": "'Unas 200 personas' según Canal 26. Rechazaban el bono del Decreto 216/2026. En agosto de 2026 se convocó otra marcha de las fuerzas federales (Conclusión, 24/08), pero no se encontró una crónica."
   },
   {
-   "id": "h075",
+   "id": "h077",
    "fecha": "2026-04-06",
    "categoria": "pol",
    "rubro": "publico",
@@ -1949,7 +2000,7 @@
    "nota": "Fecha = inicio del acampe según elDiarioAR (16/06). Arrancó con ocho efectivos y se sumaron otros, sin cifra final. Una sola fuente."
   },
   {
-   "id": "h076",
+   "id": "h078",
    "fecha": "2026-04-07",
    "categoria": "mvio",
    "rubro": "sin_rubro",
@@ -1975,7 +2026,7 @@
    "nota": "Infobae no informa detenidos ni heridos. Se cargan juntos todos los cortes del AMBA del día, ubicados en el Puente Pueyrredón, foco de los incidentes. Crónica publicó el mapa de cortes previsto en casi todas las provincias, pero no se cargaron por separado porque no hay crónicas posteriores de cada uno."
   },
   {
-   "id": "h077",
+   "id": "h079",
    "fecha": "2026-04-08",
    "categoria": "mvio",
    "rubro": "mineria",
@@ -2001,7 +2052,7 @@
    "nota": "Detenidos: 1 en la marcha + 7 activistas de Greenpeace (Canal 26). Hubo réplicas en Entre Ríos, Salta y San Rafael (Política Argentina). La reforma se aprobó en la madrugada del 09/04."
   },
   {
-   "id": "h078",
+   "id": "h080",
    "fecha": "2026-04-09",
    "categoria": "mvio",
    "rubro": "mineria",
@@ -2026,7 +2077,7 @@
    "nota": "8 detenidos (5 hombres y 3 mujeres) acusados de desórdenes en la vía pública, según El Editor Mendoza. Una sola fuente leída; Nicolás del Caño (FIT) también denunció las detenciones. Fecha deducida: la nota es del 09/04 y dice que la ley se aprobó «esa madrugada»."
   },
   {
-   "id": "h079",
+   "id": "h081",
    "fecha": "2026-04-09",
    "categoria": "paro",
    "rubro": "publico",
@@ -2052,7 +2103,7 @@
    "nota": "Unas 500 personas según la Policía de San Juan (Diario La Provincia SJ). Adhesión «parcial», sin porcentaje. Los gremios avanzaron gracias a una cautelar, después de que la Subsecretaría de Trabajo frenara el paro de 48 horas de marzo (Tiempo de San Juan). Sin incidentes; hubo caos de tránsito."
   },
   {
-   "id": "h080",
+   "id": "h082",
    "fecha": "2026-04-15",
    "categoria": "mvio",
    "rubro": "publico",
@@ -2078,7 +2129,7 @@
    "nota": "Se clasifica como manifestación con incidentes por las detenciones; no hubo violencia física informada. ATE es parte interesada. Los detenidos fueron trasladados a Pico Truncado; la acusación mencionada es impedir el funcionamiento del hospital, sin imputación formal informada."
   },
   {
-   "id": "h081",
+   "id": "h083",
    "fecha": "2026-04-15",
    "categoria": "toma",
    "rubro": "publico",
@@ -2103,7 +2154,7 @@
    "nota": "Toma de un organismo público, no de una empresa. Terminó con la liberación de los detenidos el 16/04 (ATE). Sin cifra de participantes."
   },
   {
-   "id": "h082",
+   "id": "h084",
    "fecha": "2026-04-20",
    "categoria": "mvio",
    "rubro": "agro",
@@ -2129,7 +2180,7 @@
    "nota": "Radio Up (20/04) fecha el inicio «este lunes»; Plan B (21/04) habla del segundo día consecutivo. No se informan heridos ni detenidos."
   },
   {
-   "id": "h083",
+   "id": "h085",
    "fecha": "2026-04-21",
    "categoria": "paro",
    "rubro": "publico",
@@ -2153,7 +2204,7 @@
    ]
   },
   {
-   "id": "h084",
+   "id": "h086",
    "fecha": "2026-04-21",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2179,7 +2230,7 @@
    "nota": "Fecha deducida: Aire Libre (21/04) dice «este martes». Provincia 23 anunciaba para el 20/04 un paro, una marcha y un acampe; el acampe pudo empezar ese día. Sin cifras."
   },
   {
-   "id": "h085",
+   "id": "h087",
    "fecha": "2026-04-23",
    "categoria": "paro",
    "rubro": "publico",
@@ -2205,7 +2256,7 @@
    "nota": "Paro de hecho, no convocado por un gremio. Más de 1.500 personas solo en Rawson, cifra similar en Puerto Madryn y algunos cientos en Comodoro, Esquel y la Comarca Andina, según El Cohete a la Luna (03/05). Fecha del 23/04 según El Cohete; ANCCOM (UBA) no da fecha exacta."
   },
   {
-   "id": "h086",
+   "id": "h088",
    "fecha": "2026-04-23",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2230,7 +2281,7 @@
    "nota": "Única fuente: La Izquierda Diario (medio partidario). 'Cientos de trabajadores y vecinos'. El año se deduce del día de la semana."
   },
   {
-   "id": "h087",
+   "id": "h089",
    "fecha": "2026-04-23",
    "categoria": "pol",
    "rubro": "publico",
@@ -2255,7 +2306,7 @@
    "nota": "Crónica previa del mismo día (convocatoria a las 10:30); sin cifra de asistentes. El personal del SPF no tiene representación gremial por ley."
   },
   {
-   "id": "h088",
+   "id": "h090",
    "fecha": "2026-04-28",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2280,7 +2331,7 @@
    "nota": "Más de 6.000 personas en Rawson y unas 15.000 en toda la provincia según El Cohete a la Luna; personas_max corresponde al total provincial. La nota tiene fechas inconsistentes (26 o 28/04); se usa el martes 28/04. Una sola fuente."
   },
   {
-   "id": "h089",
+   "id": "h091",
    "fecha": "2026-04-29",
    "categoria": "mvio",
    "rubro": "sin_rubro",
@@ -2306,7 +2357,7 @@
    "nota": "Infobae fecha el operativo el miércoles 29/04. La versión de los hechos es la oficial (Ministerio de Seguridad provincial). Una foto de Infobae menciona detenidos, sin número."
   },
   {
-   "id": "h090",
+   "id": "h092",
    "fecha": "2026-04-29",
    "categoria": "mvio",
    "rubro": "publico",
@@ -2333,7 +2384,7 @@
    "nota": "300 docentes en asamblea afuera según El Cohete a la Luna, que habla de gases y golpes a docentes. Ninguna fuente da cifras de heridos ni detenidos. Fecha deducida de «este miércoles» (Cholila Online, 30/04)."
   },
   {
-   "id": "h091",
+   "id": "h093",
    "fecha": "2026-04-30",
    "categoria": "mpac",
    "rubro": "multisectorial",
@@ -2359,7 +2410,7 @@
    "nota": "Ambas notas son de TodoJujuy. No hay cifra de asistentes."
   },
   {
-   "id": "h092",
+   "id": "h094",
    "fecha": "2026-05-05",
    "categoria": "mvio",
    "rubro": "publico",
@@ -2385,7 +2436,7 @@
    "nota": "Algunos manifestantes fueron asistidos por el gas, sin cifra. Adhesión al paro: 70 % según UnTER, 28 % según el gobierno el primer día (Infoarenales, 10/05)."
   },
   {
-   "id": "h093",
+   "id": "h095",
    "fecha": "2026-05-08",
    "categoria": "aten",
    "rubro": "comercio_servicios",
@@ -2411,7 +2462,7 @@
    "nota": "Fecha deducida: Infobae (domingo 10/05) dice «la madrugada del viernes» = 08/05. Autores no identificados; el móvil no está establecido. Detenidos y heridos: ninguno informado."
   },
   {
-   "id": "h094",
+   "id": "h096",
    "fecha": "2026-05-12",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2437,7 +2488,7 @@
    "nota": "120.000 personas según el cálculo propio de La Nación (no es una cifra oficial; el gobierno no dio número). Heridos: 2 hombres atendidos por el SAME por caídas, uno trasladado al Argerich; no son heridos por represión. Detenidos: ninguno mencionado."
   },
   {
-   "id": "h095",
+   "id": "h097",
    "fecha": "2026-05-12",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2463,7 +2514,7 @@
    "nota": "«Más de 120 mil personas» según la Facultad de Artes de la UNC (parte convocante), sin indicar quién hizo el cálculo; La Nación la describe como «masiva» sin cifra."
   },
   {
-   "id": "h096",
+   "id": "h098",
    "fecha": "2026-05-12",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2488,7 +2539,7 @@
    "nota": "Una sola fuente (Agenfor, agencia oficial del gobierno provincial). Sin cifras de asistentes."
   },
   {
-   "id": "h097",
+   "id": "h099",
    "fecha": "2026-05-12",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2514,7 +2565,7 @@
    "nota": "Fecha deducida: Rioja Virtual (12/05) dice «este martes». Rioja Virtual dice «cientos» y El Destape «miles», sin número."
   },
   {
-   "id": "h098",
+   "id": "h100",
    "fecha": "2026-05-12",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2540,7 +2591,7 @@
    "nota": "«Altísima convocatoria» (La Nación) y «una verdadera multitud» que ocupó más de ocho cuadras (El Atlántico). Sin cifra."
   },
   {
-   "id": "h099",
+   "id": "h101",
    "fecha": "2026-05-12",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2565,7 +2616,7 @@
    "nota": "«Miles» según La Nación, sin cifra. Una sola fuente."
   },
   {
-   "id": "h100",
+   "id": "h102",
    "fecha": "2026-05-12",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2590,7 +2641,7 @@
    "nota": "Sin cifra de asistentes. Una sola fuente."
   },
   {
-   "id": "h101",
+   "id": "h103",
    "fecha": "2026-05-12",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2615,7 +2666,7 @@
    "nota": "Sin cifra de asistentes. Una sola fuente."
   },
   {
-   "id": "h102",
+   "id": "h104",
    "fecha": "2026-05-12",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2640,7 +2691,7 @@
    "nota": "«Una multitud» según La Nación, sin cifra. Una sola fuente."
   },
   {
-   "id": "h103",
+   "id": "h105",
    "fecha": "2026-05-12",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2666,7 +2717,7 @@
    "nota": "Ampliación de provincias con pocos hechos. «Miles de manifestantes» según La Arena y «una multitud» según Diario Textual, sin cifra. Ninguna informa incidentes."
   },
   {
-   "id": "h104",
+   "id": "h106",
    "fecha": "2026-05-12",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2692,7 +2743,7 @@
    "nota": "Fecha deducida: la nota del 13/05 dice «este martes». Las dos notas son de El Liberal. Sin cifra exacta («cientos de personas»)."
   },
   {
-   "id": "h105",
+   "id": "h107",
    "fecha": "2026-05-13",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2717,7 +2768,32 @@
    "nota": "Una sola fuente; sin cifras ni incidentes. El 18/05 Cholila Online informó docentes encadenados dentro del Ministerio y cortes en la RN 3 en Trelew, sin fecha precisa."
   },
   {
-   "id": "h106",
+   "id": "h108",
+   "fecha": "2026-05-19",
+   "categoria": "mpac",
+   "rubro": "publico",
+   "lugar": "La Rioja (marcha de municipales de ATE Chilecito hasta Casa de Gobierno)",
+   "provincia": "LA RIOJA",
+   "lat": -29.4131,
+   "lon": -66.8558,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "Marcha pacífica con entrega de petitorio"
+   },
+   "descripcion": "Municipales de Chilecito afiliados a ATE, acompañados por la AMP, marcharon en la capital de Plaza 25 de Mayo a Casa de Gobierno y entregaron un petitorio al gobernador Quintela por aumento salarial.",
+   "fuentes": [
+    "https://www.elindependiente.com.ar/pagina.php?id=380582"
+   ],
+   "nota": "Ampliación de provincias con pocos hechos (estaba entre los revisados del 13/11 por fecha sin mes). Una sola fuente: El Independiente (22/05/2026), que dice «martes 19»: el 19/05/2026 es martes. La nota de ATE no abrió (error del servidor)."
+  },
+  {
+   "id": "h109",
    "fecha": "2026-05-25",
    "categoria": "carc",
    "rubro": "sin_rubro",
@@ -2742,7 +2818,7 @@
    "nota": "Herido: un cabo que cayó de unos cuatro metros desde el techo durante el operativo (graves lesiones faciales); el celador rehén salió ileso. Fecha: «la noche del lunes» (nota del 26/05). La Unidad Fiscal Criminal 2 investiga; sin imputaciones informadas. Una sola fuente."
   },
   {
-   "id": "h107",
+   "id": "h110",
    "fecha": "2026-05-25",
    "categoria": "carc",
    "rubro": "sin_rubro",
@@ -2768,7 +2844,7 @@
    "nota": "72 = presos alojados en el calabozo donde empezó la protesta. Heridos: 3 presos y 1 policía. No se informa cuántos se fugaron. El Cronista (26/05) informa 7 afectados (4 presos intoxicados por monóxido y 3 policías por el humo) y dice que no hubo fugas según fuentes policiales; La Nación (25/05) habló de presos prófugos y siete intoxicados. Se mantiene heridos = 4 y la fuga queda en duda."
   },
   {
-   "id": "h108",
+   "id": "h111",
    "fecha": "2026-05-25",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2793,7 +2869,7 @@
    "nota": "Se clasifica como pacífica: hubo tensión, pero no violencia física informada. Sin cifras de asistentes ni detenciones. Una sola fuente."
   },
   {
-   "id": "h109",
+   "id": "h112",
    "fecha": "2026-05-27",
    "categoria": "pol",
    "rubro": "publico",
@@ -2818,7 +2894,7 @@
    "nota": "Una sola fuente; sin cifras ni incidentes."
   },
   {
-   "id": "h110",
+   "id": "h113",
    "fecha": "2026-05-29",
    "categoria": "pol",
    "rubro": "publico",
@@ -2843,7 +2919,7 @@
    "nota": "Una sola fuente; sin cifra de asistentes. Menciona protestas de retirados en Mercedes sin fecha. El Día también publicó una nota sobre una protesta de retirados del SPB en La Plata, que no se pudo abrir."
   },
   {
-   "id": "h111",
+   "id": "h114",
    "fecha": "2026-06-03",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -2869,7 +2945,7 @@
    "nota": "'Miles de personas'; la Plaza del Congreso quedó 'completamente ocupada' y el acto empezó a las 18:30 en lugar de las 17 por la cantidad de gente (BAE). No hay cifra oficial."
   },
   {
-   "id": "h112",
+   "id": "h115",
    "fecha": "2026-06-03",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -2894,7 +2970,7 @@
    "nota": "«Miles de personas» según Cadena 3, sin cifra. Una sola fuente."
   },
   {
-   "id": "h113",
+   "id": "h116",
    "fecha": "2026-06-03",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -2919,7 +2995,7 @@
    "nota": "Unas 65.000 personas en la plaza San Martín pasadas las 17:30, según la estimación de Rosario3. Una sola fuente."
   },
   {
-   "id": "h114",
+   "id": "h117",
    "fecha": "2026-06-03",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -2945,7 +3021,7 @@
    "nota": "«Cientos» de participantes según Diario Panorama, sin cifra. Ninguna de las dos notas informa incidentes. Hubo actividad también en Añatuya (El Liberal), no cargada aparte."
   },
   {
-   "id": "h115",
+   "id": "h118",
    "fecha": "2026-06-10",
    "categoria": "pol",
    "rubro": "publico",
@@ -2972,7 +3048,7 @@
    "nota": "El reclamo formal empezó en febrero y las carpas se instalaron a fines de mayo; el acampe seguía el 24/06/2026. Un referente habló de un '85 % de acatamiento' en la Policía y el Servicio Penitenciario. Se toma como fecha la nota de Letra P. Según Infobae, el acampe seguía el 22/07/2026 pese al aumento decretado."
   },
   {
-   "id": "h116",
+   "id": "h119",
    "fecha": "2026-06-11",
    "categoria": "mpac",
    "rubro": "publico",
@@ -2997,7 +3073,7 @@
    "nota": "34 = puestos de trabajo en juego según Carlos Roselli (UNAVP), no asistentes. Una sola fuente."
   },
   {
-   "id": "h117",
+   "id": "h120",
    "fecha": "2026-06-24",
    "categoria": "paro",
    "rubro": "publico",
@@ -3023,7 +3099,7 @@
    "nota": "Sin cifra de asistentes ni incidentes en las crónicas. Según EconoJournal, la Legislatura votó el acuerdo de noche para evitar la marcha."
   },
   {
-   "id": "h118",
+   "id": "h121",
    "fecha": "2026-06-26",
    "categoria": "mvio",
    "rubro": "sin_rubro",
@@ -3048,7 +3124,7 @@
    "nota": "Única fuente: La Izquierda Diario (medio partidario). El año se deduce del día de la semana. Reforzaron la seguridad Gendarmería y la PSA."
   },
   {
-   "id": "h119",
+   "id": "h122",
    "fecha": "2026-06-27",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -3073,7 +3149,7 @@
    "nota": "Fecha = publicación de la nota; el corte venía de días antes y se había levantado brevemente el miércoles. 65 = familias, no personas. Una sola fuente."
   },
   {
-   "id": "h120",
+   "id": "h123",
    "fecha": "2026-06-30",
    "categoria": "toma",
    "rubro": "publico",
@@ -3099,7 +3175,7 @@
    "nota": "Ocupación de un organismo público, no de una empresa privada; se clasifica 'toma' por analogía. Hubo un desalojo posterior (Infobae, 01/07)."
   },
   {
-   "id": "h121",
+   "id": "h124",
    "fecha": "2026-07-01",
    "categoria": "mpac",
    "rubro": "publico",
@@ -3124,7 +3200,7 @@
    "nota": "Una sola fuente, que basa su relato en ATE. Sin cifras."
   },
   {
-   "id": "h122",
+   "id": "h125",
    "fecha": "2026-07-08",
    "categoria": "mpac",
    "rubro": "multisectorial",
@@ -3150,7 +3226,7 @@
    "nota": "Fecha deducida: la convocatoria era para el miércoles 08/07 (Chaco Día por Día, Litigio) y las crónicas se publicaron el 09/07. Hubo réplicas en el interior sin detalle. Sin cifras ni incidentes informados."
   },
   {
-   "id": "h123",
+   "id": "h126",
    "fecha": "2026-07-14",
    "categoria": "pol",
    "rubro": "publico",
@@ -3176,7 +3252,7 @@
    "nota": "Fecha deducida de «este martes» (El Destape, 15/07). Sin cifra de efectivos. El Esquiú (03/08) registra el acampe de retirados frente a la Casa de Gobierno en julio y una nueva asamblea el 03/08."
   },
   {
-   "id": "h124",
+   "id": "h127",
    "fecha": "2026-07-15",
    "categoria": "mvio",
    "rubro": "sin_rubro",
@@ -3202,7 +3278,7 @@
    "nota": "Sin detenciones formales: elDiarioAR menciona jubilados y un joven «retenidos» cerca del anexo del Senado. Hubo golpeados, sin cifra de heridos."
   },
   {
-   "id": "h125",
+   "id": "h128",
    "fecha": "2026-07-21",
    "categoria": "carc",
    "rubro": "sin_rubro",
@@ -3227,7 +3303,7 @@
    "nota": "Heridos: 4 presos asistidos por intoxicación en el Hospital Regional. Cuatro detenidos identificados como presuntos instigadores, sin imputación informada. Fecha deducida de «la noche del martes» (nota del 23/07). Una sola fuente."
   },
   {
-   "id": "h126",
+   "id": "h129",
    "fecha": "2026-07-22",
    "categoria": "mvio",
    "rubro": "multisectorial",
@@ -3254,7 +3330,7 @@
    "nota": "Unos 300 agentes de la PFA, según el Ministerio de Seguridad. La UTEP denunció gases y postas de goma. No hay cifras de detenidos ni de heridos. TodoJujuy: la Infantería de la PFA despejó el piquete; había banderas del MST, el MTE y la UTEP."
   },
   {
-   "id": "h127",
+   "id": "h130",
    "fecha": "2026-07-22",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -3280,7 +3356,7 @@
    "nota": "Solo la UTEP denunció 'gases y postas de goma', sobre todo en el Puente Pueyrredón. Ningún medio informó detenidos ni heridos."
   },
   {
-   "id": "h128",
+   "id": "h131",
    "fecha": "2026-07-27",
    "categoria": "paro",
    "rubro": "publico",
@@ -3305,7 +3381,7 @@
    "nota": "Sin cifras de adhesión ni de asistentes. Una sola fuente."
   },
   {
-   "id": "h129",
+   "id": "h132",
    "fecha": "2026-07-27",
    "categoria": "paro",
    "rubro": "publico",
@@ -3330,7 +3406,7 @@
    "nota": "Crónica del mismo día; sin cifras de adhesión. Una sola fuente. Rioja24 informó otro paro de 24 horas de AMP «este martes», aprox. un mes antes del 25/10, sin fecha exacta; no se cargó."
   },
   {
-   "id": "h130",
+   "id": "h133",
    "fecha": "2026-07-27",
    "categoria": "paro",
    "rubro": "publico",
@@ -3356,7 +3432,7 @@
    "nota": "Paro del 27 al 29/07. Adhesión: CEDEMS 60–75 % el primer día y 65 % el tercero; bases de ADEP, cerca del 80 % (estimación sindical). La conducción provisoria de ADEP no convocó. Sin cifra de asistentes a la marcha."
   },
   {
-   "id": "h131",
+   "id": "h134",
    "fecha": "2026-07-29",
    "categoria": "mpac",
    "rubro": "publico",
@@ -3380,7 +3456,7 @@
    ]
   },
   {
-   "id": "h132",
+   "id": "h135",
    "fecha": "2026-08-03",
    "categoria": "paro",
    "rubro": "publico",
@@ -3407,7 +3483,7 @@
    "nota": "CTERA habló de 'alto acatamiento', sin porcentaje. Según datos preliminares de Nación, la adhesión fue alta en Buenos Aires, La Pampa y Tierra del Fuego, baja en Chaco y nula en San Luis y Mendoza; el GCBA la estimó en menos del 10 %. La educación estaba declarada servicio esencial (75 % mínimo). Evento nacional ubicado en CABA."
   },
   {
-   "id": "h133",
+   "id": "h136",
    "fecha": "2026-08-03",
    "categoria": "paro",
    "rubro": "publico",
@@ -3434,7 +3510,7 @@
    "nota": "Fecha = inicio (lunes 03/08, con movilizaciones convocadas en las tres ciudades). Sin cifras de adhesión ni de asistentes; 201 de 202 mandatos escolares rechazaron la oferta del gobierno (Letra P, 01/09). No se encontró la fecha de fin."
   },
   {
-   "id": "h134",
+   "id": "h137",
    "fecha": "2026-08-06",
    "categoria": "mvio",
    "rubro": "sin_rubro",
@@ -3459,7 +3535,7 @@
    "nota": "Detenidos: 9 de la Policía de la Ciudad y 3 de la PFA. Heridos: 4 policías."
   },
   {
-   "id": "h135",
+   "id": "h138",
    "fecha": "2026-08-07",
    "categoria": "mpac",
    "rubro": "multisectorial",
@@ -3485,7 +3561,7 @@
    "nota": "'Miles', sin cifra."
   },
   {
-   "id": "h136",
+   "id": "h139",
    "fecha": "2026-08-10",
    "categoria": "paro",
    "rubro": "industria",
@@ -3511,7 +3587,7 @@
    "nota": "Los 300 trabajadores y 28 delegados son los que no pudieron entrar (InfoGremiales, medio sindical), no manifestantes; por eso personas queda en null. Radio Más TDF dice «decenas de trabajadores»."
   },
   {
-   "id": "h137",
+   "id": "h140",
    "fecha": "2026-08-11",
    "categoria": "paro",
    "rubro": "publico",
@@ -3536,7 +3612,7 @@
    "nota": "Paro del 11 y 12/08. Sin cifras de adhesión ni de asistentes. Una sola fuente (FARCO, agencia de radios comunitarias)."
   },
   {
-   "id": "h138",
+   "id": "h141",
    "fecha": "2026-08-20",
    "categoria": "mpac",
    "rubro": "multisectorial",
@@ -3561,7 +3637,7 @@
    ]
   },
   {
-   "id": "h139",
+   "id": "h142",
    "fecha": "2026-08-27",
    "categoria": "paro",
    "rubro": "publico",
@@ -3587,7 +3663,7 @@
    "nota": "Adhesión de 75 % el primer día y 80 % el segundo según Abel Antivero (AGMER). Sin cifra oficial ni de asistentes a la marcha."
   },
   {
-   "id": "h140",
+   "id": "h143",
    "fecha": "2026-09-05",
    "categoria": "mpac",
    "rubro": "agro",
@@ -3612,7 +3688,7 @@
    "nota": "Fecha aproximada: se toma la de publicación (05/09/2026); el texto no da el día exacto. Una sola fuente. Sin cifras."
   },
   {
-   "id": "h141",
+   "id": "h144",
    "fecha": "2026-09-18",
    "categoria": "mvio",
    "rubro": "construccion",
@@ -3637,7 +3713,7 @@
    "nota": "Fecha = publicación de la nota (18/09); no da el día exacto del corte. No se informa el motivo de la detención. Una sola fuente."
   },
   {
-   "id": "h142",
+   "id": "h145",
    "fecha": "2026-09-19",
    "categoria": "mpac",
    "rubro": "multisectorial",
@@ -3663,7 +3739,7 @@
    "nota": "'Decenas de miles' según La Izquierda Diario (medio del PTS, partido convocante); 'miles' según EFE y Público, citados en esa nota. Infobae es la convocatoria previa. No se informaron detenidos."
   },
   {
-   "id": "h143",
+   "id": "h146",
    "fecha": "2026-09-19",
    "categoria": "mpac",
    "rubro": "multisectorial",
@@ -3689,7 +3765,7 @@
    "nota": "'Más de 5 mil personas' según La Izquierda Diario (medio del PTS, partido convocante). Diario Mendoza, citado en la segunda nota, habla de 'miles'."
   },
   {
-   "id": "h144",
+   "id": "h147",
    "fecha": "2026-09-23",
    "categoria": "mvio",
    "rubro": "sin_rubro",
@@ -3715,7 +3791,7 @@
    "nota": "Versión de los manifestantes (Néstor Adente, FAGDUT); Análisis Digital no recoge la versión policial. Sin heridos informados."
   },
   {
-   "id": "h145",
+   "id": "h148",
    "fecha": "2026-09-24",
    "categoria": "paro",
    "rubro": "publico",
@@ -3741,7 +3817,7 @@
    "nota": "Fecha aproximada: ANBariloche estimaba la sesión para el jueves 24/09 y Bariloche Opina (25/09) informa que ya se había aprobado, sin fecha exacta. Weretilneck repudió el «escrache»; no se informan heridos ni detenidos."
   },
   {
-   "id": "h146",
+   "id": "h149",
    "fecha": "2026-09-29",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -3766,7 +3842,7 @@
    "nota": "Fecha de inicio deducida: día 14 el lunes 12/10 (El Tribuno). Cortes totales y parciales alternados cada 20 minutos. Sin cifra de participantes. Una sola fuente."
   },
   {
-   "id": "h147",
+   "id": "h150",
    "fecha": "2026-09-30",
    "categoria": "paro",
    "rubro": "publico",
@@ -3793,7 +3869,7 @@
    "nota": "El Consejo General de Educación informó una presencialidad cercana al 80 % el segundo día (o sea, una adhesión cercana al 20 % según el gobierno); AGMER no dio cifra en las notas leídas."
   },
   {
-   "id": "h148",
+   "id": "h151",
    "fecha": "2026-10-01",
    "categoria": "paro",
    "rubro": "publico",
@@ -3818,7 +3894,7 @@
    "nota": "Crónica previa (30/09); sin cifras de adhesión ni movilización. Una sola fuente."
   },
   {
-   "id": "h149",
+   "id": "h152",
    "fecha": "2026-10-07",
    "categoria": "toma",
    "rubro": "publico",
@@ -3844,7 +3920,7 @@
    "nota": "Toma de un organismo público, no de una empresa. Fecha: El Liberal (07/10) dice «este miércoles». «Cientos de jóvenes» según El Liberal, sin cifra. El ministerio la calificó de «toma violenta» y habló de destrozos, sin detallarlos; el nivel de daños queda en «menores» por esa versión oficial no verificada. No se informaron detenidos ni heridos (null). La denuncia es un anuncio del gobierno, no una imputación: procesados en null. Las dos notas son del mismo medio; la primera atribuye declaraciones a El Destape."
   },
   {
-   "id": "h150",
+   "id": "h153",
    "fecha": "2026-10-07",
    "categoria": "mpac",
    "rubro": "mineria",
@@ -3870,7 +3946,7 @@
    "nota": "«Gran número de personas» según Inforama, sin cifra. Consigna: «Sin desarrollo local, no hay minería»."
   },
   {
-   "id": "h151",
+   "id": "h154",
    "fecha": "2026-10-08",
    "categoria": "mpac",
    "rubro": "publico",
@@ -3895,7 +3971,7 @@
    "nota": "Una sola fuente, del mismo día. Sin cifras de participantes."
   },
   {
-   "id": "h152",
+   "id": "h155",
    "fecha": "2026-10-09",
    "categoria": "mpac",
    "rubro": "publico",
@@ -3920,7 +3996,7 @@
    "nota": "Ampliación de provincias con pocos hechos. Una sola fuente (Nueva Rioja, 09/10, «este viernes a la noche»); la cifra no está atribuida y la nota no nombra a los organizadores. El diputado provincial Luis Rojo había dicho que «no se cierran carreras, se validan títulos» (El Monterizo, 06/10)."
   },
   {
-   "id": "h153",
+   "id": "h156",
    "fecha": "2026-10-13",
    "categoria": "mpac",
    "rubro": "mineria",
@@ -3946,7 +4022,7 @@
    "nota": "Las dos fuentes reproducen el mismo cable de Noticias Argentinas (14/10), que dice que el corte seguía «este martes» (13/10). Sin cifra de participantes."
   },
   {
-   "id": "h154",
+   "id": "h157",
    "fecha": "2026-10-13",
    "categoria": "paro",
    "rubro": "publico",
@@ -3971,7 +4047,7 @@
    "nota": "200 = trabajadores impagos según el delegado Juan Millapan (ATE), no asistentes. Una sola fuente."
   },
   {
-   "id": "h155",
+   "id": "h158",
    "fecha": "2026-10-14",
    "categoria": "mvio",
    "rubro": "publico",
@@ -3996,7 +4072,7 @@
    "nota": "El detenido fue acusado de agredir a policías (versión de MDZ). Una sola fuente."
   },
   {
-   "id": "h156",
+   "id": "h159",
    "fecha": "2026-10-15",
    "categoria": "mvio",
    "rubro": "publico",
@@ -4023,7 +4099,7 @@
    "nota": "Detenidos: 6 cerca del Congreso (2 adolescentes) y 25 en terminales ferroviarias, según el gobierno. 'procesados' = los 6 imputados por atentado y resistencia a la autoridad. Heridos: 8 efectivos (4 GNA, 2 PFA, 2 PNA). No hay cifra de asistentes."
   },
   {
-   "id": "h157",
+   "id": "h160",
    "fecha": "2026-10-15",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4049,7 +4125,7 @@
    "nota": "Sin cifras ni recorrido; Siempre Formosa reproduce el texto de Agenfor (agencia oficial provincial)."
   },
   {
-   "id": "h158",
+   "id": "h161",
    "fecha": "2026-10-15",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4075,7 +4151,7 @@
    "nota": "La primera fuente es una réplica en Examedia de una nota de Fénix 951 (15/10). Sin cifras."
   },
   {
-   "id": "h159",
+   "id": "h162",
    "fecha": "2026-10-15",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4100,7 +4176,7 @@
    "nota": "Fuente: medio de la UNCuyo, con la convocatoria del día anterior; no informa asistentes. Detenidos = 0 porque la nota no menciona ninguno."
   },
   {
-   "id": "h160",
+   "id": "h163",
    "fecha": "2026-10-15",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4126,7 +4202,7 @@
    "nota": "El recorrido sale de Revista Códigos. La nota de MisionesOnline no abrió; solo se vio su título. Sin cifras."
   },
   {
-   "id": "h161",
+   "id": "h164",
    "fecha": "2026-10-15",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4152,7 +4228,32 @@
    "nota": "«Miles de personas» según Cuarto Poder; El Tucumano dice que la convocatoria fue menor a la esperada por los organizadores. Sin cifra precisa."
   },
   {
-   "id": "h162",
+   "id": "h165",
+   "fecha": "2026-10-15",
+   "categoria": "mpac",
+   "rubro": "publico",
+   "lugar": "Santa Rosa (quinta Marcha Federal Universitaria en defensa de la UNLPam)",
+   "provincia": "LA PAMPA",
+   "lat": -36.6167,
+   "lon": -64.2833,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "Sin incidentes informados"
+   },
+   "descripcion": "La comunidad de la UNLPam marchó por el centro de Santa Rosa por el financiamiento universitario, en la quinta Marcha Federal.",
+   "fuentes": [
+    "https://diariotextual.com/inicio/index.php/2026/10/15/en-defensa-de-la-unlpam-una-multitud-en-la-marcha-universitaria-en-santa-rosa/"
+   ],
+   "nota": "Ampliación de provincias con pocos hechos. Una sola fuente: Diario Textual (15/10). El título dice «una multitud» y la bajada «decenas de personas», sin fuente: se deja null."
+  },
+  {
+   "id": "h166",
    "fecha": "2026-10-15",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4177,7 +4278,7 @@
    "nota": "Una sola crónica (Diario Panorama); El Liberal publicó la convocatoria. Sin cifras («masiva concurrencia»)."
   },
   {
-   "id": "h163",
+   "id": "h167",
    "fecha": "2026-10-22",
    "categoria": "carc",
    "rubro": "sin_rubro",
@@ -4204,7 +4305,7 @@
    "nota": "Participantes: 23 según el ministro (Ámbito) y 31 según un detenido (Cadena 3). Rehenes: 3 policías según Ámbito y 1 según Cadena 3 y Canal 26. 'procesados' = los 23 a los que el gobierno anunció cargos por robo, privación ilegal de la libertad y amenazas (anuncio, no imputación judicial confirmada). Heridos: 0 según el ministro."
   },
   {
-   "id": "h164",
+   "id": "h168",
    "fecha": "2026-10-22",
    "categoria": "paro",
    "rubro": "publico",
@@ -4230,7 +4331,7 @@
    "nota": "Crónicas previas; la fecha del segundo día no estaba definida. Sin cifras de adhesión."
   },
   {
-   "id": "h165",
+   "id": "h169",
    "fecha": "2026-10-22",
    "categoria": "mpac",
    "rubro": "energia",
@@ -4256,7 +4357,7 @@
    "nota": "Las dos fuentes reproducen el mismo cable de Noticias Argentinas. Sin cifras ni incidentes."
   },
   {
-   "id": "h166",
+   "id": "h170",
    "fecha": "2026-10-23",
    "categoria": "toma",
    "rubro": "industria",
@@ -4281,7 +4382,7 @@
    "nota": "20 = personas en el piquete que frenó los camiones, según Canal 26; no se informa el total de la planta. Una sola fuente (San Fernando Nuestro también lo publicó, pero no se pudo abrir)."
   },
   {
-   "id": "h167",
+   "id": "h171",
    "fecha": "2026-10-26",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -4306,7 +4407,7 @@
    "nota": "Fecha deducida: la nota se publicó el 27/10/2026 y dice que las marchas fueron «anoche». Una sola fuente, sin cifra de asistentes. Los cinco detenidos que menciona la nota son de la causa penal, no de la marcha."
   },
   {
-   "id": "h168",
+   "id": "h172",
    "fecha": "2026-10-28",
    "categoria": "aten",
    "rubro": "comercio_servicios",
@@ -4333,7 +4434,7 @@
    "nota": "Hecho de semanas anteriores que faltaba. El móvil no está establecido: la fiscal Marina Lara (UFI 7) investiga si se vincula con un conflicto personal o con la actividad gremial; Pérez descartó una interna. Un sospechoso de 50 años fue detenido el jueves 29/10 y liberado el 30/10 por disposición de la Fiscalía, con prohibición de acercamiento (Infobae, 31/10); no se informó imputación. Pérez fue dado de alta horas después. DataGremial lo menciona como secretario adjunto; se usa el cargo de Infobae. Mismo sindicato que sufrió el ataque con molotov en Rosario (08/05), sin vínculo establecido."
   },
   {
-   "id": "h169",
+   "id": "h173",
    "fecha": "2026-10-28",
    "categoria": "mvio",
    "rubro": "sin_rubro",
@@ -4358,7 +4459,7 @@
    "nota": "Una sola fuente (El Destape). Sin cifras de asistentes, detenidos ni heridos. Según el Gobierno porteño, al vendedor se le labró un acta contravencional. Medios Rioja también publicó la marcha, pero la página no abrió."
   },
   {
-   "id": "h170",
+   "id": "h174",
    "fecha": "2026-10-28",
    "categoria": "paro",
    "rubro": "publico",
@@ -4384,7 +4485,7 @@
    "nota": "Paro nacional, ubicado en CABA. Sin cifras de adhesión. FAGDUT y FATUN también paran el 3, 12 y 16/11 (Infobae)."
   },
   {
-   "id": "h171",
+   "id": "h175",
    "fecha": "2026-10-28",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -4409,7 +4510,7 @@
    "nota": "Una sola fuente (Infobae), que fecha la marcha el miércoles 28/10. Sin número exacto: la nota dice «cientos de personas». Los cinco detenidos que cita son imputados en la causa, no manifestantes."
   },
   {
-   "id": "h172",
+   "id": "h176",
    "fecha": "2026-10-28",
    "categoria": "paro",
    "rubro": "publico",
@@ -4435,7 +4536,32 @@
    "nota": "Ampliación de provincias con pocos hechos (antecede al paro y marcha del 06/11). Prensa Libre Formosa y Diario La Mañana (réplica de Examedia). Acatamiento «importante» y participación «numerosa» según el gremio, sin cifras. Las cifras salariales son del gremio."
   },
   {
-   "id": "h173",
+   "id": "h177",
+   "fecha": "2026-10-28",
+   "categoria": "mpac",
+   "rubro": "agro",
+   "lugar": "La Plata (tractorazo de productores hortícolas de la UTT, frenado en 44 y 186)",
+   "provincia": "BUENOS AIRES",
+   "lat": -34.9214,
+   "lon": -57.9545,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "No se informan daños"
+   },
+   "descripcion": "Productores hortícolas de la UTT salieron en tractorazo hacia la Municipalidad para reclamar por el estado de los caminos rurales; la Patrulla Municipal y Control Urbano los frenaron en la avenida 44 y 186.",
+   "fuentes": [
+    "https://www.laplata1.com/2026-10-28/productores-horticolas-de-la-plata-marcharan-con-un-tractorazo-al-municipio-por-el-estado-de-los-caminos-rurales-126876/"
+   ],
+   "nota": "Una sola fuente: LaPlata1 (28/10), nota del mismo día («este miércoles»). Hay notas de 0221 y FARCO que solo traen la convocatoria."
+  },
+  {
+   "id": "h178",
    "fecha": "2026-10-28",
    "categoria": "paro",
    "rubro": "publico",
@@ -4460,7 +4586,7 @@
    "nota": "Una sola fuente, publicada antes del inicio del paro. Sin cifras de adhesión."
   },
   {
-   "id": "h174",
+   "id": "h179",
    "fecha": "2026-10-29",
    "categoria": "paro",
    "rubro": "publico",
@@ -4487,7 +4613,7 @@
    "nota": "Paro nacional, ubicado en CABA. Ninguna fuente da cifras de asistentes ni porcentajes de adhesión; Cadena 3 habla de «alto acatamiento» y UEPC de adhesión «alta» en Córdoba (valoraciones cualitativas)."
   },
   {
-   "id": "h175",
+   "id": "h180",
    "fecha": "2026-10-29",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4512,7 +4638,7 @@
    "nota": "Fecha deducida: la nota es del 30/10 y dice «anoche». Una sola fuente. Sin cifras: la marcha se describe como «concurrida»."
   },
   {
-   "id": "h176",
+   "id": "h181",
    "fecha": "2026-10-29",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4537,7 +4663,7 @@
    "nota": "Una sola fuente: réplica en Examedia de una nota de 7Páginas. Fecha deducida: la nota dice «este jueves» (29/10/2026). Sin cifras."
   },
   {
-   "id": "h177",
+   "id": "h182",
    "fecha": "2026-10-29",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4563,7 +4689,7 @@
    "nota": "Crónica de El Territorio, leída en la réplica de Examedia. Sin cifras de asistentes."
   },
   {
-   "id": "h178",
+   "id": "h183",
    "fecha": "2026-10-29",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4589,7 +4715,7 @@
    "nota": "Pendiente del corte anterior. Crónica de TodoNEA (30/10, «este jueves»), que toma declaraciones de Conclusión (esa página no abrió). Infocielo es la convocatoria. Sin cifras ni incidentes informados."
   },
   {
-   "id": "h179",
+   "id": "h184",
    "fecha": "2026-10-29",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4614,7 +4740,7 @@
    "nota": "Una sola fuente. Sin cifras de asistentes ni de adhesión; la nota no dice que ASDE haya convocado un paro propio."
   },
   {
-   "id": "h180",
+   "id": "h185",
    "fecha": "2026-10-29",
    "categoria": "paro",
    "rubro": "publico",
@@ -4640,7 +4766,7 @@
    "nota": "Pendiente del corte anterior. Primera Fuente (29/10) informa el «alto acatamiento» sin porcentaje. El relato de la marcha («cientos de docentes», corte frente a la Casa de Gobierno) es de La Izquierda Diario (medio del PTS), en una nota de la agrupación Marrón Docente que critica a las conducciones de ATEP y UDT. Sin cifra de asistentes."
   },
   {
-   "id": "h181",
+   "id": "h186",
    "fecha": "2026-10-29",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4666,7 +4792,33 @@
    "nota": "Réplica provincial del paro del 29/10 que faltaba. Sin cifras ni incidentes informados; ninguna de las dos notas describe el recorrido."
   },
   {
-   "id": "h182",
+   "id": "h187",
+   "fecha": "2026-10-30",
+   "categoria": "toma",
+   "rubro": "industria",
+   "lugar": "Villa Constitución (vigilia de trabajadores despedidos dentro de la planta de Plantium)",
+   "provincia": "SANTA FE",
+   "lat": -33.23,
+   "lon": -60.33,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "No se informan daños"
+   },
+   "descripcion": "Tras recibir los telegramas de despido, los trabajadores de la fábrica de maquinaria agrícola Plantium se quedaron en vigilia dentro de la planta hasta el 3/11, por más de tres meses de sueldos adeudados; después siguió un acampe frente a la fábrica.",
+   "fuentes": [
+    "https://www.iprofesional.com/negocios/468190-plantium-acordo-pagar-salarios-adeudados-tras-despedir-a-100-despidos",
+    "https://www.unosantafe.com.ar/la-region/villa-constitucion-un-video-registro-la-angustia-110-trabajadores-al-recibir-sus-telegramas-despidos-n10294533.html"
+   ],
+   "nota": "La vigilia sale solo de iProfesional (03/11); UNO Santa Fe (27/11) confirma los telegramas del 30/10 y el acampe. Despidos: unos 100 según iProfesional y 110 según UNO. La empresa pidió concurso preventivo. Los representa el Sindicato de Comercio, pero la actividad es industrial: rubro industria."
+  },
+  {
+   "id": "h188",
    "fecha": "2026-11-02",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4693,7 +4845,7 @@
    "nota": "Hecho de cortes anteriores que estaba pendiente (Vía País no abrió; tampoco ahora). Hoy Día y dos fuentes de parte (el sitio de UEPC y Sonido Gremial, medio sindical). Sin cifras. Luego el gobierno reabrió la paritaria y UEPC suspendió su asamblea (Página|12, vía Examedia)."
   },
   {
-   "id": "h183",
+   "id": "h189",
    "fecha": "2026-11-02",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -4719,7 +4871,7 @@
    "nota": "Fecha deducida: Perfil (03/11) dice «durante la noche del lunes». Contexto Tucumán reproduce la misma nota, así que en la práctica es una sola fuente. Perfil la llama «masiva» y «multitudinaria» sin cifra. La despedida del 04/11 en la plaza 9 de Julio (Inforegión) fue un acto con ceremonia religiosa y no se cargó aparte."
   },
   {
-   "id": "h184",
+   "id": "h190",
    "fecha": "2026-11-03",
    "categoria": "paro",
    "rubro": "publico",
@@ -4745,7 +4897,7 @@
    "nota": "Paro nacional ubicado en CABA. Crónicas previas: las dos notas son del mismo 03/11 y no traen datos de adhesión ni movilizaciones; no se halló crónica posterior. Coincidió con el último día del paro de una semana de CONADU Histórica (cargado el 28/10)."
   },
   {
-   "id": "h185",
+   "id": "h191",
    "fecha": "2026-11-03",
    "categoria": "paro",
    "rubro": "publico",
@@ -4771,7 +4923,7 @@
    "nota": "El SUTEF (fuente de parte) habla de un «masivo paro» sin cifras. Radio Fueguina (03/11) confirma la tribuna de militantes del SUTEF en la sesión, pero no el desarrollo del paro. Los puntos de encuentro (Escuela N.º 1 de Ushuaia, Legislatura en Río Grande, Plaza Cívica de Tolhuin) salen de la convocatoria publicada por Minuto Fueguino (vía Examedia)."
   },
   {
-   "id": "h186",
+   "id": "h192",
    "fecha": "2026-11-04",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -4797,7 +4949,7 @@
    "nota": "Fecha: El Destape (04/11, «noticia en desarrollo») dice «como cada miércoles». Ninguna de las dos fuentes informa cifras, detenidos ni incidentes; se cargan en null y la clasificación pacífica sale de que no se reporta ninguno. DataGremial es un medio sindical."
   },
   {
-   "id": "h187",
+   "id": "h193",
    "fecha": "2026-11-04",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4823,7 +4975,7 @@
    "nota": "Fecha: las notas (04/11 y 05/11) dicen «este miércoles». elDiarioAR habla de «miles» sin atribuir la estimación; no hay cifra, por eso personas queda en null. Participaron autoridades universitarias y la FUA (Ámbito). También la informó El Liberal, con foto de NA."
   },
   {
-   "id": "h188",
+   "id": "h194",
    "fecha": "2026-11-04",
    "categoria": "toma",
    "rubro": "industria",
@@ -4850,7 +5002,7 @@
    "nota": "Ampliación de provincias con pocos hechos. «Medio centenar» según Infobae y «unos 50» según Bichos de Campo. La toma seguía el 04/11 por la tarde (Nuevo Diario). En Las Varillas la UOM aclaró que es retención de tareas y no una toma formal; no se cargó como hecho aparte."
   },
   {
-   "id": "h189",
+   "id": "h195",
    "fecha": "2026-11-04",
    "categoria": "paro",
    "rubro": "publico",
@@ -4876,7 +5028,7 @@
    "nota": "Hecho del corte anterior que faltaba. «Más de 8.000 personas» según Diario Río Negro, sin atribuir el conteo; Diario Neuquino dice «miles de docentes». Adhesión al paro «superior al 95 %» según la secretaria general Fany Mansilla (cifra del gremio). El gobierno convocó a ATEN a una nueva paritaria para el 16/11."
   },
   {
-   "id": "h190",
+   "id": "h196",
    "fecha": "2026-11-05",
    "categoria": "mpac",
    "rubro": "publico",
@@ -4902,7 +5054,7 @@
    "nota": "Crónica de Primera Edición (05/11, «este jueves»); la ciudad (Posadas) sale de la convocatoria de Radio Libertad (04/11). Las cifras de despidos son de ATE (Miriam López). Sin cifra de manifestantes. Es un conflicto del personal civil de una obra social militar, no un conflicto militar."
   },
   {
-   "id": "h191",
+   "id": "h197",
    "fecha": "2026-11-06",
    "categoria": "paro",
    "rubro": "publico",
@@ -4928,7 +5080,7 @@
    "nota": "Crónica breve de Diario Ahora del mismo viernes 06/11 («hoy viernes»), sin cifras. El Monterizo (04/11, que cita a Expresdiario) es la convocatoria: paro parcial con marcha. El gremio venía de otras jornadas de paro en octubre (Diario Ahora, 21/10, marcha suspendida por lluvia)."
   },
   {
-   "id": "h192",
+   "id": "h198",
    "fecha": "2026-11-06",
    "categoria": "paro",
    "rubro": "publico",
@@ -4954,7 +5106,33 @@
    "nota": "Hecho de semanas anteriores que faltaba. Sin cifras («importante participación» según El Tribuno de Jujuy). ATSA anunció otra medida para el 19/11, sin crónica encontrada."
   },
   {
-   "id": "h193",
+   "id": "h199",
+   "fecha": "2026-11-07",
+   "categoria": "paro",
+   "rubro": "construccion",
+   "lugar": "Añelo (UOCRA paraliza la obra de un tanque de petróleo para YPF en Loma Campana)",
+   "provincia": "NEUQUEN",
+   "lat": -38.3544,
+   "lon": -68.7881,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "No se informan daños"
+   },
+   "descripcion": "La UOCRA mantiene paralizada desde el 7/11 la construcción de un tanque que la contratista Buccolini SA hace para YPF en Vaca Muerta, porque no pagó la segunda quincena de octubre; el 16/11 el gremio pidió que YPF retenga lo que factura la contratista.",
+   "fuentes": [
+    "https://www.lmneuquen.com/neuquen/se-paro-la-obra-un-tanque-petroleo-vaca-muerta-una-contratista-tiro-la-toalla-un-viejo-conflicto-n1262777",
+    "https://diarioneuquino.com.ar/vaca-muerta-paralizaron-la-construccion-de-un-tanque-de-petroleo-por-un-conflicto-salarial/"
+   ],
+   "nota": "LM Neuquén y Diario Neuquino (27/11). Medida por tiempo indeterminado, fechada por su inicio. Rubro construcción: el empleador es la contratista de obra, aunque la obra es petrolera. Hubo paros previos el 15/07, el 11/08 y el 23/10. La cifra de unos 37 trabajadores es la plantilla de la empresa, no de manifestantes: null."
+  },
+  {
+   "id": "h200",
    "fecha": "2026-11-10",
    "categoria": "paro",
    "rubro": "publico",
@@ -4980,7 +5158,7 @@
    "nota": "Paro provincial ubicado en Comodoro Rivadavia, donde se concentraron los reclamos citados y se anunció una olla popular. Crónicas del primer día (10/11). Cholila Online no precisa la ciudad ni el día del encadenamiento (la nota está en su sección de Comodoro). Sin cifras de adhesión."
   },
   {
-   "id": "h194",
+   "id": "h201",
    "fecha": "2026-11-10",
    "categoria": "mpac",
    "rubro": "publico",
@@ -5005,7 +5183,7 @@
    "nota": "Una sola fuente (Border Periodismo, 11/11): «cientos de docentes», sin cifra; dice que la protesta fue pacífica y no interrumpió el tránsito. No se encontró una segunda crónica."
   },
   {
-   "id": "h195",
+   "id": "h202",
    "fecha": "2026-11-11",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -5031,7 +5209,7 @@
    "nota": "Según Infobae se hizo «sin el habitual despliegue de fuerzas de seguridad». Ninguna de las dos notas da cifras ni informa incidentes o detenidos. Lavaca es un medio cooperativo cercano a los movimientos sociales. Para el 18/11 está convocado un «miércoles federal» frente a las sedes de ANSES."
   },
   {
-   "id": "h196",
+   "id": "h203",
    "fecha": "2026-11-11",
    "categoria": "mpac",
    "rubro": "industria",
@@ -5057,7 +5235,32 @@
    "nota": "Ampliación de provincias con pocos hechos. Fecha aproximada: la de las crónicas (La Pirámide y Elonce, 11/11); ninguna da el día exacto ni el número de la ruta. Sin cifras. Hubo protestas anteriores (petitorio al gobernador, APF 05/11)."
   },
   {
-   "id": "h197",
+   "id": "h204",
+   "fecha": "2026-11-12",
+   "categoria": "toma",
+   "rubro": "construccion",
+   "lugar": "Añelo (toma del obrador de Chediack sobre la Ruta 7)",
+   "provincia": "NEUQUEN",
+   "lat": -38.3544,
+   "lon": -68.7881,
+   "personas_min": 34,
+   "personas_max": 56,
+   "detenidos": 0,
+   "procesados": null,
+   "muertos": null,
+   "heridos": 0,
+   "danos": {
+    "nivel": "menores",
+    "justificacion": "Quemaron banderas de otra facción gremial; un trabajador fue atendido por una crisis nerviosa"
+   },
+   "descripcion": "Un grupo que dijo ser de la UOCRA de Rincón de los Sauces irrumpió en el obrador de la constructora Chediack, echó a los trabajadores y paralizó el asfaltado de la Ruta 7 para YPF.",
+   "fuentes": [
+    "https://www.lmneuquen.com/neuquen/una-constructora-denuncio-que-la-uocra-tomo-su-obrador-la-ruta-7-y-paralizo-la-obra-asfalto-ypf-n1261381"
+   ],
+   "nota": "Una sola fuente: LM Neuquén (16/11), que dice «el jueves» (fecha deducida 12/11). Cifras de parte: unas 34 personas en 8 vehículos según la empresa y unas 56 en 14 vehículos según un trabajador. Detenidos y heridos en 0 según el parte preliminar. La pertenencia a la UOCRA no está confirmada; un denunciante dijo haber visto armas y otra trabajadora no."
+  },
+  {
+   "id": "h205",
    "fecha": "2026-11-12",
    "categoria": "paro",
    "rubro": "comercio_servicios",
@@ -5083,7 +5286,7 @@
    "nota": "A24 (12/11, 23 h) informa que el paro arrancó; elDiarioAR es la convocatoria con la versión de Emova, que lamentó el fallecimiento y sostiene que las mediciones de aire «arrojan resultados considerados adecuados para la salud». Sin cifras."
   },
   {
-   "id": "h198",
+   "id": "h206",
    "fecha": "2026-11-12",
    "categoria": "paro",
    "rubro": "publico",
@@ -5110,7 +5313,7 @@
    "nota": "Paro nacional ubicado en CABA. Crónicas del mismo 12/11, sin cifras de adhesión ni movilizaciones. Las notas difieren sobre CONADU: InfoPlatense lo da como paro de 24 horas (ADULP en la UNLP) y TodoJujuy (11/11) lo incluye en los siete días. Ejemplos locales: UNLP (ADULP y ATULP), UNER (Sitradu y Apuner). El tercer paro de FATUN es el 16/11."
   },
   {
-   "id": "h199",
+   "id": "h207",
    "fecha": "2026-11-12",
    "categoria": "carc",
    "rubro": "sin_rubro",
@@ -5136,7 +5339,7 @@
    "nota": "Fecha deducida: «la noche del jueves y la madrugada de este viernes» en notas del 13/11. Las dos notas se basan en el parte policial. Heridos: ambas dicen que no hubo lesionados. La Fiscalía de Investigación Penal N.º 15 inició actuaciones por amenazas, atentado contra la autoridad y daños; Alerta Urbana nombra a cuatro presuntos instigadores, pero no se informa imputación formal (procesados en null). Se evaluaba trasladar a tres. Número total de presos involucrados sin dato."
   },
   {
-   "id": "h200",
+   "id": "h208",
    "fecha": "2026-11-12",
    "categoria": "paro",
    "rubro": "publico",
@@ -5163,7 +5366,7 @@
    "nota": "Crónica de La Opinión Austral leída en la réplica de Examedia (12/11), con declaraciones de Pablo Coronel (ADOSAC) a LU12: «alta adhesión», sin porcentaje. Multimedio El Socavón y El Monterizo son convocatorias del 11/11; El Monterizo no precisa los días del paro de 72 horas de ATE. No se encontró crónica con cifras de la marcha."
   },
   {
-   "id": "h201",
+   "id": "h209",
    "fecha": "2026-11-13",
    "categoria": "paro",
    "rubro": "publico",
@@ -5189,7 +5392,7 @@
    "nota": "Ubicado en CABA (Ezeiza está en la provincia de Buenos Aires). El Cronista contaba al menos ocho vuelos demorados al mediodía; El Argentino Diario habla de «demoras en algunos vuelos» sin cifra. No hubo cancelaciones informadas."
   },
   {
-   "id": "h202",
+   "id": "h210",
    "fecha": "2026-11-16",
    "categoria": "mpac",
    "rubro": "comercio_servicios",
@@ -5215,7 +5418,7 @@
    "nota": "Réplica de la jornada nacional de UTHGRA. Crónica de El Cordillerano (no detalla el recorrido); el recorrido sale de la nota previa de ANBariloche. Sin cifras."
   },
   {
-   "id": "h203",
+   "id": "h211",
    "fecha": "2026-11-16",
    "categoria": "mpac",
    "rubro": "comercio_servicios",
@@ -5241,7 +5444,7 @@
    "nota": "Sin cifra de asistentes en CABA. Canal 26 dice que en Mar del Plata hubo «alrededor de mil manifestantes» en 20 micros, según medios locales que no nombra (no se cargó como hecho aparte). Capital Humano dijo que había menores y personas «obligadas a asistir». El mismo día Barrionuevo presentó una denuncia penal contra la ministra Pettovello y el secretario de Trabajo Julio Cordero (incumplimiento de deberes y desobediencia); es una denuncia, sin imputación informada (Infobae). En Catamarca solo se encontraron notas previas de la concentración (El Esquiú, El Ancasti)."
   },
   {
-   "id": "h204",
+   "id": "h212",
    "fecha": "2026-11-16",
    "categoria": "paro",
    "rubro": "publico",
@@ -5267,7 +5470,7 @@
    "nota": "Paro nacional; se ubica en La Plata porque las crónicas encontradas son de la UNLP. Notas del mismo día (El Día, 02:18) y de la víspera (0221); no hubo movilización. Acatamiento «muy alto» según ADULP (cifra del gremio). Ver también el paro de COAD en Rosario. Los gremios anuncian otra medida para el día en que Diputados trate el Presupuesto 2027 (en principio el 25/11)."
   },
   {
-   "id": "h205",
+   "id": "h213",
    "fecha": "2026-11-16",
    "categoria": "paro",
    "rubro": "publico",
@@ -5293,7 +5496,7 @@
    "nota": "Notas del primer día del paro; sin cifras de adhesión. No se encontró crónica del Cabildo Abierto del 20/11 (17 a 20 h) al cierre de este corte."
   },
   {
-   "id": "h206",
+   "id": "h214",
    "fecha": "2026-11-16",
    "categoria": "paro",
    "rubro": "publico",
@@ -5320,7 +5523,7 @@
    "nota": "Fecha = inicio del paro (16/11). Provincia 23 del 17/11 (nota del mismo día que sigue el relato del gremio); Minuto Fueguino, leído en réplica de Examedia (previa del 17/11); la sanción de la ley sale de Provincia 23 del 18/11. Sin cifras de asistentes ni de adhesión."
   },
   {
-   "id": "h207",
+   "id": "h215",
    "fecha": "2026-11-17",
    "categoria": "paro",
    "rubro": "publico",
@@ -5345,7 +5548,7 @@
    "nota": "Una sola fuente. Sin cifras. El Ministerio de Salud porteño dijo que no tiene conflicto con gremios representativos y que la medida «carece de toda legitimidad». Según Infobae, la atención en el Posadas y el Bonaparte estaba garantizada."
   },
   {
-   "id": "h208",
+   "id": "h216",
    "fecha": "2026-11-18",
    "categoria": "mpac",
    "rubro": "sin_rubro",
@@ -5372,7 +5575,58 @@
    "nota": "«Cientos» según las crónicas, sin cifra. Ninguna informa incidentes ni detenidos. Las dos primeras notas parecen derivar de la misma crónica (El Destape, que no abrió por una redirección) y de testimonios de C5N. La convocatoria preveía acciones en sedes de ANSES de todo el país (Infobae, 13/11; Mendoza Post), pero no se encontraron crónicas provinciales."
   },
   {
-   "id": "h209",
+   "id": "h217",
+   "fecha": "2026-11-18",
+   "categoria": "mpac",
+   "rubro": "sin_rubro",
+   "lugar": "Salta (jubilados y organizaciones sociales frente a la sede de ANSES)",
+   "provincia": "SALTA",
+   "lat": -24.7821,
+   "lon": -65.4232,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "Concentración sin incidentes"
+   },
+   "descripcion": "En la jornada nacional del 18/11 («miércoles federal»), jubilados y organizaciones protestaron frente a ANSES Salta por los haberes, los medicamentos y el PAMI. Convocó el Plenario de Trabajadores Jubilados.",
+   "fuentes": [
+    "https://www.cuarto.com.ar/jubilados-y-organizaciones-sociales-protestaron-frente-a-la-anses-de-salta/",
+    "https://saltazoom.com.ar/reclamo-frente-a-anses-salta/"
+   ],
+   "nota": "Cuarto y Salta Zoom (18/11). Réplica provincial del «miércoles federal» que estaba pendiente. Sin cifra de asistentes."
+  },
+  {
+   "id": "h218",
+   "fecha": "2026-11-18",
+   "categoria": "mpac",
+   "rubro": "sin_rubro",
+   "lugar": "San Fernando del Valle de Catamarca (97.ª marcha de jubilados frente a ANSES)",
+   "provincia": "CATAMARCA",
+   "lat": -28.4696,
+   "lon": -65.7795,
+   "personas_min": 25,
+   "personas_max": 30,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "Concentración y entrega de petitorio"
+   },
+   "descripcion": "Jubilados autoconvocados hicieron su 97.ª marcha consecutiva frente a ANSES y entregaron un petitorio a la titular de la UDAI; reclaman un haber mínimo de $1.800.000.",
+   "fuentes": [
+    "https://www.elesquiu.com/sociedad/2026/11/18/jubilados-de-catamarca-marcharon-por-97-vez-frente-a-anses-y-entregar-603874.html"
+   ],
+   "nota": "Una sola fuente: El Esquiú (18/11). La cifra de 25 a 30 manifestantes es del propio medio. Réplica provincial del «miércoles federal» que estaba pendiente."
+  },
+  {
+   "id": "h219",
    "fecha": "2026-11-19",
    "categoria": "paro",
    "rubro": "publico",
@@ -5398,7 +5652,7 @@
    "nota": "Nuevo Día (leído en réplica de Examedia) y El Monterizo, ambos del 20/11; cifras del gremio. No se informan movilizaciones."
   },
   {
-   "id": "h210",
+   "id": "h220",
    "fecha": "2026-11-20",
    "categoria": "paro",
    "rubro": "publico",
@@ -5421,6 +5675,213 @@
     "https://examedia.com.ar/portada/post/88275705"
    ],
    "nota": "ADNSUR, leído en réplica de Examedia (nota del mismo día). Una sola fuente. Las suspensiones y la intoxicación son relato del gremio. Según la nota, en otras zonas de la provincia habría movilizaciones, sin detalle."
+  },
+  {
+   "id": "h221",
+   "fecha": "2026-11-23",
+   "categoria": "toma",
+   "rubro": "industria",
+   "lugar": "Córdoba (toma de la recapadora Neumáticos Ruiz por salarios impagos)",
+   "provincia": "CORDOBA",
+   "lat": -31.4201,
+   "lon": -64.1888,
+   "personas_min": 31,
+   "personas_max": 31,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "La nota no menciona daños"
+   },
+   "descripcion": "Treinta y un operarios tomaron la planta recapadora Neumáticos Ruiz, en la zona sur de la ciudad, para reclamar salarios impagos; es una nueva toma después de la de junio. Según Germán Silva (SUTNA Córdoba), la empresa rescindió 54 contratos.",
+   "fuentes": [
+    "https://examedia.com.ar/portada/post/88315984"
+   ],
+   "nota": "Una sola fuente: réplica de Examedia (27/11) de una nota de Radio Sudamericana, que no abrió. Fecha deducida: «el lunes» en una nota del viernes 27/11. La cifra de 31 no está atribuida."
+  },
+  {
+   "id": "h222",
+   "fecha": "2026-11-24",
+   "categoria": "paro",
+   "rubro": "publico",
+   "lugar": "Paraná (paro provincial docente de 48 horas de AGMER)",
+   "provincia": "ENTRE RIOS",
+   "lat": -31.7319,
+   "lon": -60.5238,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "Paro con volanteadas, sin incidentes"
+   },
+   "descripcion": "AGMER, con adhesión de AMET, paró el 24 y el 25/11 contra el cierre de la paritaria y el aumento del 4 % por decreto, con una volanteada en el peaje de Brazo Largo y actividades en San Salvador. El Consejo General de Educación anunció descuentos.",
+   "fuentes": [
+    "https://agencia.farco.org.ar/2026/11/25/entre-rios-docentes-cumplen-segunda-jornada-de-paro-y-el-gobierno-promete-descontar-los-dias/",
+    "https://www.elentrerios.com/actualidad/segundo-dia-de-paro-docente-segun-agmer-hubo-75-de-acatamiento.htm"
+   ],
+   "nota": "FARCO (agencia de radios comunitarias, 25/11) y El Entre Ríos (25/11). Adhesión de 70 % según la web de AGMER citada por FARCO y 75 % según El Entre Ríos, ambas cifras gremiales; no hay cifra oficial. Un registro para los dos días; ubicado en Paraná como paro provincial."
+  },
+  {
+   "id": "h223",
+   "fecha": "2026-11-25",
+   "categoria": "mpac",
+   "rubro": "sin_rubro",
+   "lugar": "CABA (marcha 25N de Ni Una Menos de Tribunales al Congreso, junto a la ronda de jubilados)",
+   "provincia": "CIUDAD AUTONOMA DE BUENOS AIRES",
+   "lat": -34.6037,
+   "lon": -58.3816,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "Sin incidentes informados"
+   },
+   "descripcion": "Organizaciones feministas, sociales y políticas convocadas por Ni Una Menos marcharon por el Día Internacional de la Eliminación de la Violencia contra la Mujer con las consignas «El ajuste también es violencia» y «Vivas, libres y desendeudadas». Coincidió con la protesta semanal de jubilados frente al Congreso.",
+   "fuentes": [
+    "https://www.infobae.com/sociedad/2026/11/25/otro-miercoles-de-marchas-organizaciones-de-ni-una-menos-se-movilizaron-al-congreso/"
+   ],
+   "nota": "Una sola fuente: Infobae (25/11), que menciona además la marcha de jubilados de los miércoles. La crónica de la ronda de jubilados (lanzamiento de una Iniciativa Popular por los haberes) solo está en Indymedia, que no se cita. MDZ no abrió. Sin cifras."
+  },
+  {
+   "id": "h224",
+   "fecha": "2026-11-25",
+   "categoria": "paro",
+   "rubro": "publico",
+   "lugar": "Neuquén (paro docente de 48 horas de ATEN con permanencia frente a Casa de Gobierno)",
+   "provincia": "NEUQUEN",
+   "lat": -38.9516,
+   "lon": -68.0591,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "Concentración con complicaciones de tránsito, sin incidentes"
+   },
+   "descripcion": "ATEN hizo un paro provincial de 48 horas el 25 y el 26/11 tras rechazar la oferta salarial, con permanencia frente a Casa de Gobierno de 8 a 15 los dos días y la instalación de la Carpa por la Memoria Carlos Fuentealba.",
+   "fuentes": [
+    "https://www.lmneuquen.com/neuquen/transito-complicado-el-centro-la-protesta-aten-n1262576",
+    "https://diarioneuquino.com.ar/aten-cumple-la-segunda-jornada-de-paro-docente-en-neuquen-y-reclama-una-nueva-convocatoria-salarial/"
+   ],
+   "nota": "LM Neuquén (25/11, primera jornada) y Diario Neuquino (26/11, segunda jornada). Un solo registro para las dos jornadas. Sin cifras de adhesión."
+  },
+  {
+   "id": "h225",
+   "fecha": "2026-11-25",
+   "categoria": "mpac",
+   "rubro": "sin_rubro",
+   "lugar": "San Miguel de Tucumán (marcha 25N de plaza Yrigoyen a plaza Independencia)",
+   "provincia": "TUCUMAN",
+   "lat": -26.8083,
+   "lon": -65.2176,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "Sin incidentes informados"
+   },
+   "descripcion": "Cientos de mujeres marcharon desde las 18 de plaza Yrigoyen a plaza Independencia contra la violencia de género y la pérdida de derechos.",
+   "fuentes": [
+    "https://www.lagaceta.com.ar/nota/1164277/politica/25n-tucuman-volvio-calles-fuerte-reclamo-contra-violencia-genero.html",
+    "https://www.enteratenoticias.com.ar/actualidad/25-n-en-tucuman-masiva-marcha-en-el-centro-capitalino-para-exigir-el-fin-de-la-violencia-de-genero/"
+   ],
+   "nota": "La Gaceta (25/11) y Entérate Noticias (25-26/11). «Cientos» sin número: null. Ninguna crónica nombra a los convocantes. ADIUNT había convocado paro y marcha en el mismo recorrido, pero ninguna crónica confirma su participación."
+  },
+  {
+   "id": "h226",
+   "fecha": "2026-11-25",
+   "categoria": "paro",
+   "rubro": "publico",
+   "lugar": "Viedma (paro provincial docente de 24 horas de UnTER)",
+   "provincia": "RIO NEGRO",
+   "lat": -40.8135,
+   "lon": -62.9967,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "Paro docente sin incidentes informados"
+   },
+   "descripcion": "UnTER hizo un paro provincial de 24 horas por la falta de paritaria y por reclamos salariales, con movilizaciones en distintas localidades. Según el gobierno provincial, el presentismo docente fue del 81,52 %.",
+   "fuentes": [
+    "https://www.anbariloche.com.ar/noticias/2026/11/26/123852-segun-el-gobierno-8-de-cada-10-docentes-trabajaron-durante-el-paro-de-unter",
+    "https://www.mejorinformado.com/rio-negro/gobierno-aseguro-8-cada-10-docentes-trabajaron-paro-convocado-unter_1795660969"
+   ],
+   "nota": "ANBariloche y Mejor Informado (26/11), que dicen «este miércoles» (fecha deducida 25/11). El presentismo es cifra del Ministerio de Educación provincial; no hay cifra gremial. Paro provincial ubicado en Viedma; las notas no nombran las localidades de las movilizaciones."
+  },
+  {
+   "id": "h227",
+   "fecha": "2026-11-26",
+   "categoria": "mpac",
+   "rubro": "multisectorial",
+   "lugar": "CABA (marcha de la CGT a la Superintendencia de Servicios de Salud)",
+   "provincia": "CIUDAD AUTONOMA DE BUENOS AIRES",
+   "lat": -34.6037,
+   "lon": -58.3816,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "Acto sin vallas y sin incidentes"
+   },
+   "descripcion": "La CGT marchó a la Superintendencia de Servicios de Salud (Bartolomé Mitre 400) por la crisis de las obras sociales sindicales y entregó un petitorio. Hablaron Cristian Jerónimo, Jorge Sola y Octavio Argüello; las columnas más visibles fueron las de UOCRA, Comercio y la CATT. El gobierno negó las cifras de desfinanciamiento.",
+   "fuentes": [
+    "https://www.lagaceta.com.ar/nota/1164443/politica/cgt-marcho-crisis-obras-sociales-acuso-al-gobierno-robarse-plata-trabajadores.html",
+    "https://www.ambito.com/politica/la-cgt-denuncio-desfinanciamiento-obras-sociales-pero-el-gobierno-lo-nego-no-son-numeros-reales-n6349873"
+   ],
+   "nota": "La Gaceta y Ámbito (26/11). La Gaceta describe «unas seis cuadras» ocupadas, sin cifra de personas. No hubo paro."
+  },
+  {
+   "id": "h228",
+   "fecha": "2026-11-26",
+   "categoria": "paro",
+   "rubro": "publico",
+   "lugar": "CABA (paro universitario nacional y marcha al Congreso durante el debate del Presupuesto 2027)",
+   "provincia": "CIUDAD AUTONOMA DE BUENOS AIRES",
+   "lat": -34.6037,
+   "lon": -58.3816,
+   "personas_min": null,
+   "personas_max": null,
+   "detenidos": null,
+   "procesados": null,
+   "muertos": null,
+   "heridos": null,
+   "danos": {
+    "nivel": "sin daños",
+    "justificacion": "Sin incidentes informados"
+   },
+   "descripcion": "Gremios docentes y nodocentes universitarios (AGD-UBA, FEDUN, FATUN) y la FUA, con apoyo de CTERA, pararon desde el mediodía y marcharon al Congreso mientras Diputados trataba el Presupuesto 2027, para reclamar los fondos de la Ley de Financiamiento Universitario. Estuvieron el rector de la UBA y decanos.",
+   "fuentes": [
+    "https://www.infobae.com/politica/2026/11/26/nueva-movilizacion-al-congreso-para-reclamar-por-el-financiamiento-universitario-dentro-del-presupuesto-2027/",
+    "https://www.a24.com/politica/marcha-universitaria-el-congreso-docentes-y-no-docentes-reclaman-salarios-y-mas-fondos-pleno-debate-del-presupuesto-2027-n1620279",
+    "https://www.perfil.com/politica/marcha-universitaria-al-congreso-por-el-presupuesto-2027-aJT7m2J0U1Hc"
+   ],
+   "nota": "Infobae, A24 y Perfil, del 26/11 (notas del mismo día). Paro de alcance nacional, ubicado en CABA. Ninguna nota da cifra de asistentes ni informa réplicas provinciales."
   }
  ],
  "piquetes": {

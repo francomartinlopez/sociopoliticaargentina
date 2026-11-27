@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Votaciones clave en el Congreso desde el 10/12/2023",
-  "actualizado": "2026-11-20",
+  "actualizado": "2026-11-27",
   "convenciones": {
    "afirmativos/negativos/abstenciones/ausentes": "Tal como los publican las fuentes; null = no publicado o no encontrado.",
    "DNU": "En los ítems con dnu=true los números siguen el sentido de la validez del decreto: afirmativos = a favor del decreto, negativos = por el rechazo. Muchas fuentes los informan al revés, como votos por el rechazo; cada caso lo aclara en 'nota'.",
@@ -901,8 +901,35 @@
    "id": "presupuesto-2027",
    "nombre": "Presupuesto 2027",
    "impulsor": "gobierno",
-   "estado": "Sin votación al 20/11/2026. El 17/11/2026 LLA consiguió dictamen de mayoría en la Comisión de Presupuesto de Diputados con 27 firmas (20 de LLA y 7 de aliados, cinco de ellas con disidencias parciales); Unión por la Patria y Provincias Unidas firmaron dictámenes de minoría. La sesión está prevista para el miércoles 25/11/2026 (El Sol, Mundo Empresarial; Parlamentario dice «la próxima semana»).",
-   "votaciones": [],
+   "estado": "Media sanción en Diputados (sesión del 26/11/2026, votación en general en la madrugada del 27/11): 137-111-3. El oficialismo perdió el capítulo de universidades: se rechazó su texto ($7,35 billones) y se aprobó el de la oposición ($11 billones); también cayó el capítulo de INTA, INTI, SENASA y CONICET. Pasa al Senado, donde el gobierno busca tratarlo a mediados de diciembre, en extraordinarias, sin fecha formal.",
+   "votaciones": [
+    {
+     "camara": "Diputados",
+     "fecha": "2026-11-27",
+     "etapa": "Media sanción",
+     "tipo": "en general",
+     "afirmativos": 137,
+     "negativos": 111,
+     "abstenciones": 3,
+     "ausentes": null,
+     "resultado": "Aprobado en general; pasa al Senado",
+     "fuentes": [
+      {
+       "medio": "Infobae (27/11/2026)",
+       "url": "https://www.infobae.com/politica/2026/11/27/el-gobierno-logro-aprobar-el-presupuesto-en-diputados-pero-tuvo-que-aumentar-los-fondos-para-las-universidades/"
+      },
+      {
+       "medio": "elDiarioAR (27/11/2026)",
+       "url": "https://www.eldiarioar.com/politica/presupuesto-2027-tuvo-media-sancion-diputados-oposicion-logro-mayor-aumento-universidades-conicet-inti-inta-senasa_1_13697975.html"
+      },
+      {
+       "medio": "Diagonales (27/11/2026)",
+       "url": "https://www.diagonales.com/nacion/diputados-dio-media-sancion-al-presupuesto-2027-y-la-oposicion-logro-un-aumento-para-las-universidades_a6b097847c34cf90c9ce8518e"
+      }
+     ],
+     "nota": "La sesión empezó el jueves 26/11 (quórum a las 12:20 según La Nación, con 129 presentes según Infobae) y la votación en general fue en la madrugada del viernes 27/11. Ninguna fuente publica los ausentes (serían 6 por diferencia sobre 257, sin confirmar). En particular: el capítulo II del dictamen oficial (universidades, $7,35 billones) se rechazó 121-130 (elDiarioAR, Diagonales, Letra P); el texto alternativo ($11 billones) se aprobó 138-109 según Infobae y Diagonales (138-109-4 según elDiarioAR; La Nación informa que dos diputados rectificaron y quedó 136-111). En contra votaron UxP, la izquierda, los 3 diputados de Jalil y 3 cordobeses de Llaryora; se abstuvieron Gutiérrez, Schiaretti y Torres (solo Letra P). La lista nominal de La Nación abrió sin la tabla."
+    }
+   ],
    "fuentes_estado": [
     {
      "medio": "Parlamentario (17/11/2026)",
@@ -915,17 +942,71 @@
     {
      "medio": "Mundo Empresarial (18/11/2026)",
      "url": "https://mundoempresarial.ar/presupuesto-2027-dictamen-aprobado-y-debate-en-diputados-el-25-de-noviembre/"
+    },
+    {
+     "medio": "Letra P (27/11/2026)",
+     "url": "https://www.letrap.com.ar/politica/presupuesto-2027-el-gobierno-logro-la-aprobacion-pero-la-oposicion-impuso-un-aumento-universidades-n5428563/amp"
+    },
+    {
+     "medio": "Perfil (27/11/2026)",
+     "url": "https://www.perfil.com/politica/el-oficialismo-consiguio-aprobar-el-presupuesto-2027-en-diputados-pero-perdio-un-articulo-clave-vinculado-a-las-universidades-aMsXP9X6HTdR"
     }
    ],
-   "nota": "Las 27 firmas coinciden en las tres fuentes; El Sol las cuenta sobre 49 integrantes de la comisión y Parlamentario y Mundo Empresarial sobre 48 presentes.",
-   "resumen_index": []
+   "nota": "Dictamen de mayoría del 17/11/2026: las 27 firmas coinciden en Parlamentario, El Sol y Mundo Empresarial (El Sol las cuenta sobre 49 integrantes de la comisión; los otros dos, sobre 48 presentes). Los detalles de la votación del 26-27/11 están en la nota de la votación.",
+   "resumen_index": [
+    {
+     "camara": "Diputados",
+     "fecha": "2026-11-27",
+     "etapa": "Media sanción",
+     "v": [
+      137,
+      111,
+      3
+     ]
+    }
+   ]
   },
   {
    "id": "eliminacion-paso-2027",
    "nombre": "Eliminación/suspensión de las PASO 2027 (reforma electoral)",
    "impulsor": "gobierno",
-   "estado": "Sin votación en ninguna cámara al 20/11/2026, pero ya tiene dictamen en el Senado. El 18/11/2026 Asuntos Constitucionales firmó el dictamen: suspende las PASO para 2027 (no las elimina), elimina la veda electoral, baja el financiamiento público de campañas del 5 % al 2,5 %, hace obligatorio el debate presidencial solo en el balotaje e incorpora Ficha Limpia en forma permanente; deja afuera las adhesiones o colectoras. Firmaron 11 senadores: 6 de LLA y 2 de la UCR sin disidencias, y Espínola, Vigo y Fama en disidencia (Noticias NQN). El oficialismo lo lleva al recinto el jueves 26/11/2026 (Parlamentario, Noticias NQN). Hace falta mayoría absoluta: 37 votos.",
-   "votaciones": [],
+   "estado": "Media sanción en el Senado (26/11/2026): 43-29-0, con 72 presentes (hacían falta 37). Suspende las PASO solo para 2027, incorpora Ficha Limpia (condena por delito doloso confirmada en segunda instancia), deroga la veda, deja el debate presidencial obligatorio solo para el balotaje, baja la publicidad audiovisual gratuita y elige el Parlasur en forma indirecta; las provincias tienen 90 días para adherir a la simultaneidad. Quedaron afuera las colectoras. Pasa a Diputados, probablemente en extraordinarias.",
+   "votaciones": [
+    {
+     "camara": "Senado",
+     "fecha": "2026-11-26",
+     "etapa": "Media sanción",
+     "tipo": "en general",
+     "afirmativos": 43,
+     "negativos": 29,
+     "abstenciones": 0,
+     "ausentes": 0,
+     "resultado": "Aprobado en general; pasa a Diputados",
+     "fuentes": [
+      {
+       "medio": "Parlamentario (26/11/2026)",
+       "url": "https://www.parlamentario.com/2026/11/26/el-senado-aprobo-la-reforma-electoral-con-la-suspension-de-las-paso-para-2027/"
+      },
+      {
+       "medio": "Ámbito (26/11/2026)",
+       "url": "https://www.ambito.com/politica/el-senado-vuelve-sesionar-aprobar-y-girar-diputados-la-eliminacion-las-paso-n6349308"
+      },
+      {
+       "medio": "La Nación (26/11/2026)",
+       "url": "https://www.lanacion.com.ar/politica/es-oficial-el-senado-aprobo-la-suspension-de-las-paso-para-las-elecciones-de-argentina-2027-nid26112026/"
+      },
+      {
+       "medio": "El Día (26/11/2026, lista nominal)",
+       "url": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+      },
+      {
+       "medio": "Elonce (26/11/2026, lista nominal)",
+       "url": "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+      }
+     ],
+     "nota": "A favor: LLA (21), UCR (10), PRO (3), Provincias Unidas (Espínola y Vigo), Movimiento por Misiones (2), Moveré (Carambia y Gadano), Corroza, Terenzi y Royón. En contra: el interbloque justicialista (22), Convicción Federal (3), Frente Cívico por Santiago (2), Ávila y Salino. El art. 13 (Parlasur) salió 70-2. Lista nominal de El Día, Ámbito y Elonce, que coinciden. Sin acta oficial al 27/11."
+    }
+   ],
    "fuentes_estado": [
     {
      "medio": "iProfesional (21/10/2026)",
@@ -969,7 +1050,60 @@
     }
    ],
    "nota": "Hace falta mayoría absoluta: 37 senadores y 129 diputados. Según Parlamentario, LLA tiene 20 senadores hasta que asuma el reemplazo de Pagotto, que falleció. Parlamentario (18/11) nombra 8 firmas sin disidencia y dice que faltaban firmas para llegar a las necesarias; Noticias NQN suma 11 con las 3 disidencias.",
-   "resumen_index": []
+   "resumen_index": [
+    {
+     "camara": "Senado",
+     "fecha": "2026-11-26",
+     "etapa": "Media sanción",
+     "v": [
+      43,
+      29,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carta-organica-bcra-2026",
+   "nombre": "Reforma de la Carta Orgánica del Banco Central",
+   "impulsor": "gobierno",
+   "estado": "Sancionada (26/11/2026): Diputados aceptó los cambios del Senado con 141 afirmativos y 99 abstenciones. Entre los cambios, la remoción de autoridades del BCRA requiere 37 votos en el Senado.",
+   "votaciones": [
+    {
+     "camara": "Diputados",
+     "fecha": "2026-11-26",
+     "etapa": "Sanción (aceptación de los cambios del Senado)",
+     "tipo": "en general",
+     "afirmativos": 141,
+     "negativos": 0,
+     "abstenciones": 99,
+     "ausentes": null,
+     "resultado": "Aprobada: sanción definitiva",
+     "fuentes": [
+      {
+       "medio": "La Nación (26/11/2026)",
+       "url": "https://www.lanacion.com.ar/politica/diputados-el-gobierno-busca-darle-media-sancion-al-presupuesto-2027-y-convertir-en-ley-la-reforma-nid26112026/"
+      },
+      {
+       "medio": "Noticias Argentinas (26/11/2026)",
+       "url": "https://noticiasargentinas.com/politica/diputados-convirtio-en-ley-la-reforma-de-la-carta-organica-del-banco-central-con-los-ajustes-realizados-en-el-senado_a6b0860fb272556b8ed7af2f3"
+      }
+     ],
+     "nota": "141 afirmativos y 99 abstenciones en las dos fuentes; los 0 negativos solo los informa La Nación. Se abstuvieron UxP, el FIT, Elijo Catamarca, Encuentro Federal y parte de Provincias Unidas (La Nación). Falta cargar la votación del Senado del 24/09/2026 (pendiente)."
+    }
+   ],
+   "resumen_index": [
+    {
+     "camara": "Diputados",
+     "fecha": "2026-11-26",
+     "etapa": "Sanción",
+     "v": [
+      141,
+      0,
+      99
+     ]
+    }
+   ]
   },
   {
    "id": "dnu-70-2023",
@@ -2009,7 +2143,7 @@
    "nombre": "Pliegos de jueces, fiscales y defensores (2026)",
    "impulsor": "pliego",
    "solo_senado": true,
-   "estado": "Hubo tres sesiones de acuerdos con 74, 29 y 67 pliegos. Según La Gaceta, al 27/08/2026 el Senado llevaba aprobados 177 pliegos judiciales en esta gestión. No se encontraron sesiones de pliegos en septiembre ni octubre de 2026.",
+   "estado": "Hubo tres sesiones de acuerdos con 74, 29 y 67 pliegos. Según La Gaceta, al 27/08/2026 el Senado llevaba aprobados 177 pliegos judiciales en esta gestión. No hubo sesiones de pliegos en septiembre ni octubre de 2026. El 26/11/2026 el Senado aprobó otra tanda por 67-0-0 (más de 50 pliegos, sin total oficial).",
    "votaciones": [
     {
      "camara": "Senado",
@@ -2085,6 +2219,32 @@
      ],
      "nota": "Desglose: 45 jueces, 9 fiscales, 12 defensores y 1 nuevo acuerdo para una magistrada que cumple 75 años. Pablo Bertuzzi (Cámara Federal, Sala I): 44 a favor y 23 en contra. Pablo Yadarola: 66 a favor, por unanimidad.",
      "discrepancias": "Palabras del Derecho dice que el bloque se aprobó con 67 votos afirmativos; Infobae y La Gaceta dicen 66."
+    },
+    {
+     "camara": "Senado",
+     "fecha": "2026-11-26",
+     "etapa": "Pliegos aprobados (judiciales, del Ministerio Público y diplomáticos)",
+     "tipo": "pliego",
+     "afirmativos": 67,
+     "negativos": 0,
+     "abstenciones": 0,
+     "ausentes": null,
+     "resultado": "Aprobados por 67-0-0 (más de 50 pliegos según Parlamentario; total sin cifra oficial)",
+     "fuentes": [
+      {
+       "medio": "Parlamentario (26/11/2026)",
+       "url": "https://www.parlamentario.com/2026/11/26/el-senado-aprobo-mas-de-medio-centenar-de-pliegos-diplomaticos-judiciales-y-del-ministerio-publico/"
+      },
+      {
+       "medio": "Radio Franca (27/11/2026)",
+       "url": "https://www.radiofrancafm.com.ar/2026/11/27/el-senado-aprobo-pliegos-de-jueces-y-cito-para-la-comision-de-acuerdos-a-magistrados-con-competencia-electoral/"
+      },
+      {
+       "medio": "La Capital (27/11/2026)",
+       "url": "https://www.lacapital.com.ar/politica/el-senado-aprobo-cinco-jueces-federales-santa-fe-n10294485.html"
+      }
+     ],
+     "nota": "Ninguna fuente da el total de pliegos: los listados de Parlamentario y de Quórum no coinciden (conteos propios de nombres: unos 53 judiciales, 18 del Ministerio Público y 60 diplomáticos en Parlamentario; 71 entre jueces, conjueces, fiscales y defensores en Quórum). Incluye a Leonardo Toia (Contencioso Administrativo Federal 7, secretario de Rosatti) y a cinco jueces federales de garantías de Santa Fe. El pliego de Rafecas para Casación queda para 2027."
     }
    ],
    "resumen_index": []

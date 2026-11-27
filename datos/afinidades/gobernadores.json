@@ -1,8 +1,8 @@
 {
  "meta": {
   "titulo": "Afinidad de cada gobernador con el gobierno nacional (Javier Milei)",
-  "actualizado": "2026-11-20",
-  "unidad": "Gobernador o jefe de Gobierno en funciones al 20/11/2026.",
+  "actualizado": "2026-11-27",
+  "unidad": "Gobernador o jefe de Gobierno en funciones al 27/11/2026.",
   "regla": "Lectura propia. afin: el gobernador fue aliado electoral de La Libertad Avanza en 2025 (listas conjuntas o acuerdo explícito) o respalda en público la agenda del gobierno sin oponerse a sus leyes clave. neutral: acompaña algunas iniciativas y se opone a otras (gobernadores dialoguistas, miembros de Provincias Unidas, peronistas que negocian votos con el gobierno). opositora: confronta abiertamente con el gobierno (conducción de Fuerza Patria o kirchnerista, o gobernadores que encabezan la oposición), o sus legisladores votan en contra de todas las leyes clave.",
   "evidencia": "Hechos de 2024-2026: Pacto de Mayo (09/07/2024), alianzas de las legislativas del 26/10/2025, votos de los senadores del espacio del gobernador en el Presupuesto 2026, la reforma laboral y Propiedad Privada (de datos/afinidades/senadores.json), reuniones y acuerdos con la Jefatura de Gabinete, viajes con el Presidente, la sesión opositora contra el DNU 70/23 del 15/10/2026, declaraciones y conflictos judiciales.",
   "alianza_2025": "Con quién compitió el espacio del gobernador en las legislativas nacionales del 26/10/2025. Los nombres de lista salen del escrutinio provisorio de la DINE (datos/electoral/diputados-2025-generales.json).",
@@ -75,6 +75,21 @@
       "https://www.eltribuno.com/nacionales/2026-10-30-16-18-0-la-corte-suprema-interviene-en-la-disputa-entre-javier-milei-y-axel-kicillof-por-los-subsidios-al-transporte",
       "https://www.inforegion.com.ar/2026/10/30/la-corte-intimo-a-milei-por-un-reclamo-de-la-provincia/"
      ]
+    },
+    {
+     "fecha": "2026-11-25",
+     "hecho": "En su informe en el Senado, Santilli criticó a Kicillof por el reclamo de coparticipación.",
+     "fuentes": [
+      "https://www.rionegro.com.ar/politica/en-vivo-diego-santilli-da-su-primer-informe-en-el-senado-en-una-semana-clave-para-el-gobierno-en-el-congreso-4813146/"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Abad; en contra Di Tullio, De Pedro.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
     }
    ],
    "alianza_2025": "Fuerza Patria (peronismo unificado), en competencia con La Libertad Avanza, que ganó por estrecho margen.",
@@ -83,9 +98,9 @@
     "https://www.elancasti.com.ar/edicion-impresa/quintela-pidio-la-renuncia-todos-n598387"
    ],
    "ultima_novedad": {
-    "fecha": "2026-10-30",
-    "hecho": "La Corte Suprema aceptó su competencia en la demanda bonaerense por la eliminación del Fondo Compensador del transporte del interior (art. 18 del DNU 280/2024) y le dio a la Nación 60 días para responder.",
-    "fuente": "https://www.eltribuno.com/nacionales/2026-10-30-16-18-0-la-corte-suprema-interviene-en-la-disputa-entre-javier-milei-y-axel-kicillof-por-los-subsidios-al-transporte"
+    "fecha": "2026-11-26",
+    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Abad; en contra Di Tullio, De Pedro.",
+    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
    }
   },
   "CATAMARCA": {
@@ -149,6 +164,25 @@
       "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/",
       "https://www.perfil.com/noticias/amp/politica/discapacidad-rutas-y-universidades-el-gobierno-cedio-ante-sus-aliados-para-conseguir-dictamen-del-presupuesto-2027-avmeu3P1XoeP.phtml"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Fama; en contra Andrada, Corpacci.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "Sus tres diputados de Elijo Catamarca dieron quórum para la sesión del Presupuesto 2027 (La Posta Diario) y, según El Cronista, votaron el texto opositor de $11 billones para universidades; Letra P informa que votaron en contra del Presupuesto en general (una sola fuente para cada voto). El mismo día Caputo anunció un crédito de Fonplata con garantía nacional por US$92 millones para Catamarca.",
+     "fuentes": [
+      "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
+      "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/",
+      "https://www.letrap.com.ar/politica/presupuesto-2027-el-gobierno-logro-la-aprobacion-pero-la-oposicion-impuso-un-aumento-universidades-n5428563/amp",
+      "https://eleconomista.com.ar/economia/caputo-anuncio-una-lluvia-dolares-cuales-son-cuatro-provincias-beneficiadas-cuanto-recibira-cada-una-n99942",
+      "https://elargentinodiario.com.ar/politica/26/11/2026/caputo-anuncio-cuatro-creditos-de-fonplata-por-us347-millones-para-provincias/"
+     ]
     }
    ],
    "alianza_2025": "Fuerza Patria (lista del PJ provincial), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -157,9 +191,9 @@
     "https://www.elancasti.com.ar/edicion-impresa/quintela-pidio-la-renuncia-todos-n598387"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-18",
-    "hecho": "El 17/11 el diputado Sebastián Nóblega (Elijo Catamarca) firmó con disidencias el dictamen de mayoría del Presupuesto 2027. El 18/11, según Perfil, los tres diputados que responden a Jalil no dieron quórum a la sesión por la ley Malvinas: Nóblega objetó que se mezcle Malvinas con reformas de defensa, seguridad e inteligencia.",
-    "fuente": "https://perfil.com/politica/la-pelea-por-el-consejo-de-la-magistratura-biocombustibles-y-quejas-de-los-aliados-por-que-se-cayo-la-sesion-de-la-ley-malvinas-aEdaW8m56MUP"
+    "fecha": "2026-11-26",
+    "hecho": "Sus tres diputados de Elijo Catamarca dieron quórum para la sesión del Presupuesto 2027 (La Posta Diario) y, según El Cronista, votaron el texto opositor de $11 billones para universidades; Letra P informa que votaron en contra del Presupuesto en general (una sola fuente para cada voto). El mismo día Caputo anunció un crédito de Fonplata con garantía nacional por US$92 millones para Catamarca.",
+    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
    }
   },
   "CHACO": {
@@ -204,6 +238,22 @@
      "fuentes": [
       "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Godoy, Schneider; en contra Capitanich.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "Caputo anunció un crédito de Fonplata con garantía nacional por US$90 millones para Chaco (nuevo acceso a Resistencia y cloacas en Sáenz Peña).",
+     "fuentes": [
+      "https://eleconomista.com.ar/economia/caputo-anuncio-una-lluvia-dolares-cuales-son-cuatro-provincias-beneficiadas-cuanto-recibira-cada-una-n99942",
+      "https://elargentinodiario.com.ar/politica/26/11/2026/caputo-anuncio-cuatro-creditos-de-fonplata-por-us347-millones-para-provincias/"
+     ]
     }
    ],
    "alianza_2025": "Con La Libertad Avanza (frente conjunto con la UCR provincial), ganador en mayo y en octubre.",
@@ -212,9 +262,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-12",
-    "hecho": "Según el relevamiento de El Cronista sobre la suspensión de las PASO, está entre los nueve gobernadores que apoyan en público eliminarlas; la cuenta oficial llega justo a los 37 votos en el Senado.",
-    "fuente": "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
+    "fecha": "2026-11-26",
+    "hecho": "Caputo anunció un crédito de Fonplata con garantía nacional por US$90 millones para Chaco (nuevo acceso a Resistencia y cloacas en Sáenz Peña).",
+    "fuente": "https://eleconomista.com.ar/economia/caputo-anuncio-una-lluvia-dolares-cuales-son-cuatro-provincias-beneficiadas-cuanto-recibira-cada-una-n99942"
    }
   },
   "CHUBUT": {
@@ -270,6 +320,22 @@
       "https://www.iprofesional.com/politica/469347-macri-confirmo-que-el-pro-apoyara-la-suspension-de-las-paso",
       "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
      ]
+    },
+    {
+     "fecha": "2026-11-25",
+     "hecho": "El Ejecutivo provincial envió a la Legislatura el Decreto 1872 (firmado el 19/11), que convoca a elecciones provinciales el 21/03/2027.",
+     "fuentes": [
+      "https://www.elchubut.com.ar/regionales/2026-11-25-13-2-0-el-ejecutivo-remitio-a-la-legislatura-el-decreto-de-convocatoria-a-elecciones",
+      "https://laopinionaustral.com.ar/politica-y-economia/el-calendario-electoral-2027-empieza-a-tomar-forma-en-la-patagonia-734867.html"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Terenzi, Cristina; en contra Linares.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
     }
    ],
    "alianza_2025": "Despierta Chubut (Provincias Unidas), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -278,9 +344,9 @@
     "https://www.ambito.com/a-un-ano-su-lanzamiento-que-queda-provincias-unidas-el-frente-los-gobernadores-que-desafio-javier-milei-n6305005/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-17",
-    "hecho": "Participó de la reunión virtual de la Mesa Ejecutiva del PRO, encabezada por Mauricio Macri, que resolvió acompañar la suspensión de las PASO y la designación de los parlamentarios del Mercosur por Diputados, y pidió aprobar Ficha Limpia. El mismo día los diputados del PRO firmaron con disidencias parciales el dictamen del Presupuesto 2027.",
-    "fuente": "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU"
+    "fecha": "2026-11-26",
+    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Terenzi, Cristina; en contra Linares.",
+    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
    }
   },
   "CIUDAD AUTONOMA DE BUENOS AIRES": {
@@ -337,6 +403,21 @@
       "https://www.iprofesional.com/politica/469347-macri-confirmo-que-el-pro-apoyara-la-suspension-de-las-paso",
       "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Bullrich, Monteverde; en contra Recalde.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "Según Infobae, el acuerdo del PRO con el gobierno para el Presupuesto 2027 incluye regularizar la deuda de coparticipación con la Ciudad (no figura en el texto del proyecto).",
+     "fuentes": [
+      "https://www.infobae.com/politica/2026/11/26/negociaciones-contrarreloj-el-gobierno-cede-con-los-aliados-para-conseguir-el-quorum-en-ambas-camaras/"
+     ]
     }
    ],
    "alianza_2025": "Con La Libertad Avanza (lista conjunta LLA–PRO), ganadora en la Ciudad.",
@@ -345,9 +426,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-17",
-    "hecho": "Participó de la reunión virtual de la Mesa Ejecutiva del PRO, encabezada por Mauricio Macri, que resolvió acompañar la suspensión de las PASO y la designación de los parlamentarios del Mercosur por Diputados, y pidió aprobar Ficha Limpia. El mismo día los diputados del PRO firmaron con disidencias parciales el dictamen del Presupuesto 2027.",
-    "fuente": "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU"
+    "fecha": "2026-11-26",
+    "hecho": "Según Infobae, el acuerdo del PRO con el gobierno para el Presupuesto 2027 incluye regularizar la deuda de coparticipación con la Ciudad (no figura en el texto del proyecto).",
+    "fuente": "https://www.infobae.com/politica/2026/11/26/negociaciones-contrarreloj-el-gobierno-cede-con-los-aliados-para-conseguir-el-quorum-en-ambas-camaras/"
    }
   },
   "CORDOBA": {
@@ -404,6 +485,23 @@
       "https://www.parlamentario.com/2026/11/17/se-dilata-la-firma-del-dictamen-de-la-reforma-electoral-en-el-senado/",
       "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Juez, Álvarez Rivero, Vigo; ninguno en contra.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "Los diputados de Llaryora dieron quórum para el Presupuesto 2027 (La Posta Diario) y votaron el texto opositor de $11 billones para universidades (El Cronista); según Letra P, tres de ellos (Brügge, García Aresca y Basualdo) votaron en contra en general.",
+     "fuentes": [
+      "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
+      "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/",
+      "https://www.letrap.com.ar/politica/presupuesto-2027-el-gobierno-logro-la-aprobacion-pero-la-oposicion-impuso-un-aumento-universidades-n5428563/amp"
+     ]
     }
    ],
    "alianza_2025": "Provincias Unidas, en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -412,9 +510,9 @@
     "https://www.ambito.com/a-un-ano-su-lanzamiento-que-queda-provincias-unidas-el-frente-los-gobernadores-que-desafio-javier-milei-n6305005/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-18",
-    "hecho": "Sus diputados de Provincias Unidas entraron al recinto pero no se sentaron y dejaron sin quórum (126 de 129) la sesión del oficialismo por la ley Malvinas y la reforma del Banco Central, en reclamo por la banca del Consejo de la Magistratura, la ley de biocombustibles y el Presupuesto 2027. Un día antes, Provincias Unidas no había firmado el dictamen del Presupuesto. En el Senado, Alejandra Vigo firmó el dictamen de suspensión de las PASO en disidencia: apoya suspenderlas pero llamó al proyecto «una pésima ley por todo lo que han tratado de incluir».",
-    "fuente": "https://perfil.com/cordoba/llaryora-y-pullaro-dejaron-al-gobierno-sin-quorum-en-diputados-y-endurecieron-sus-reclamos-asstd5X43x3c"
+    "fecha": "2026-11-26",
+    "hecho": "Los diputados de Llaryora dieron quórum para el Presupuesto 2027 (La Posta Diario) y votaron el texto opositor de $11 billones para universidades (El Cronista); según Letra P, tres de ellos (Brügge, García Aresca y Basualdo) votaron en contra en general.",
+    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
    }
   },
   "CORRIENTES": {
@@ -463,6 +561,21 @@
       "https://diariopanorama.com/noticia/573444/gobierno-logro-dictamen-para-suspender-paso-2027-senado-debatira-reforma-electoral-proximo-jueves",
       "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD"
      ]
+    },
+    {
+     "fecha": "2026-11-25",
+     "hecho": "En su informe en el Senado, Santilli citó a Corrientes entre las jurisdicciones con acuerdos de compensación de deudas con la Nación.",
+     "fuentes": [
+      "https://www.rionegro.com.ar/politica/en-vivo-diego-santilli-da-su-primer-informe-en-el-senado-en-una-semana-clave-para-el-gobierno-en-el-congreso-4813146/"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Espínola, Vischi, Valenzuela; ninguno en contra.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
     }
    ],
    "alianza_2025": "Vamos Corrientes (Provincias Unidas), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -471,9 +584,9 @@
     "https://www.ambito.com/gustavo-valdes-a5127194"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-18",
-    "hecho": "El senador Eduardo Vischi, que había conversado con Valdés y con Cornejo, firmó el dictamen de suspensión de las PASO; Carlos «Camau» Espínola firmó en disidencia simple.",
-    "fuente": "https://diariopanorama.com/noticia/573444/gobierno-logro-dictamen-para-suspender-paso-2027-senado-debatira-reforma-electoral-proximo-jueves"
+    "fecha": "2026-11-26",
+    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Espínola, Vischi, Valenzuela; ninguno en contra.",
+    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
    }
   },
   "ENTRE RIOS": {
@@ -522,6 +635,14 @@
       "https://www.iprofesional.com/politica/469347-macri-confirmo-que-el-pro-apoyara-la-suspension-de-las-paso",
       "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Benegas Lynch, Almeida; en contra Bahl.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
     }
    ],
    "alianza_2025": "Con La Libertad Avanza («Alianza La Libertad Avanza»), ganadora en la provincia.",
@@ -530,9 +651,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-17",
-    "hecho": "Participó de la reunión virtual de la Mesa Ejecutiva del PRO, encabezada por Mauricio Macri, que resolvió acompañar la suspensión de las PASO y la designación de los parlamentarios del Mercosur por Diputados, y pidió aprobar Ficha Limpia. El mismo día los diputados del PRO firmaron con disidencias parciales el dictamen del Presupuesto 2027.",
-    "fuente": "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU"
+    "fecha": "2026-11-26",
+    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Benegas Lynch, Almeida; en contra Bahl.",
+    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
    }
   },
   "FORMOSA": {
@@ -585,6 +706,14 @@
      "fuentes": [
       "https://www.eldestapeweb.com/informacion-general/acto-inauguracion-obra-publica-insfran-cruzo-milei-cuestiono-modelo-pais-pasa-afuera-2026114202958"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Paoltroni; en contra Mayans, María Teresa González.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
     }
    ],
    "alianza_2025": "Frente de la Victoria (PJ), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -593,9 +722,9 @@
     "https://www.elancasti.com.ar/edicion-impresa/quintela-pidio-la-renuncia-todos-n598387"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-04",
-    "hecho": "En una inauguración en Estanislao del Campo criticó a Milei: «se la pasa afuera» y «en tres años, no inauguró ni un metro de pavimento».",
-    "fuente": "https://www.eldestapeweb.com/informacion-general/acto-inauguracion-obra-publica-insfran-cruzo-milei-cuestiono-modelo-pais-pasa-afuera-2026114202958"
+    "fecha": "2026-11-26",
+    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Paoltroni; en contra Mayans, María Teresa González.",
+    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
    }
   },
   "JUJUY": {
@@ -641,6 +770,23 @@
      "fuentes": [
       "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Atauche, Bedia; en contra Moisés.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "Sus diputados de Provincias Unidas dieron quórum para el Presupuesto 2027 (La Posta Diario) y Caputo anunció un crédito de Fonplata con garantía nacional por US$105 millones para Jujuy.",
+     "fuentes": [
+      "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
+      "https://eleconomista.com.ar/economia/caputo-anuncio-una-lluvia-dolares-cuales-son-cuatro-provincias-beneficiadas-cuanto-recibira-cada-una-n99942",
+      "https://elargentinodiario.com.ar/politica/26/11/2026/caputo-anuncio-cuatro-creditos-de-fonplata-por-us347-millones-para-provincias/"
+     ]
     }
    ],
    "alianza_2025": "Frente Jujuy Crece (Provincias Unidas), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -649,9 +795,9 @@
     "https://www.ambito.com/a-un-ano-su-lanzamiento-que-queda-provincias-unidas-el-frente-los-gobernadores-que-desafio-javier-milei-n6305005/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-12",
-    "hecho": "Según el relevamiento de El Cronista sobre la suspensión de las PASO, está entre los nueve gobernadores que apoyan en público eliminarlas; la cuenta oficial llega justo a los 37 votos en el Senado.",
-    "fuente": "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
+    "fecha": "2026-11-26",
+    "hecho": "Sus diputados de Provincias Unidas dieron quórum para el Presupuesto 2027 (La Posta Diario) y Caputo anunció un crédito de Fonplata con garantía nacional por US$105 millones para Jujuy.",
+    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
    }
   },
   "LA PAMPA": {
@@ -690,6 +836,21 @@
       "https://www.letrap.com.ar/politica/el-acuerdometro-la-casa-rosada-los-gobernadores-las-24-provincias-rojo-violeta-n5427160",
       "https://www.batimes.com.ar/news/argentina/mileis-la-libertad-avanza-party-sizes-up-provincial-agreements-for-2027-election.phtml"
      ]
+    },
+    {
+     "fecha": "2026-11-25",
+     "hecho": "En su informe en el Senado, Santilli dijo que se reunirá con Ziliotto en diciembre por la caja previsional no transferida.",
+     "fuentes": [
+      "https://www.rionegro.com.ar/politica/en-vivo-diego-santilli-da-su-primer-informe-en-el-senado-en-una-semana-clave-para-el-gobierno-en-el-congreso-4813146/"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Huala, Kroneberger; en contra Bensusán.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
     }
    ],
    "alianza_2025": "Frente Defendemos La Pampa (PJ), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -698,9 +859,9 @@
     "https://www.elancasti.com.ar/edicion-impresa/quintela-pidio-la-renuncia-todos-n598387"
    ],
    "ultima_novedad": {
-    "fecha": "2026-08-31",
-    "hecho": "Firmó acuerdos con Kicillof en Santa Rosa; ambos cuestionaron la gestión nacional de obras y del Fondo Hídrico.",
-    "fuente": "https://www.letrap.com.ar/politica/ziliotto-y-kicillof-se-juntan-la-pampa-cruzar-la-motosierra-milei-tono-gestion-n5426203"
+    "fecha": "2026-11-26",
+    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Huala, Kroneberger; en contra Bensusán.",
+    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
    }
   },
   "LA RIOJA": {
@@ -746,6 +907,14 @@
       "https://laredlarioja.com.ar/milei-apunto-contra-quintela-la-rioja-no-tiene-ni-un-proyecto-productivo/",
       "https://aceroyroca.com/2026/10/29/noticias-cruce-milei-quintela-rigi-mineria/"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Claudia López (LLA, en la banca de Pagotto); en contra Florencia López, Rejal.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
     }
    ],
    "alianza_2025": "Federales Defendamos La Rioja (PJ), en competencia con La Libertad Avanza; ganó por 782 votos en el escrutinio definitivo.",
@@ -754,9 +923,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-10-28",
-    "hecho": "Milei, en Catamarca, dijo que «Quintela decidió oponerse al RIGI y hoy La Rioja no tiene ni un proyecto productivo»; Quintela respondió: «Me opuse, me opongo y me opondré siempre».",
-    "fuente": "https://laredlarioja.com.ar/milei-apunto-contra-quintela-la-rioja-no-tiene-ni-un-proyecto-productivo/"
+    "fecha": "2026-11-26",
+    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Claudia López (LLA, en la banca de Pagotto); en contra Florencia López, Rejal.",
+    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
    }
   },
   "MENDOZA": {
@@ -811,6 +980,14 @@
       "https://www.elancasti.com.ar/politica-y-economia/milei-suma-apoyo-suspender-las-paso-n626070",
       "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Juri, Rodolfo Suárez; en contra Fernández Sagasti.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
     }
    ],
    "alianza_2025": "Con La Libertad Avanza (frente La Libertad Avanza–Cambia Mendoza), ganador en la provincia.",
@@ -819,9 +996,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-18",
-    "hecho": "El senador Rodolfo Suárez firmó el dictamen de suspensión de las PASO, después de que LLA retirara las listas colectoras; según El Ancasti (14/11), su voto y el de Mariana Juri dependían de un acuerdo con Cornejo. El dictamen del Presupuesto 2027 (17/11) exime de impuestos a la Sociedad de Transporte de Mendoza.",
-    "fuente": "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD"
+    "fecha": "2026-11-26",
+    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Juri, Rodolfo Suárez; en contra Fernández Sagasti.",
+    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
    }
   },
   "MISIONES": {
@@ -870,6 +1047,14 @@
       "https://www.losandes.com.ar/politica/se-acerca-el-fin-del-periodo-ordinario-del-senado-y-el-gobierno-no-logra-avanzar-la-eliminacion-las-paso-n6012608",
       "https://www.filo.news/noticia/2026/11/01/el-gobierno-busca-votos-para-suspender-las-paso-de-2027-y-enfrenta-resistencias-en-el-senado"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Goerling Lara, Arce, Rojas Decut; ninguno en contra.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
     }
    ],
    "alianza_2025": "Lista propia del Frente Renovador (Renovador de la Concordia NEO), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -878,9 +1063,9 @@
     "https://www.mdzol.com/politica/misiones-el-oficialismo-provincial-cada-vez-mas-alejando-del-gobierno-javier-milei-n1338532"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-02",
-    "hecho": "Condiciona su apoyo a la suspensión de las PASO a respuestas sobre la yerba mate y obras en las rutas 12 y 14.",
-    "fuente": "https://www.losandes.com.ar/politica/se-acerca-el-fin-del-periodo-ordinario-del-senado-y-el-gobierno-no-logra-avanzar-la-eliminacion-las-paso-n6012608"
+    "fecha": "2026-11-26",
+    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Goerling Lara, Arce, Rojas Decut; ninguno en contra.",
+    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
    }
   },
   "NEUQUEN": {
@@ -936,6 +1121,22 @@
      "fuentes": [
       "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Márquez, Cervi, Corroza; ninguno en contra.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "La diputada Maureira dio quórum para el Presupuesto 2027 y votó a favor en general (La Posta Diario; Río Negro vía Examedia).",
+     "fuentes": [
+      "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
+      "https://examedia.com.ar/portada/post/88315030"
+     ]
     }
    ],
    "alianza_2025": "La Neuquinidad (lista provincial propia), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -944,9 +1145,9 @@
     "https://www.ambito.com/c6335016"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-09",
-    "hecho": "Convocó por Decreto 1860/2026 a las elecciones provinciales del 14/02/2027, separadas de la nacional. La senadora Nadia Márquez, presidenta de LLA en Neuquén, ironizó («Nadie les cree nada. Pintemos de violeta»), descartó un acuerdo con el gobernador y anticipó candidato propio; según Infobae, en LLA la decisión «no cayó bien».",
-    "fuente": "https://www.ambito.com/neuquen-confirmo-desdoblamiento-y-se-anticipa-el-2027-elegira-gobernador-febrero-n6343162"
+    "fecha": "2026-11-26",
+    "hecho": "La diputada Maureira dio quórum para el Presupuesto 2027 y votó a favor en general (La Posta Diario; Río Negro vía Examedia).",
+    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
    }
   },
   "RIO NEGRO": {
@@ -993,6 +1194,23 @@
       "https://www.rionegro.com.ar/politica/weretilneck-achico-la-ventana-electoral-en-rio-negro-cuando-podrian-ser-las-elecciones-2027/",
       "https://www.noti-rio.com.ar/2026/11/weretilneck-apunta-a-mayo-o-junio-para-votar-gobernador-y-propone-que-los-municipios-elijan-despues/"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Fullone; en contra Soria, Marks.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "El diputado Capozzi dio quórum para el Presupuesto 2027 (La Posta Diario) y Caputo anunció un crédito de Fonplata con garantía nacional por US$60 millones para Río Negro (rutas 22 y 151).",
+     "fuentes": [
+      "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
+      "https://eleconomista.com.ar/economia/caputo-anuncio-una-lluvia-dolares-cuales-son-cuatro-provincias-beneficiadas-cuanto-recibira-cada-una-n99942",
+      "https://elargentinodiario.com.ar/politica/26/11/2026/caputo-anuncio-cuatro-creditos-de-fonplata-por-us347-millones-para-provincias/"
+     ]
     }
    ],
    "alianza_2025": "Juntos Defendemos Río Negro (lista provincial propia), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -1000,9 +1218,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-10",
-    "hecho": "Acotó la elección provincial a la segunda quincena de mayo o junio de 2027 («La decisión de desdoblar está tomada»; «me parece que antes no»), sin decreto, y volvió a pronunciarse a favor de eliminar las PASO.",
-    "fuente": "https://www.rionegro.com.ar/politica/weretilneck-achico-la-ventana-electoral-en-rio-negro-cuando-podrian-ser-las-elecciones-2027/"
+    "fecha": "2026-11-26",
+    "hecho": "El diputado Capozzi dio quórum para el Presupuesto 2027 (La Posta Diario) y Caputo anunció un crédito de Fonplata con garantía nacional por US$60 millones para Río Negro (rutas 22 y 151).",
+    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
    }
   },
   "SALTA": {
@@ -1050,6 +1268,22 @@
       "https://www.noticiasnqn.com.ar/noticias/2026/11/17/361131-elecciones-2027-salta-definio-su-fecha-y-ya-son-cuatro-las-provincias-con-calendario-confirmado",
       "https://www.elancasti.com.ar/politica-y-economia/milei-suma-apoyo-suspender-las-paso-n626070"
      ]
+    },
+    {
+     "fecha": "2026-11-25",
+     "hecho": "En su informe en el Senado, el jefe de Gabinete Santilli anunció un convenio con Sáenz por el ramal C14 del Belgrano Cargas. El 26/11 los diputados de Argentina Federal votaron a favor del Presupuesto en general y el texto opositor de $11 billones para universidades (El Cronista).",
+     "fuentes": [
+      "https://www.rionegro.com.ar/politica/en-vivo-diego-santilli-da-su-primer-informe-en-el-senado-en-una-semana-clave-para-el-gobierno-en-el-congreso-4813146/",
+      "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Guzmán Coraita, Orozco, Royón; ninguno en contra.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
     }
    ],
    "alianza_2025": "Primero los Salteños (lista provincial propia), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -1058,9 +1292,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-16",
-    "hecho": "Firmó el Decreto 762, que convoca a elecciones provinciales el 16/05/2027, separadas de la nacional y sin PASO. El 14/11, El Ancasti lo ubicó entre los gobernadores que respaldan suspender las PASO nacionales.",
-    "fuente": "https://www.todojujuy.com/salta-confirmo-la-fecha-las-elecciones-2027-votaran-el-16-mayo-n298922"
+    "fecha": "2026-11-26",
+    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Guzmán Coraita, Orozco, Royón; ninguno en contra.",
+    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
    }
   },
   "SAN JUAN": {
@@ -1114,6 +1348,22 @@
       "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/",
       "https://www.perfil.com/noticias/amp/politica/discapacidad-rutas-y-universidades-el-gobierno-cedio-ante-sus-aliados-para-conseguir-dictamen-del-presupuesto-2027-avmeu3P1XoeP.phtml"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Olivera Lucero; en contra Uñac, Giménez Navarro.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "Sus dos diputados dieron quórum para el Presupuesto 2027; La Nación ubica a San Juan entre los gobernadores con acuerdo cerrado con LLA para la sesión.",
+     "fuentes": [
+      "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
+      "https://www.lanacion.com.ar/politica/diputados-en-medio-de-intensas-negociaciones-el-gobierno-confia-en-obtener-la-media-sancion-del-nid26112026/"
+     ]
     }
    ],
    "alianza_2025": "Por San Juan (lista provincial propia), en competencia con La Libertad Avanza; cada uno obtuvo un diputado.",
@@ -1122,9 +1372,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-17",
-    "hecho": "La diputada Nancy Picón Martínez (Producción y Trabajo) firmó sin disidencias el dictamen de mayoría del Presupuesto 2027.",
-    "fuente": "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
+    "fecha": "2026-11-26",
+    "hecho": "Sus dos diputados dieron quórum para el Presupuesto 2027; La Nación ubica a San Juan entre los gobernadores con acuerdo cerrado con LLA para la sesión.",
+    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
    }
   },
   "SAN LUIS": {
@@ -1162,6 +1412,14 @@
      "fuentes": [
       "https://www.letrap.com.ar/politica/el-acuerdometro-la-casa-rosada-los-gobernadores-las-24-provincias-rojo-violeta-n5427160"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Abdala, Arrascaeta; en contra Salino.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
     }
    ],
    "alianza_2025": "Sin lista propia: acuerdo con el gobierno y llamado a votar a La Libertad Avanza, que ganó la provincia.",
@@ -1170,9 +1428,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-10-18",
-    "hecho": "Ámbito incluye a San Luis entre las provincias donde LLA disputa candidaturas con un gobernador aliado.",
-    "fuente": "https://www.ambito.com/c6335016"
+    "fecha": "2026-11-26",
+    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Abdala, Arrascaeta; en contra Salino.",
+    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
    }
   },
   "SANTA CRUZ": {
@@ -1219,6 +1477,22 @@
      "fuentes": [
       "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Carambia, Gadano; en contra Kirchner.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "El diputado Garrido dio quórum y votó a favor del Presupuesto en general y en contra del texto opositor para universidades (Río Negro vía Examedia; La Posta Diario).",
+     "fuentes": [
+      "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
+      "https://examedia.com.ar/portada/post/88315030"
+     ]
     }
    ],
    "alianza_2025": "Por Santa Cruz (Provincias Unidas), en competencia con La Libertad Avanza; quedó tercera.",
@@ -1227,9 +1501,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-12",
-    "hecho": "Según el relevamiento de El Cronista sobre la suspensión de las PASO, está entre los gobernadores «dispuestos a acompañar»; la cuenta oficial llega justo a los 37 votos en el Senado.",
-    "fuente": "https://www.cronista.com/economia-politica/activan-ronda-final-con-gobernadores-para-definir-paso-y-presupuesto-la-cuenta-que-manejan-y-que-puede-caer/"
+    "fecha": "2026-11-26",
+    "hecho": "El diputado Garrido dio quórum y votó a favor del Presupuesto en general y en contra del texto opositor para universidades (Río Negro vía Examedia; La Posta Diario).",
+    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
    }
   },
   "SANTA FE": {
@@ -1294,6 +1568,22 @@
       "https://www.contextotucuman.com/nota/428774/diputados-el-oficialismo-no-consiguio-quorum-y-se-cayo-la-sesion-por-la-ley-malvinas-y-la-reforma-del-banco-central.html",
       "https://perfil.com/politica/la-pelea-por-el-consejo-de-la-magistratura-biocombustibles-y-quejas-de-los-aliados-por-que-se-cayo-la-sesion-de-la-ley-malvinas-aEdaW8m56MUP"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Galaretto, Losada; en contra Lewandowski.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "Los diputados de Pullaro en Provincias Unidas dieron quórum para el Presupuesto 2027 (La Posta Diario) y votaron el texto opositor de $11 billones para universidades, redactado por la radical Mariela Coletta (El Cronista).",
+     "fuentes": [
+      "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
+      "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/"
+     ]
     }
    ],
    "alianza_2025": "Provincias Unidas, en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -1302,9 +1592,9 @@
     "https://www.ambito.com/a-un-ano-su-lanzamiento-que-queda-provincias-unidas-el-frente-los-gobernadores-que-desafio-javier-milei-n6305005/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-18",
-    "hecho": "Sus diputados de Provincias Unidas entraron al recinto pero no se sentaron y dejaron sin quórum (126 de 129) la sesión del oficialismo por la ley Malvinas y la reforma del Banco Central, en reclamo por la banca del Consejo de la Magistratura, la ley de biocombustibles y el Presupuesto 2027. Un día antes, Provincias Unidas no había firmado el dictamen del Presupuesto. Gisela Scaglia: «No dimos quórum porque también marcamos límites al gobierno cuando tocan intereses de nuestras provincias».",
-    "fuente": "https://www.ellitoral.com/politica/provinciasunidas-leydebiocombustibles-giselascaglia-quorum-santafe-biocombustibles_0_HTFjVxey0K.html"
+    "fecha": "2026-11-26",
+    "hecho": "Los diputados de Pullaro en Provincias Unidas dieron quórum para el Presupuesto 2027 (La Posta Diario) y votaron el texto opositor de $11 billones para universidades, redactado por la radical Mariela Coletta (El Cronista).",
+    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
    }
   },
   "SANTIAGO DEL ESTERO": {
@@ -1337,6 +1627,14 @@
      "fuentes": [
       "https://www.diariopanorama.com/noticia/558957/elias-suarez-defendio-equilibrio-fiscal-santiago-pidio-federalismo-obras-concretas"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: ninguno a favor; en contra Zamora, Elia Moreno, Neder.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
     }
    ],
    "alianza_2025": "Frente Cívico por Santiago (lista provincial, con el peronismo), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -1345,9 +1643,9 @@
     "https://www.lanacion.com.ar/politica/quien-gano-las-elecciones-para-gobernador-en-santiago-del-estero-nid26102025/"
    ],
    "ultima_novedad": {
-    "fecha": "2026-08-02",
-    "hecho": "El Frente Cívico ganó todas las intendencias en las municipales; LLA rondó el 8% provincial. El Litoral señala que el oficialismo provincial mantiene distancia del Presidente.",
-    "fuente": "https://www.ellitoral.com/politica/elecciones-2026-santiago-banda-gerardozamora-santiagodelestero-javiermilei-labanda-frentecivico-elecciones2026-frenterenovadoryprogresista_0_tsLciaOdFR.html"
+    "fecha": "2026-11-26",
+    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: ninguno a favor; en contra Zamora, Elia Moreno, Neder.",
+    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
    }
   },
   "TIERRA DEL FUEGO": {
@@ -1403,6 +1701,14 @@
       "https://www.letrap.com.ar/politica/tierra-del-fuego-melella-no-llega-fin-mes-y-acordo-la-nacion-otro-anticipo-45000-millones-n5426965",
       "https://www.lapoliticaonline.com/politica/el-faltazo-del-fueguino-tita-a-cambio-de-los-anticipos-financieros-para-que-melella-llegue-a-fin-de-mes-7230/"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Coto, Monte de Oca; en contra Cándida López.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
     }
    ],
    "alianza_2025": "Defendamos Tierra del Fuego (lista provincial propia), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -1411,9 +1717,9 @@
     "https://www.elancasti.com.ar/edicion-impresa/quintela-pidio-la-renuncia-todos-n598387"
    ],
    "ultima_novedad": {
-    "fecha": "2026-09-26",
-    "hecho": "Firmó con el secretario de Hacienda, Carlos Guberman, un anticipo financiero de hasta $45.000 millones a cuenta de coparticipación (Decreto provincial 1663/26); Letra P lo vincula con su «guiño» para suspender las PASO.",
-    "fuente": "https://www.letrap.com.ar/politica/tierra-del-fuego-melella-no-llega-fin-mes-y-acordo-la-nacion-otro-anticipo-45000-millones-n5426965"
+    "fecha": "2026-11-26",
+    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Coto, Monte de Oca; en contra Cándida López.",
+    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
    },
    "categoria_anterior": {
     "categoria": "opositora",
@@ -1475,6 +1781,23 @@
       "https://www.elancasti.com.ar/politica-y-economia/milei-suma-apoyo-suspender-las-paso-n626070",
       "https://www.lapoliticaonline.com/congreso/los-senadores-de-jaldo-jalil-y-saenz-todavia-no-definieron-como-votarian-el-proyecto-de-suspension-de-las-paso/"
      ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: ninguno a favor; en contra Sandra Mendoza, Ávila, Manzur.",
+     "fuentes": [
+      "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+      "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
+     ]
+    },
+    {
+     "fecha": "2026-11-26",
+     "hecho": "Los diputados de Jaldo dieron quórum para el Presupuesto 2027 (La Posta Diario) y, según El Cronista, votaron el texto opositor de $11 billones para universidades. La senadora Beatriz Ávila votó contra la suspensión de las PASO.",
+     "fuentes": [
+      "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
+      "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/",
+      "https://www.politicargentina.com/notas/202611/77345-paso-los-gobernadores-que-ayudaron-a-milei-a-lograr-la-media-sancion.html"
+     ]
     }
    ],
    "alianza_2025": "Frente Tucumán Primero (PJ), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -1483,9 +1806,9 @@
     "https://eleconomista.com.ar/politica/milei-aterriza-tucuman-modo-campana-jaldo-como-aliado-circunstancial-n93463/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-17",
-    "hecho": "La diputada Elia Fernández (Independencia) firmó con disidencias el dictamen de mayoría del Presupuesto 2027. Sobre las PASO, El Ancasti (14/11) y La Política Online (12/11) lo siguen ubicando en contra de suspenderlas; la Casa Rosada busca los votos de las senadoras Ávila y Mendoza.",
-    "fuente": "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
+    "fecha": "2026-11-26",
+    "hecho": "Los diputados de Jaldo dieron quórum para el Presupuesto 2027 (La Posta Diario) y, según El Cronista, votaron el texto opositor de $11 billones para universidades. La senadora Beatriz Ávila votó contra la suspensión de las PASO.",
+    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
    }
   }
  }

@@ -319,3 +319,30 @@ Actualizado: 2026-10-25. Esta sección completa los campos `tna` e `indicadores.
 - **Formosa:** sigue faltando una segunda fuente para los hechos del 17/10 y el 04/11.
 - **Kicillof:** el acto en Palpalá (Jujuy) del 31/10 (iProfesional) es anterior al período y no se había cargado; queda para revisar.
 - **iProfesional (18/11)** sobre la caída de la sesión no abrió (permiso no respondido).
+
+## Corte del 27/11/2026 — senadores
+- **Votación nueva computada: suspensión de las PASO 2027** (26/11/2026, media sanción en general, 43-29-0-0, `paso-2027`, disputada). Lista nominal de prensa: El Día (26/11), Ámbito y Elonce (26/11), que coinciden; totales también en Parlamentario y La Nación. Sin acta oficial. Se cargó a mano en `senadores.json` (no se corrió `build_senadores.py`, que depende de `raw/`) con la misma regla: se agregó el voto a cada senador y se recalcularon los porcentajes y los promedios provinciales. Antes de agregarla se comprobó que los porcentajes guardados coinciden con los recalculados.
+- **Claudia López (LLA, La Rioja):** votó a favor y ocupa la banca de Juan Carlos Pagotto, pero no está en la nómina del archivo; su voto no se computa hasta cargar su alta (con fecha de jura). Pagotto queda sin voto en esta votación.
+- **Ninguna provincia cambia de categoría:** 15 afines, 8 neutrales y 1 opositora (índice general); 13, 7 y 4 en el de solo disputadas.
+
+### Pendientes
+- Alta de Claudia López en la nómina y criterio para el promedio de La Rioja.
+- Listas nominales de Propiedad Privada (19/11) y Salud Mental (29/10); Carta Orgánica del BCRA en el Senado (24/09).
+
+## Corte del 27/11/2026 — gobernadores
+- **Sin cambios de categoría** (6 afines, 13 neutrales y 5 opositoras). Lectura propia: dar quórum para el Presupuesto y votar en contra del oficialismo en el capítulo de universidades encaja en «neutral».
+- **Hechos cargados:** para las 24 jurisdicciones, cómo votaron sus senadores la suspensión de las PASO (El Día y Elonce, 26/11). Además: quórum de Provincias Unidas, Catamarca, Tucumán, San Juan, Garrido, Maureira y Capozzi para el Presupuesto (La Posta Diario, 26/11); voto de los diputados de Pullaro, Llaryora, Jaldo, Jalil y Sáenz por el texto opositor de universidades (El Cronista, 27/11, una sola fuente); créditos de Fonplata con garantía nacional por US$347 millones para Catamarca (92), Chaco (90), Jujuy (105) y Río Negro (60) (El Economista y El Argentino Diario, 26/11); menciones de Santilli en su informe del 25/11 a Kicillof, Ziliotto, Sáenz y Corrientes (Diario Río Negro); acuerdo del PRO que incluye la deuda de coparticipación con CABA (Infobae, 26/11); convocatoria a elecciones en Chubut (El Chubut y La Opinión Austral).
+- **Discrepancias:** Letra P dice que los diputados de Jalil votaron en contra del Presupuesto en general y El Cronista que votaron el texto opositor de universidades; en Misiones, La Nación dice que sus diputados se negaron a dar quórum y La Posta que Argentina Federal aportó 2 bancas (no se cargó).
+
+### Pendientes
+- Declaraciones propias de los gobernadores en la semana: no se pudieron buscar por el cupo de búsquedas web.
+- Votación nominal del Presupuesto en Diputados, para confirmar cómo votó cada bloque provincial.
+
+## Corte del 27/11/2026 — transferencias
+- **ATN:** Presupuesto Abierto (ejercicio 2026 actualizado el 25/11/2026, consulta del 27/11 con el mismo endpoint y filtro) da 199.500 millones pagados en 2026, contra 197.500 al 18/11. La diferencia es un giro de 2.000 millones a **Santa Cruz** (acumulado 8.000), que se sumó a su parcial de noviembre y al total nacional de noviembre (15.500). No tiene confirmación periodística: la búsqueda en prensa no se pudo hacer por el cupo de búsquedas web. Se agregó `acumulado_2026_al_25_11_millones` en cada provincia. Noviembre no cerró: la ventana de 12 meses y los indicadores no cambian.
+- **TNA 2026:** no se actualizó en este corte (sigue al 18/11/2026).
+
+### Pendientes
+- Al cierre de noviembre: pasar el mes a `por_mes_millones["2026-11"]`, mover la ventana a dic-2025–nov-2026 y recalcular los indicadores `atn_*`.
+- Actualizar el acumulado de TNA 2026 al 25/11.
+- Confirmar en prensa el ATN a Santa Cruz.

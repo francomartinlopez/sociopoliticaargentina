@@ -1,15 +1,18 @@
 {
  "meta": {
-  "actualizado": "2026-11-20",
+  "actualizado": "2026-11-27",
   "descripcion": "Elecciones 2027: calendario nacional y qué elige cada distrito. Ver FUENTES.md."
  },
  "nacional": {
   "paso": {
-   "estado": "vigentes por ley; eliminación o suspensión en debate (a confirmar)",
+   "estado": "vigentes por ley; suspensión con media sanción del Senado (falta Diputados)",
    "fecha_legal": "2027-08-08",
    "regla": "Ley 26.571: segundo domingo de agosto del año de la elección nacional.",
-   "det": "Al 20/11/2026 no hay ley que elimine ni suspenda las PASO 2027. El 17/11 la Comisión de Asuntos Constitucionales del Senado pasó a cuarto intermedio sin firmas y el 18/11 emitió dictamen con 11 firmas (8 plenas: Bullrich, Coto, Monte de Oca, Márquez, Juez, Arrascaeta, Vischi y Suárez; Fama en disidencia parcial; Espínola y Vigo en disidencia simple). El texto suspende las PASO «durante el año 2027» (los candidatos se definen por las cartas orgánicas de cada partido y la Cámara Nacional Electoral publicará el calendario), deroga el debate presidencial obligatorio salvo en un balotaje, incorpora Ficha Limpia y elimina las listas colectoras (Perfil y Diario Panorama, 18/11/2026). El 17/11 el PRO resolvió acompañar la suspensión. El oficialismo busca tratarla en el recinto el jueves 26/11: hacen falta 37 votos (art. 77 de la Constitución), que al corte no estaban confirmados. Las sesiones ordinarias terminan el 30/11: si el Senado aprueba, Diputados (129 votos) la trataría probablemente en extraordinarias. La Cámara Nacional Electoral pidió que cualquier cambio se apruebe con anticipación (Seprin, 03/11/2026). Si no se sanciona una ley, se hacen el 8/8/2027.",
+   "det": "Al 27/11/2026 no hay ley que suspenda las PASO 2027. El 26/11 el Senado aprobó en general, por 43 a 29 y sin abstenciones ni ausentes, el proyecto que suspende las PASO «durante el año 2027» (los candidatos se definen por las cartas orgánicas de cada partido y la Cámara Nacional Electoral publicará el calendario), deroga la veda, deja el debate presidencial obligatorio solo para el balotaje, incorpora Ficha Limpia y da a las provincias 90 días para adherir a la simultaneidad; las colectoras quedaron afuera (Parlamentario, Ámbito y La Nación, 26/11/2026). Pasa a Diputados, que necesita 129 votos y lo trataría en sesiones extraordinarias. Si no se sanciona una ley, se hacen el 8/8/2027.",
    "fuentes": [
+    "https://www.parlamentario.com/2026/11/26/el-senado-aprobo-la-reforma-electoral-con-la-suspension-de-las-paso-para-2027/",
+    "https://www.ambito.com/politica/el-senado-vuelve-sesionar-aprobar-y-girar-diputados-la-eliminacion-las-paso-n6349308",
+    "https://www.lanacion.com.ar/politica/es-oficial-el-senado-aprobo-la-suspension-de-las-paso-para-las-elecciones-de-argentina-2027-nid26112026/",
     "https://aldiaargentina.microjuris.com/2019/05/10/elecciones-nacionales-se-determina-la-fecha-de-las-paso-y-las-elecciones-generales-primera-y-segunda-vuelta/",
     "https://www.tiempoar.com.ar/ta_article/el-senado-retomo-en-comision-el-debate-sobre-reforma-politica-sin-consenso-todavia-para-eliminar-las-paso/amp/",
     "https://www.infozona.com.ar/suspension-de-las-paso-y-ficha-limpia-el-senado-debate-la-reforma-electoral-para-2027/",
@@ -188,11 +191,13 @@
   "CHUBUT": {
    "gob": {
     "vota": true,
-    "fecha": null,
-    "estado_fecha": "a confirmar",
+    "fecha": "2027-03-21",
+    "estado_fecha": "fijada",
     "desdobla": true,
-    "det": "A confirmar: desdoblará; fecha en análisis entre julio y agosto de 2027. Según Infobae (13/11/2026), negocia con otras provincias patagónicas una fecha en agosto.",
+    "det": "Elección provincial el domingo 21 de marzo de 2027, separada de la nacional: convocada por el Decreto 1872 (firmado el 19/11/2026), que el Ejecutivo envió a la Legislatura el 25/11. Se eligen gobernador y vice, 27 diputados provinciales y miembros del Consejo de la Magistratura. Antes se había informado que la fecha se analizaba entre julio y agosto.",
     "fuentes": [
+     "https://www.elchubut.com.ar/regionales/2026-11-25-13-2-0-el-ejecutivo-remitio-a-la-legislatura-el-decreto-de-convocatoria-a-elecciones",
+     "https://laopinionaustral.com.ar/politica-y-economia/el-calendario-electoral-2027-empieza-a-tomar-forma-en-la-patagonia-734867.html",
      "https://www.eleco.com.ar/nacionales/elecciones-2027-que-provincias-desdoblan-sus-comicios-y-cual-es-el-estado-del-calendario",
      "https://cholilaonline.ar/2026/09/elecciones-2027-que-provincias-desdoblan-y-cuales-votaran-junto-con-la-nacion.html",
      "https://www.infobae.com/politica/2026/11/13/hay-que-acelerar-el-gobierno-presiona-a-los-gobernadores-para-suspender-las-paso-y-define-el-calendario-electoral/"

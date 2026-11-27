@@ -1,11 +1,12 @@
 {
  "meta": {
-  "actualizado": "2026-11-20",
+  "actualizado": "2026-11-27",
   "indicador": "Víctimas de homicidios dolosos y tasa cada 100.000 habitantes",
   "fuente_primaria": "Sistema Nacional de Información Criminal (SNIC), Ministerio de Seguridad Nacional. Informe 'Estadísticas Criminales 2025', presentado el 01/06/2026.",
   "informe_pdf_no_accesible": "https://cloud-snic.minseg.gob.ar/Informes/SNIC/Informe_SNIC_Nacional_2025.pdf",
   "advertencia": "Cifras tomadas de prensa que cita al SNIC y de datos.gob.ar; no se pudo abrir el PDF oficial ni la base CSV. Hay que completar y validar con el informe oficial.",
-  "control_2026_11_20": "Revisado el 20/11/2026: no se encontró una publicación nueva del SNIC con homicidios dolosos 2025 por provincia (búsqueda web del 13 al 20/11). Las cifras no cambian. La página oficial del informe (argentina.gob.ar/node/503473) no se pudo abrir en esta sesión, y el PDF oficial sigue sin poder consultarse; no se usaron copias del PDF en otros sitios. Sigue pendiente completar y validar con el informe oficial o la base snic-provincias."
+  "control_2026_11_20": "Revisado el 20/11/2026: no se encontró una publicación nueva del SNIC con homicidios dolosos 2025 por provincia (búsqueda web del 13 al 20/11). Las cifras no cambian. La página oficial del informe (argentina.gob.ar/node/503473) no se pudo abrir en esta sesión, y el PDF oficial sigue sin poder consultarse; no se usaron copias del PDF en otros sitios. Sigue pendiente completar y validar con el informe oficial o la base snic-provincias.",
+  "control_2026_11_27": "Sin cambios. La página oficial del informe SNIC (argentina.gob.ar/node/503473) no abrió (pedido de permiso sin respuesta) y la búsqueda web no se pudo completar por el cupo de búsquedas del turno: no hay dato nuevo de homicidios dolosos 2025 por provincia."
  },
  "nacional": {
   "2025": {

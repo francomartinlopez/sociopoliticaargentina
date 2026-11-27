@@ -44,3 +44,9 @@ Consulta: 25/10/2026 (última revisión: 20/11/2026). Archivo: `agresiones.json`
 - `monitoreo.fopea.org/comunicados/` (listado completo) no respondió al pedido de permiso; el listado parcial salió de una página de comunicado del mismo sitio.
 - Sin segunda fuente para El Caletense, Cipolletti, Nelson Castro y el resto de las alertas de noviembre (las búsquedas no dieron notas periodísticas).
 - Siguen faltando el total de agresiones de 2026 y el conteo mensual.
+
+## Corte del 27/11/2026
+- **Sin datos nuevos.** `monitoreo.fopea.org/comunicados/` y `fopea.org` no abrieron (pedido de permiso sin respuesta) y la búsqueda sobre FOPEA y ADEPA no se pudo hacer por el cupo de búsquedas web del turno. Solo cambió `meta.actualizado` (2026-11-27).
+
+### Pendientes
+- Comunicados de FOPEA y ADEPA del 21 al 27/11; total de agresiones de 2026 y conteo mensual.

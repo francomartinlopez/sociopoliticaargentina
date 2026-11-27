@@ -133,3 +133,20 @@ La Capital, Los Andes, El Economista, Ámbito, Chequeado, Noticias NQN, Diario d
 - **Ausentes de Propiedad Privada (19/11)** y segunda fuente del ausente de Discapacidad en el Senado. Faltan el acta oficial y las listas nominales de las dos votaciones.
 - **Próxima semana:** Presupuesto 2027 en Diputados (25/11) y PASO 2027 en el Senado (26/11). Carta Orgánica del BCRA y Ley Malvinas: sin nueva fecha.
 - Siguen vigentes los faltantes de la sección «Faltantes».
+
+## Corte del 27/11/2026
+- **Presupuesto 2027: media sanción en Diputados**, 137-111-3 en general (Infobae, elDiarioAR, Diagonales, La Nación y Letra P). La sesión empezó el jueves 26/11 y la votación en general fue en la madrugada del 27/11; se carga con fecha 27/11. Ausentes no publicados. En particular, el capítulo II del oficialismo (universidades, $7,35 billones) se rechazó 121-130 y se aprobó el texto opositor de $11 billones: 138-109 (Infobae, Diagonales), 138-109-4 (elDiarioAR) o 136-111 tras dos rectificaciones (La Nación); Letra P publicó 130-109, que parece una errata. También cayó el capítulo IV (INTA, INTI, SENASA, CONICET), sin cifras. El voto por bloque sale solo de Letra P. Va al Senado, a mediados de diciembre según Infobae.
+- **Suspensión de las PASO 2027: media sanción en el Senado** (26/11), 43-29-0-0 (Parlamentario, Ámbito, Diario Río Negro, El Día, El Ocho y La Nación). Lista nominal completa en El Día, Ámbito y Elonce, que coinciden. El art. 13 (Parlasur) salió 70-2. Ítem `eliminacion-paso-2027` actualizado.
+- **Ítem nuevo: Carta Orgánica del BCRA** (`carta-organica-bcra-2026`). Diputados aceptó el 26/11 los cambios del Senado: 141 afirmativos y 99 abstenciones (La Nación y Noticias Argentinas; los 0 negativos solo en La Nación). Falta cargar la votación del Senado del 24/09/2026.
+- **Pliegos:** el 26/11 el Senado aprobó por 67-0-0 un paquete de pliegos judiciales, del Ministerio Público y diplomáticos (Parlamentario, Radio Franca, La Capital), sin total oficial. Se agregó al ítem `pliegos-jueces-2026`.
+- **No cargadas (no están entre las más importantes o les faltan datos):** Senado 26/11: ludopatía es ley (72-0-0), juego ilegal (71 votos, media sanción), prórroga del Estatuto del Periodista (68-3), vandalismo rural (49-9-0; sería sanción definitiva, sin confirmar), bullying (unanimidad) y rechazo del tratamiento sobre tablas de deep fakes (28-43). Diputados 26/11: ley de pymes con cooperativas (246 votos, solo La Nación).
+- **DNU firmados:** la Base Infoleg sigue sin versión nueva (la API de datos.jus.gob.ar da el 02/11/2026; consulta del 27/11). No se encontraron DNU nuevos entre el 20 y el 27/11 (el último es el 1391/2026, BO 19/11), ni vetos ni insistencias.
+- **Extraordinarias:** al 27/11 por la tarde el decreto no estaba publicado (Todo Jujuy y Crónica decían que se firmaría ese día). Temario anunciado: reforma electoral, Presupuesto, Ley Malvinas, Súper RIGI, cabotaje, acuerdo con EE.UU., pliegos y otros.
+
+### Pendientes
+- Lista nominal y ausentes del Presupuesto en Diputados (la nota «uno por uno» de La Nación abrió sin la tabla; probar votaciones.hcdn.gob.ar) y resultado definitivo del texto universitario (138-109 o 136-111).
+- Acta oficial del Senado del 26/11 (el listado de senado.gob.ar no la muestra).
+- Ausentes y lista nominal de Propiedad Privada (19/11) y de Salud Mental (29/10).
+- Si vandalismo rural quedó como ley; promulgación y número de las leyes de discapacidad, ludopatía y Carta Orgánica del BCRA; número del decreto de extraordinarias.
+- Base Infoleg de noviembre y validación de octubre, como en el corte anterior.
+- La búsqueda de DNU y vetos quedó incompleta por el cupo de búsquedas web del turno.

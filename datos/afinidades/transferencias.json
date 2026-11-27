@@ -20,10 +20,11 @@
   ],
   "metodo_tna": "Presupuesto Abierto, visualización «¿Dónde se gasta?» (endpoint REST público rest-api/visualizaciones/donde-se-gasta/{ejercicio}/filter), crédito PAGADO por ubicación geográfica, filtrado por inciso 5, principal 7 (corrientes) y 8 (capital) y parcial 1 a 5 (Administración Pública Provincial; 2 y 5 sin movimientos; 3 empresas públicas provinciales; 4 instituciones de enseñanza provinciales). Los ATN se identifican con el mismo endpoint filtrando servicio 325 (Ministerio del Interior), programa 19 (Relaciones con las Provincias y Desarrollo Regional), actividad 21 (ATN). Por qué año 2025 y no nov-2025 a oct-2026 (ventana de los ATN): la fuente accesible solo da acumulados por ejercicio. Las bases mensuales (credito-mensual en dgsiaf-repo.mecon.gob.ar) siguen bloqueadas y la API /api/v1/credito pide un token personal. 2025 es el último período de 12 meses completo por provincia y coincide con el año del denominador. 2026 va como acumulado al 18/11/2026 (antes, al 04/11/2026 y al 23/10/2026).",
   "control_2026_10_30": "Presupuesto Abierto (¿Dónde se gasta?, servicio 325, programa 19, actividad 21), consultado el 30/10/2026: el ATN pagado de 2026 sigue en 184.000 millones, igual que el acumulado ene-sep. No se registran giros de ATN en octubre hasta la última actualización de la fuente; octubre no se carga hasta que termine el mes y lo confirme una segunda fuente.",
-  "actualizado": "2026-11-20",
+  "actualizado": "2026-11-27",
   "control_2026_11_06": "Presupuesto Abierto (rest-api/ejercicio/allForVisualizaciones: ejercicio 2026 actualizado el 04/11/2026), consultado el 06/11/2026: ATN pagado 2026 = 197.500 millones (184.000 a septiembre + 13.500 en Chaco 4.000, Corrientes 3.500, Entre Ríos 3.000 y Misiones 3.000). Economis (03/11/2026) informa que en octubre no hubo ATN pagados y que esos montos se devengaron el 30/10 y se pagan en noviembre. Se carga oct-2026 = 0 en las 24 jurisdicciones; los 13.500 van a nov-2026 cuando cierre el mes.",
   "control_2026_11_13": "Presupuesto Abierto (rest-api/ejercicio/allForVisualizaciones: ejercicio 2026 actualizado el 11/11/2026), consultado el 13/11/2026: ATN pagado 2026 = 197.500 millones, sin cambios desde el 04/11 (no hubo otros giros de ATN hasta la última actualización). La distribución de los 13.500 pagados a comienzos de noviembre (Chaco 4.000, Corrientes 3.500, Entre Ríos 3.000, Misiones 3.000) la confirman Politikon Chaco (Diario Río Negro/NA, 04/11; El Argentino Diario, 05/11) y Argañaraz (Economis, 04/11), y coincide provincia por provincia con Presupuesto Abierto. Se carga en atn.nov_2026_parcial_millones de cada provincia. Noviembre no cerró: la ventana de 12 meses (nov-2025 a oct-2026), total_12m_millones y los indicadores no cambian. Al cierre de noviembre, la ventana pasa a dic-2025 a nov-2026 (sale nov-2025, que es 0 en las 24).",
-  "control_2026_11_20": "Presupuesto Abierto (rest-api/ejercicio/allForVisualizaciones: ejercicio 2026 actualizado el 18/11/2026), consultado el 20/11/2026: ATN pagado 2026 = 197.500 millones, sin cambios desde el 04/11; coincide provincia por provincia con acumulado_2026_al_11_11_millones. No hubo otros giros de ATN hasta la última actualización de la fuente, y la búsqueda en prensa (13 al 20/11) no encontró giros nuevos: solo notas sobre los 13.500 de comienzos de noviembre. Noviembre no cerró: la ventana de 12 meses (nov-2025 a oct-2026), total_12m_millones y los indicadores atn_* no cambian. Se actualizó el acumulado TNA 2026 al 18/11/2026 (1.103.931,4 millones; antes 1.097.403,1 al 04/11) y se recalcularon participacion_2026_pct y discrecionales_2026_acum_*. La cifra de TNA de octubre (89.259) queda confirmada con Politikon Chaco (Contexto Tucumán, 04/11/2026)."
+  "control_2026_11_20": "Presupuesto Abierto (rest-api/ejercicio/allForVisualizaciones: ejercicio 2026 actualizado el 18/11/2026), consultado el 20/11/2026: ATN pagado 2026 = 197.500 millones, sin cambios desde el 04/11; coincide provincia por provincia con acumulado_2026_al_11_11_millones. No hubo otros giros de ATN hasta la última actualización de la fuente, y la búsqueda en prensa (13 al 20/11) no encontró giros nuevos: solo notas sobre los 13.500 de comienzos de noviembre. Noviembre no cerró: la ventana de 12 meses (nov-2025 a oct-2026), total_12m_millones y los indicadores atn_* no cambian. Se actualizó el acumulado TNA 2026 al 18/11/2026 (1.103.931,4 millones; antes 1.097.403,1 al 04/11) y se recalcularon participacion_2026_pct y discrecionales_2026_acum_*. La cifra de TNA de octubre (89.259) queda confirmada con Politikon Chaco (Contexto Tucumán, 04/11/2026).",
+  "control_2026_11_27": "Presupuesto Abierto (rest-api/ejercicio/allForVisualizaciones: ejercicio 2026 actualizado el 25/11/2026), consultado el 27/11/2026: ATN pagado 2026 = 199.500 millones (197.500 al 18/11). La diferencia es un giro de 2.000 millones a Santa Cruz (acumulado 2026: 8.000; antes 6.000), que se suma a su parcial de noviembre. Las demás provincias coinciden con acumulado_2026_al_11_11_millones. La búsqueda en prensa no se pudo hacer en este corte (cupo de búsquedas agotado): el giro a Santa Cruz no tiene confirmación periodística. Noviembre no cerró: la ventana de 12 meses (nov-2025 a oct-2026), total_12m_millones y los indicadores atn_* no cambian. El acumulado de TNA 2026 no se actualizó en este corte (sigue al 18/11/2026)."
  },
  "totales_nacionales": {
   "atn_12m_millones": 260000,
@@ -159,9 +160,9 @@
    "nota": "Oct-2026: 0 pagado. 13.500 devengados el 30/10 y pagados a comienzos de noviembre."
   },
   "atn_2026_nov_parcial_millones": {
-   "valor": 13500,
-   "al": "2026-11-11",
-   "detalle": "Chaco 4.000, Corrientes 3.500, Entre Ríos 3.000 y Misiones 3.000 (devengados el 30/10, pagados a comienzos de noviembre)",
+   "valor": 15500,
+   "al": "2026-11-25",
+   "detalle": "Chaco 4.000, Corrientes 3.500, Entre Ríos 3.000 y Misiones 3.000 (devengados el 30/10, pagados a comienzos de noviembre) y Santa Cruz 2.000 (aparece en Presupuesto Abierto con datos al 25/11; sin confirmación periodística)",
    "acumulado_2026_al_11_11_millones": 197500,
    "fuentes": [
     {
@@ -183,9 +184,15 @@
      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 11/11/2026)",
      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
      "fecha": "2026-11-13"
+    },
+    {
+     "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 25/11/2026)",
+     "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+     "fecha": "2026-11-27"
     }
    ],
-   "nota": "Economis titula «9.500 millones a tres provincias» porque deja afuera a Chaco en el título; el cuerpo de la nota da los cuatro montos (13.500). El Argentino Diario y Diario Río Negro (Politikon) informan 184.000 en los diez primeros meses de 2026 (18 % de los 1.204.482 millones recaudados por el fondo) y ningún giro en octubre."
+   "nota": "Economis titula «9.500 millones a tres provincias» porque deja afuera a Chaco en el título; el cuerpo de la nota da los cuatro montos (13.500). El Argentino Diario y Diario Río Negro (Politikon) informan 184.000 en los diez primeros meses de 2026 (18 % de los 1.204.482 millones recaudados por el fondo) y ningún giro en octubre.",
+   "acumulado_2026_al_25_11_millones": 199500
   }
  },
  "provincias": {
@@ -255,7 +262,7 @@
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -280,7 +287,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 0
+    "acumulado_2026_al_11_11_millones": 0,
+    "acumulado_2026_al_25_11_millones": 0
    },
    "tna": {
     "total_12m_millones": 483170.7,
@@ -480,7 +488,7 @@
     "acumulado_2026_ene_oct_millones": 18500,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -505,7 +513,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 18500
+    "acumulado_2026_al_11_11_millones": 18500,
+    "acumulado_2026_al_25_11_millones": 18500
    },
    "tna": {
     "total_12m_millones": 35011.5,
@@ -659,7 +668,7 @@
     ],
     "nov_2026_parcial_millones": {
      "valor": 4000,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -684,7 +693,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 14000
+    "acumulado_2026_al_11_11_millones": 14000,
+    "acumulado_2026_al_25_11_millones": 14000
    },
    "tna": {
     "total_12m_millones": 109493.4,
@@ -835,7 +845,7 @@
     "acumulado_2026_ene_oct_millones": 6500,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -860,7 +870,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 6500
+    "acumulado_2026_al_11_11_millones": 6500,
+    "acumulado_2026_al_25_11_millones": 6500
    },
    "tna": {
     "total_12m_millones": 23345.3,
@@ -1012,7 +1023,7 @@
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -1037,7 +1048,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 0
+    "acumulado_2026_al_11_11_millones": 0,
+    "acumulado_2026_al_25_11_millones": 0
    },
    "tna": {
     "total_12m_millones": 1172231.3,
@@ -1193,7 +1205,7 @@
     "acumulado_2026_ene_oct_millones": 5000,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -1218,7 +1230,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 5000
+    "acumulado_2026_al_11_11_millones": 5000,
+    "acumulado_2026_al_25_11_millones": 5000
    },
    "tna": {
     "total_12m_millones": 69339.7,
@@ -1384,7 +1397,7 @@
     ],
     "nov_2026_parcial_millones": {
      "valor": 3500,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -1409,7 +1422,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 22500
+    "acumulado_2026_al_11_11_millones": 22500,
+    "acumulado_2026_al_25_11_millones": 22500
    },
    "tna": {
     "total_12m_millones": 26708.6,
@@ -1582,7 +1596,7 @@
     ],
     "nov_2026_parcial_millones": {
      "valor": 3000,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -1607,7 +1621,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 18000
+    "acumulado_2026_al_11_11_millones": 18000,
+    "acumulado_2026_al_25_11_millones": 18000
    },
    "tna": {
     "total_12m_millones": 61960.3,
@@ -1775,7 +1790,7 @@
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -1800,7 +1815,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 0
+    "acumulado_2026_al_11_11_millones": 0,
+    "acumulado_2026_al_25_11_millones": 0
    },
    "tna": {
     "total_12m_millones": 16116.1,
@@ -1940,7 +1956,7 @@
     "acumulado_2026_ene_oct_millones": 13500,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -1965,7 +1981,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 13500
+    "acumulado_2026_al_11_11_millones": 13500,
+    "acumulado_2026_al_25_11_millones": 13500
    },
    "tna": {
     "total_12m_millones": 27876.1,
@@ -2116,7 +2133,7 @@
     "acumulado_2026_ene_oct_millones": 3500,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -2141,7 +2158,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 3500
+    "acumulado_2026_al_11_11_millones": 3500,
+    "acumulado_2026_al_25_11_millones": 3500
    },
    "tna": {
     "total_12m_millones": 6632.9,
@@ -2312,7 +2330,7 @@
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -2337,7 +2355,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 0
+    "acumulado_2026_al_11_11_millones": 0,
+    "acumulado_2026_al_25_11_millones": 0
    },
    "tna": {
     "total_12m_millones": 15025.2,
@@ -2500,7 +2519,7 @@
     "acumulado_2026_ene_oct_millones": 14000,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -2525,7 +2544,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 14000
+    "acumulado_2026_al_11_11_millones": 14000,
+    "acumulado_2026_al_25_11_millones": 14000
    },
    "tna": {
     "total_12m_millones": 22758.0,
@@ -2672,7 +2692,7 @@
     ],
     "nov_2026_parcial_millones": {
      "valor": 3000,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -2697,7 +2717,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 28000
+    "acumulado_2026_al_11_11_millones": 28000,
+    "acumulado_2026_al_25_11_millones": 28000
    },
    "tna": {
     "total_12m_millones": 32378.7,
@@ -2848,7 +2869,7 @@
     "acumulado_2026_ene_oct_millones": 12000,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -2873,7 +2894,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 12000
+    "acumulado_2026_al_11_11_millones": 12000,
+    "acumulado_2026_al_25_11_millones": 12000
    },
    "tna": {
     "total_12m_millones": 83103.4,
@@ -3035,7 +3057,7 @@
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -3060,7 +3082,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 0
+    "acumulado_2026_al_11_11_millones": 0,
+    "acumulado_2026_al_25_11_millones": 0
    },
    "tna": {
     "total_12m_millones": 12788.2,
@@ -3218,7 +3241,7 @@
     "acumulado_2026_ene_oct_millones": 18000,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -3243,7 +3266,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 18000
+    "acumulado_2026_al_11_11_millones": 18000,
+    "acumulado_2026_al_25_11_millones": 18000
    },
    "tna": {
     "total_12m_millones": 46570.8,
@@ -3394,7 +3418,7 @@
     "acumulado_2026_ene_oct_millones": 10000,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -3419,7 +3443,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 10000
+    "acumulado_2026_al_11_11_millones": 10000,
+    "acumulado_2026_al_25_11_millones": 10000
    },
    "tna": {
     "total_12m_millones": 17516.1,
@@ -3558,7 +3583,7 @@
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -3583,7 +3608,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 0
+    "acumulado_2026_al_11_11_millones": 0,
+    "acumulado_2026_al_25_11_millones": 0
    },
    "tna": {
     "total_12m_millones": 15605.2,
@@ -3722,8 +3748,8 @@
     ],
     "acumulado_2026_ene_oct_millones": 6000,
     "nov_2026_parcial_millones": {
-     "valor": 0,
-     "al": "2026-11-11",
+     "valor": 2000,
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -3745,10 +3771,16 @@
        "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 11/11/2026)",
        "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
        "fecha": "2026-11-13"
+      },
+      {
+       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 25/11/2026)",
+       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+       "fecha": "2026-11-27"
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 6000
+    "acumulado_2026_al_11_11_millones": 6000,
+    "acumulado_2026_al_25_11_millones": 8000
    },
    "tna": {
     "total_12m_millones": 45306.1,
@@ -3891,7 +3923,7 @@
     "acumulado_2026_ene_oct_millones": 8000,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -3916,7 +3948,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 8000
+    "acumulado_2026_al_11_11_millones": 8000,
+    "acumulado_2026_al_25_11_millones": 8000
    },
    "tna": {
     "total_12m_millones": 55112.7,
@@ -4108,7 +4141,7 @@
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -4133,7 +4166,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 0
+    "acumulado_2026_al_11_11_millones": 0,
+    "acumulado_2026_al_25_11_millones": 0
    },
    "tna": {
     "total_12m_millones": 26378.0,
@@ -4284,7 +4318,7 @@
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -4309,7 +4343,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 0
+    "acumulado_2026_al_11_11_millones": 0,
+    "acumulado_2026_al_25_11_millones": 0
    },
    "tna": {
     "total_12m_millones": 11264.8,
@@ -4462,7 +4497,7 @@
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
-     "al": "2026-11-11",
+     "al": "2026-11-25",
      "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
      "fuentes": [
       {
@@ -4487,7 +4522,8 @@
       }
      ]
     },
-    "acumulado_2026_al_11_11_millones": 0
+    "acumulado_2026_al_11_11_millones": 0,
+    "acumulado_2026_al_25_11_millones": 0
    },
    "tna": {
     "total_12m_millones": 74441.1,

@@ -130,3 +130,18 @@ Búsqueda del 14/11 al 20/11/2026.
 - **Causas sin cargar:** créditos del Banco Nación y Francisco Adorni, porque no se verificó su etapa actual.
 - **Transparencia:** tasa de denegaciones de la AAIP; DDJJ de Presti; titular de la SIGEN; responsable del recorte de acreditaciones en la visita papal.
 - **Fuentes que fallaron:** conclusion.com.ar (error del sitio, pedido de informes de Paulón) y eldestapeweb.com (bucle de redirección en la nota de FOPEA).
+
+## Corte del 27/11/2026
+Búsqueda del 21/11 al 27/11/2026, incompleta: se agotó el cupo de búsquedas web del turno.
+- **$LIBRA (imputación; sobreseimiento no firme):** el 24/11 Ledesma y Yacobucci rechazaron apartarse ([Ámbito](https://www.ambito.com/politica/casacion-confirmo-los-jueces-la-causa-libra-y-rechazo-los-cuestionamientos-n6348962), [El Argentino Diario](https://elargentinodiario.com.ar/politica/24/11/2026/libra-yacobucci-y-ledesma-rechazaron-las-recusaciones-y-siguen-en-la-causa/)); la decisión final la toma un tribunal ampliado ([Voces Críticas, 25/11](https://vocescriticas.com/noticias/2026/11/25/227895-caso-libra-los-jueces-recusados-se-aferran-al-expediente)), integrado según Examedia (26/11) con Petrone y Hornos junto a Slokar (una sola fuente). Sin resolución sobre la reapertura.
+- **ANDIS (procesamiento; en trámite):** indagatoria de Atchabahian el 24/11 (Perfil, una sola fuente). El pedido de sobreseimiento y nulidad de Spagnuolo sigue sin resolver.
+- **Harbour/Energía (denuncia):** El Esquiú (21/11) ubica la causa en el Juzgado Federal 11 con Pollicita; las notas anteriores hablaban de Lijo y Stornelli. Discrepancia anotada en `faltantes`.
+- **Espert, Adorni, Reidel, Banco Nación y Francisco Adorni:** sin novedades halladas.
+- **Designaciones:** pliegos aprobados el 26/11 por 67-0-0, sin total oficial (Parlamentario, Quórum). Corte, Procurador, AGN, SIGEN, Defensoría y ENRGE: sin novedades halladas.
+- **Incumplimientos:** art. 101: Santilli presentó su primer informe en el Senado el 25/11 (Elonce, Diario Río Negro, Diario Huarpe, Todo Jujuy); el conteo pasa a 8 informes en 27 meses de sesiones ordinarias (19 no presentados, cálculo propio). Ley 27.795: el fiscal de Cámara Rodrigo Cuesta dictaminó el 24/11 que el Decreto 759/2025 es inconstitucional (solo La Nación). Nueva ley de discapacidad: sin promulgación al 27/11.
+- **Transparencia:** se cargó el informe de Santilli. AAIP: sin noticias entre el 21 y el 27/11 (su página de noticias, último aviso del 16/11).
+
+### Pendientes
+- $LIBRA: decisión del tribunal ampliado, querella y reapertura. ANDIS: resto de las indagatorias y decisión de Lijo. Espert: Cámara de San Martín. Adorni: incompetencia.
+- Promulgación de la ley de discapacidad; Sala III sobre la Ley 27.795.
+- Reidel, Banco Nación, Francisco Adorni, organismos de control, declaraciones juradas y prensa acreditada: no se pudieron buscar a fondo.

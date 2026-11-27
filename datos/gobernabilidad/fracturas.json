@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Gobernabilidad: fracturas y tensiones en la coalición de gobierno",
-  "actualizado": "2026-11-20",
+  "actualizado": "2026-11-27",
   "periodo": "desde el 10/12/2023",
   "aviso": "Los hechos llevan fuente. 'estado', 'gravedad_sugerida' y 'estado_sugerido' son lectura propia y se indican como tal.",
   "criterio_gravedad": {
@@ -534,7 +534,7 @@
    ],
    "tipo": "aliados",
    "que_paso": "A menos de un mes del cierre de las sesiones ordinarias (30/11), la suspensión de las PASO 2027 sigue trabada en el Senado: LLA tiene 21 bancas y necesita 37 votos; según Los Andes habría acercado 11 de los 16 que le faltan, sin convertirlos en votos. Se oponen los radicales Abad, Kroneberger y Fama; los tres senadores del PRO tienen reparos; Jaldo rechaza la suspensión; Mendoza no definió su voto y Cornejo busca garantías sobre la candidatura de Luis Petri (el 29/10 dijo que «peor es elegir mal»); Sáenz y Passalacqua condicionan su apoyo a obras y decisiones económicas.",
-   "estado": "abierta (el 17/11 la comisión pasó a cuarto intermedio sin firmas; el 18/11 hubo dictamen con 11 firmas, tres de ellas en disidencia (Fama, parcial; Espínola y Vigo, simple), después de que el oficialismo retirara las listas colectoras, que resistían el PRO y parte de la UCR. El 17/11 el PRO resolvió acompañar la suspensión. Sesión prevista para el 26/11; hacen falta 37 votos y al corte no estaban confirmados)",
+   "estado": "cerrada (acuerdo: el 26/11 el Senado dio media sanción a la suspensión de las PASO por 43-29, con los votos de LLA, la UCR, el PRO, Provincias Unidas, Movimiento por Misiones, Moveré, Corroza, Terenzi y Royón; se retiraron las colectoras. Lectura propia: el obstáculo en el Senado quedó resuelto; falta Diputados)",
    "gravedad_sugerida": 2,
    "criterio": "Traba una ley prioritaria por la resistencia de aliados (UCR, PRO y gobernadores), sin ruptura de bloque.",
    "fuentes": [
@@ -546,7 +546,10 @@
     "https://www.parlamentario.com/2026/11/17/se-dilata-la-firma-del-dictamen-de-la-reforma-electoral-en-el-senado/",
     "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD",
     "https://diariopanorama.com/noticia/573444/gobierno-logro-dictamen-para-suspender-paso-2027-senado-debatira-reforma-electoral-proximo-jueves",
-    "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU"
+    "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU",
+    "https://www.parlamentario.com/2026/11/26/el-senado-aprobo-la-reforma-electoral-con-la-suspension-de-las-paso-para-2027/",
+    "https://www.ambito.com/politica/el-senado-vuelve-sesionar-aprobar-y-girar-diputados-la-eliminacion-las-paso-n6349308",
+    "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
    ]
   },
   {
@@ -560,7 +563,7 @@
    ],
    "tipo": "aliados",
    "que_paso": "El Presupuesto 2027 sigue sin dictamen en Diputados. Además de los pedidos del PRO, la UCR reclama más fondos para universidades y discapacidad y mantener la actualización automática de la AUH; Provincias Unidas cuestiona el aumento de los subsidios al transporte del AMBA, y los bloques provinciales piden fondos para las cajas previsionales no transferidas. Una fuente oficial describió la discusión como «en un limbo» y sostuvo que la meta fiscal es innegociable para el Presidente. El dictamen pasó a noviembre (se mencionan el 11 o el 17/11) y la sesión prevista para el 18/11 podría correrse al 25/11.",
-   "estado": "abierta (el 17/11 hubo dictamen de mayoría con 27 firmas: 20 de LLA y 7 aliados, cinco con disidencias parciales; la UCR firmó sin disidencias aunque el monto para universidades quedó en $7,3 billones. Provincias Unidas no firmó y el 18/11 dejó sin quórum otra sesión, ver 2026-11-18. Sesión prevista para el 25/11)",
+   "estado": "abierta (el 26-27/11 Diputados dio media sanción al Presupuesto 2027 por 137-111-3, pero el oficialismo perdió el capítulo de universidades y el de INTA, INTI, SENASA y CONICET con votos de aliados; ver 2026-11-26. Falta el Senado, previsto para mediados de diciembre)",
    "gravedad_sugerida": 2,
    "criterio": "Condiciona una ley clave (dictamen postergado) por reclamos de varios aliados, sin ruptura de bloque ni voto en contra.",
    "fuentes": [
@@ -571,7 +574,9 @@
     "https://www.parlamentario.com/2026/11/12/los-aliados-le-piden-cambios-al-gobierno-por-la-ley-malvinas-y-ratificaron-el-cronograma-del-presupuesto-2027/",
     "https://www.perfil.com/politica/la-libertad-avanza-logro-negociar-y-avanzar-en-un-acuerdo-politico-con-el-pro-para-conseguir-apoyo-al-presupuesto-2027-en-el-congreso-aB2YL0o24Z4Z",
     "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/",
-    "https://www.perfil.com/noticias/amp/politica/discapacidad-rutas-y-universidades-el-gobierno-cedio-ante-sus-aliados-para-conseguir-dictamen-del-presupuesto-2027-avmeu3P1XoeP.phtml"
+    "https://www.perfil.com/noticias/amp/politica/discapacidad-rutas-y-universidades-el-gobierno-cedio-ante-sus-aliados-para-conseguir-dictamen-del-presupuesto-2027-avmeu3P1XoeP.phtml",
+    "https://www.infobae.com/politica/2026/11/27/el-gobierno-logro-aprobar-el-presupuesto-en-diputados-pero-tuvo-que-aumentar-los-fondos-para-las-universidades/",
+    "https://www.eldiarioar.com/politica/presupuesto-2027-tuvo-media-sancion-diputados-oposicion-logro-mayor-aumento-universidades-conicet-inti-inta-senasa_1_13697975.html"
    ]
   },
   {
@@ -583,7 +588,7 @@
    ],
    "tipo": "partido",
    "que_paso": "Milei compartió en sus historias de Instagram la frase «Hay gente dispuesta a hundir el barco cuando se da cuenta que no podrá ser el capitán», que fuentes oficiales y la prensa leyeron como un mensaje a Bullrich. La senadora venía marcando diferencias con la Casa Rosada (la declaración jurada de Adorni y la estrategia con las leyes de Discapacidad, Tierras y Presupuesto) y difundió una foto con unos 15 dirigentes de su corriente; se suspendió la última reunión de la mesa política. Según Los Andes (que cita a Clarín), el sector de Karina Milei habló de sacarla de la jefatura del bloque y su entorno respondió que no se sintió aludida. Al mismo tiempo, Martín Menem le trasladó a Bullrich parte de la responsabilidad por la demora en suspender las PASO; ella sostiene que el Gobierno todavía no tiene los votos.",
-   "estado": "abierta (Bullrich volvió a la mesa política de Karina Milei el 17/11, la primera en tres semanas, y el 18/11 firmó el dictamen de la reforma electoral; el 15/11 Gerardo Milman, de su entorno, calificó de inconstitucionales las colectoras para senadores, que luego se retiraron del proyecto)",
+   "estado": "abierta (Bullrich volvió a la mesa política de Karina Milei el 17/11, la primera en tres semanas, y el 18/11 firmó el dictamen de la reforma electoral; el 15/11 Gerardo Milman, de su entorno, calificó de inconstitucionales las colectoras para senadores, que luego se retiraron del proyecto. El 24/11 participó de la mesa política convocada por Karina Milei (Crónica) y el 27/11 dijo en radio Mitre que «no me puede pedir que me baje de algo que yo nunca me subí», en referencia a una candidatura que Karina Milei le habría pedido bajar, trascendido que ella niega (réplica de Examedia de una nota de TN; una sola fuente))",
    "gravedad_sugerida": 2,
    "criterio": "Choque público entre el Presidente y la jefa del bloque oficialista del Senado, que afecta la conducción de un bloque legislativo en plena negociación de leyes clave, sin ruptura formal del bloque.",
    "fuentes": [
@@ -593,7 +598,9 @@
     "https://infogoya.com/senado-el-gobierno-presiona-a-bullrich-para-suspender-las-paso-pero-dudan-de-que-esten-los-votos-necesarios/",
     "https://perfil.com/politica/tension-en-el-gobierno-por-las-paso-bullrich-vuelve-a-la-mesa-politica-de-karina-milei-pero-rechaza-las-colectoras-a3Pvj4p5Vxpz",
     "https://www.diariopanorama.com/noticia/573258/con-patricia-bullrich-presente-karina-milei-reune-mesa-politica-medio-diferencias-internas",
-    "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD"
+    "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD",
+    "https://www.cronica.com.ar/politica/la-mesa/",
+    "https://examedia.com.ar/portada/post/88316763"
    ]
   },
   {
@@ -606,30 +613,55 @@
    ],
    "tipo": "gobernadores",
    "que_paso": "Se cayó por falta de quórum la sesión especial de Diputados convocada por el oficialismo para tratar la ley Malvinas y la reforma de la Carta Orgánica del Banco Central: hubo 126 presentes y hacían falta 129. Los diputados de Provincias Unidas que responden a Llaryora y Pullaro entraron al recinto pero no se sentaron; tampoco dieron quórum el MID y, según Perfil, los diputados catamarqueños de Jalil. Provincias Unidas lo atribuyó a la disputa por la cuarta banca de Diputados en el Consejo de la Magistratura (reclama el lugar para Juan Brügge frente a un acuerdo LLA–PRO), al freno de la ley de biocombustibles y a reclamos no atendidos en el Presupuesto 2027. Scaglia: «No dimos quórum porque también marcamos límites al gobierno cuando tocan intereses de nuestras provincias».",
-   "estado": "abierta",
+   "estado": "abierta (el 26/11 Provincias Unidas, Catamarca, Tucumán y San Juan dieron quórum para el Presupuesto, según La Posta Diario; los reclamos por biocombustibles, cajas previsionales y el Consejo de la Magistratura siguen sin resolverse, y los diputados de Llaryora y Pullaro votaron contra el texto oficial de universidades)",
    "gravedad_sugerida": 2,
    "criterio": "Bloques de gobernadores que suelen acompañar dejan sin quórum una sesión pedida por el oficialismo, con impacto legislativo concreto, sin ruptura formal.",
    "fuentes": [
     "https://www.contextotucuman.com/nota/428774/diputados-el-oficialismo-no-consiguio-quorum-y-se-cayo-la-sesion-por-la-ley-malvinas-y-la-reforma-del-banco-central.html",
     "https://perfil.com/cordoba/llaryora-y-pullaro-dejaron-al-gobierno-sin-quorum-en-diputados-y-endurecieron-sus-reclamos-asstd5X43x3c",
     "https://perfil.com/politica/la-pelea-por-el-consejo-de-la-magistratura-biocombustibles-y-quejas-de-los-aliados-por-que-se-cayo-la-sesion-de-la-ley-malvinas-aEdaW8m56MUP",
-    "https://www.ellitoral.com/politica/provinciasunidas-leydebiocombustibles-giselascaglia-quorum-santafe-biocombustibles_0_HTFjVxey0K.html"
+    "https://www.ellitoral.com/politica/provinciasunidas-leydebiocombustibles-giselascaglia-quorum-santafe-biocombustibles_0_HTFjVxey0K.html",
+    "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
+    "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/"
    ],
    "nota": "La ausencia de los diputados de Catamarca sale solo de Perfil (18/11). La frase «Que sepan que no tienen el quórum sin nosotros» la atribuye Perfil Córdoba a un dirigente sin nombre y no se usa como cita."
+  },
+  {
+   "fecha": "2026-11-26",
+   "actores": [
+    "Provincias Unidas (diputados de Pullaro y Llaryora)",
+    "Argentina Federal (Salta y Misiones)",
+    "Diputados de Jaldo, Jalil y Sáenz",
+    "Convicción Federal",
+    "Unión por la Patria",
+    "La Libertad Avanza (Martín Menem)"
+   ],
+   "tipo": "aliados",
+   "que_paso": "En la sesión que dio media sanción al Presupuesto 2027 (137-111-3, en la madrugada del 27/11), el oficialismo perdió dos capítulos con votos de aliados: se rechazó su texto para universidades ($7,35 billones) por 121-130 y se aprobó el texto opositor de $11 billones (138-109 según Infobae y Diagonales; 136-111 tras dos rectificaciones según La Nación); también cayó el capítulo de INTA, INTI, SENASA y CONICET. Según El Cronista, votaron el texto opositor Argentina Federal, los diputados de Pullaro y Llaryora, Convicción Federal y los bloques de Jaldo, Jalil y Sáenz. A pedido de los aliados se retiró el artículo que eliminaba la actualización de la AUH (Infobae). El gobierno busca restituir la cifra en el Senado y evitar un veto.",
+   "estado": "abierta",
+   "gravedad_sugerida": 2,
+   "criterio": "Aliados y bloques de gobernadores que dieron quórum votan contra el oficialismo en un capítulo clave de una ley prioritaria, con impacto legislativo concreto, sin ruptura formal.",
+   "fuentes": [
+    "https://www.infobae.com/politica/2026/11/27/el-gobierno-logro-aprobar-el-presupuesto-en-diputados-pero-tuvo-que-aumentar-los-fondos-para-las-universidades/",
+    "https://www.eldiarioar.com/politica/presupuesto-2027-tuvo-media-sancion-diputados-oposicion-logro-mayor-aumento-universidades-conicet-inti-inta-senasa_1_13697975.html",
+    "https://www.perfil.com/politica/el-oficialismo-consiguio-aprobar-el-presupuesto-2027-en-diputados-pero-perdio-un-articulo-clave-vinculado-a-las-universidades-aMsXP9X6HTdR",
+    "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/"
+   ],
+   "nota": "La lista de quiénes votaron el texto opositor sale de una sola fuente (El Cronista, 27/11). No se encontró la votación nominal: la de La Nación abrió sin la tabla."
   }
  ],
  "relaciones": [
   {
    "actor": "Vicepresidenta",
    "estado_sugerido": "ruptura",
-   "lectura": "Lectura propia: el Presidente la definió como 'opositora' y la relación no tuvo recomposición desde 2025. En la recepción al papa León XIV (08/11/2026) coincidieron, pero Milei bajó del escenario sin saludarla y al día siguiente ella dijo que no recibió la acreditación para la misa (la Casa Rosada sostiene que la invitación se cursó el 04/11).",
+   "lectura": "Lectura propia: el Presidente la definió como 'opositora' y la relación no tuvo recomposición desde 2025. En la recepción al papa León XIV (08/11/2026) coincidieron, pero Milei bajó del escenario sin saludarla y al día siguiente ella dijo que no recibió la acreditación para la misa (la Casa Rosada sostiene que la invitación se cursó el 04/11). El 25-26/11 cuestionó en público el viaje de Milei a Paraguay durante la sesión de las PASO.",
    "ultimo_hecho": {
-    "fecha": "2026-11-08",
-    "hecho": "En el acto con León XIV en el Palacio Libertad, Milei bajó del escenario sin saludar a Villarruel, que lo esperaba al pie de la escalinata; el Papa sí la saludó. El 09/11 ella dijo en X: «Nunca recibimos el QR para poder ingresar a los distintos controles de seguridad» de la misa; la Casa Rosada respondió que la invitación se envió el 04/11.",
-    "fuente": "https://www.infobae.com/politica/2026/11/09/la-foto-de-unidad-la-multiplicidad-de-lecturas-del-mensaje-y-un-desplante-de-milei-lo-que-dejo-el-acto-de-leon-xiv-en-el-palacio-libertad/",
+    "fecha": "2026-11-26",
+    "hecho": "El 25/11 Villarruel escribió en X que no presidiría la sesión del Senado por «el 48 viaje al exterior del presidente»; el 26/11 sostuvo que el viaje de Milei a Paraguay buscó que ella no tuviera que desempatar. Según Crónica, en la Casa Rosada desestimaron el planteo y admitieron falta de confianza en ella. La sesión la presidió Abdala.",
+    "fuente": "https://www.cronica.com.ar/politica/milei-se-reunioo-con-pedro-alliana-en-paraguay-y-victoria-villa/",
     "fuentes": [
-     "https://www.infobae.com/politica/2026/11/09/la-foto-de-unidad-la-multiplicidad-de-lecturas-del-mensaje-y-un-desplante-de-milei-lo-que-dejo-el-acto-de-leon-xiv-en-el-palacio-libertad/",
-     "https://diariohoy.net/politica/el-papa-fue-testigo-de-la-pelea-entre-milei-y-villarruel-290083"
+     "https://www.eldestapeweb.com/politica/villarruel-pidio-apruebe-ley-ludopatia-cruzo-milei-viaje-48-2026112515470",
+     "https://www.cronica.com.ar/politica/milei-se-reunioo-con-pedro-alliana-en-paraguay-y-victoria-villa/"
     ]
    }
   },
@@ -648,12 +680,12 @@
    "estado_sugerido": "tensión",
    "lectura": "Lectura propia: disputa Karina Milei–Santiago Caputo y fricción con Bullrich, sin rupturas formales de bloque en 2026. En noviembre la tensión con Bullrich se hizo pública (el mensaje de Milei sobre «hundir el barco», 11/11), pero el 17/11 volvió a la mesa política y el 18/11 firmó el dictamen de las PASO. La ley Malvinas, impulsada por Santiago Caputo, quedó sin tratar el 18/11 y Perfil recoge reproches entre diputados libertarios por la caída de la sesión.",
    "ultimo_hecho": {
-    "fecha": "2026-11-17",
-    "hecho": "Patricia Bullrich volvió a la mesa política que encabeza Karina Milei en Casa Rosada, la primera reunión en tres semanas, con el Presupuesto 2027, la reforma electoral y las extraordinarias en agenda. Dos días antes, Gerardo Milman, de su entorno, había calificado de inconstitucionales las colectoras para senadores.",
-    "fuente": "https://perfil.com/politica/tension-en-el-gobierno-por-las-paso-bullrich-vuelve-a-la-mesa-politica-de-karina-milei-pero-rechaza-las-colectoras-a3Pvj4p5Vxpz",
+    "fecha": "2026-11-27",
+    "hecho": "Tras la mesa política del 24/11 convocada por Karina Milei (Crónica), Bullrich dijo en radio Mitre: «No me puede pedir que me baje de algo que yo nunca me subí» y «Nunca me gustó el verticalismo» (réplica de Examedia de una nota de TN; una sola fuente).",
+    "fuente": "https://examedia.com.ar/portada/post/88316763",
     "fuentes": [
-     "https://perfil.com/politica/tension-en-el-gobierno-por-las-paso-bullrich-vuelve-a-la-mesa-politica-de-karina-milei-pero-rechaza-las-colectoras-a3Pvj4p5Vxpz",
-     "https://www.diariopanorama.com/noticia/573258/con-patricia-bullrich-presente-karina-milei-reune-mesa-politica-medio-diferencias-internas"
+     "https://www.cronica.com.ar/politica/la-mesa/",
+     "https://examedia.com.ar/portada/post/88316763"
     ]
    },
    "nota": "Las notas de Perfil (16/11) y Diario Panorama (17/11) anticipan la reunión del 17/11 con la presencia de Bullrich confirmada; no se encontró una crónica posterior con lo resuelto."
@@ -663,13 +695,13 @@
    "estado_sugerido": "tensión",
    "lectura": "Lectura propia: vota con el gobierno las leyes clave, pero la relación política se rompió en julio y no hay acuerdo electoral para 2027 (el 02/11 postergó esa definición). En noviembre cerró el acuerdo por el Presupuesto 2027 (firmó el dictamen del 17/11 con disidencias parciales) y el 17/11 cambió de postura y resolvió acompañar la suspensión de las PASO, con la condición de aprobar Ficha Limpia. En Diputados disputa con Provincias Unidas la cuarta banca del Consejo de la Magistratura.",
    "ultimo_hecho": {
-    "fecha": "2026-11-17",
-    "hecho": "Tras una reunión virtual de la Mesa Ejecutiva que encabezó Mauricio Macri, con Jorge Macri, Frigerio, Torres, Ritondo y Goerling, el PRO anunció que acompaña la suspensión de las PASO y la designación de los parlamentarios del Mercosur por Diputados, y que «es fundamental avanzar con la aprobación de Ficha Limpia». El mismo día sus diputados firmaron el dictamen del Presupuesto 2027 con disidencias parciales.",
-    "fuente": "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU",
+    "fecha": "2026-11-26",
+    "hecho": "Sus senadores (Cristina, Goerling Lara y Huala) votaron la suspensión de las PASO y sus diputados acompañaron el Presupuesto 2027. Según Infobae, el acuerdo incluye regularizar la deuda de coparticipación con CABA (no figura en el texto), prorrogar el régimen autopartista hasta 2032 y más transparencia en las concesiones viales.",
+    "fuente": "https://www.infobae.com/politica/2026/11/26/negociaciones-contrarreloj-el-gobierno-cede-con-los-aliados-para-conseguir-el-quorum-en-ambas-camaras/",
     "fuentes": [
-     "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU",
-     "https://www.iprofesional.com/politica/469347-macri-confirmo-que-el-pro-apoyara-la-suspension-de-las-paso",
-     "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
+     "https://www.infobae.com/politica/2026/11/26/negociaciones-contrarreloj-el-gobierno-cede-con-los-aliados-para-conseguir-el-quorum-en-ambas-camaras/",
+     "https://www.lanacion.com.ar/politica/diputados-en-medio-de-intensas-negociaciones-el-gobierno-confia-en-obtener-la-media-sancion-del-nid26112026/",
+     "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
     ]
    }
   },
@@ -678,12 +710,13 @@
    "estado_sugerido": "tensión",
    "lectura": "Lectura propia: los gobernadores radicales acompañan 'con matices'; un sector del partido busca candidato propio para 2027. El 17/11 la diputada Verasay firmó sin disidencias el dictamen del Presupuesto 2027, aunque universidades quedó en $7,3 billones (los rectores pedían $11 billones). En el Senado, Vischi y Suárez firmaron el dictamen de suspensión de las PASO tras el retiro de las colectoras; Fama firmó en disidencia parcial y Abad y Kroneberger seguían en contra según la prensa.",
    "ultimo_hecho": {
-    "fecha": "2026-11-18",
-    "hecho": "Los senadores radicales Eduardo Vischi y Rodolfo Suárez firmaron el dictamen de la reforma electoral que suspende las PASO 2027, después de que LLA retirara las listas colectoras; Flavio Fama firmó en disidencia parcial.",
-    "fuente": "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD",
+    "fecha": "2026-11-26",
+    "hecho": "Los diez senadores radicales votaron la suspensión de las PASO (incluidos Abad, Kroneberger y Fama, que se oponían a comienzos de noviembre). En Diputados, el Comité Nacional pidió rechazar el Presupuesto, pero la jefa del bloque, Pamela Verasay, había firmado el dictamen sin disidencias (Infobae); el texto opositor de universidades que se aprobó es de la radical Mariela Coletta (El Cronista).",
+    "fuente": "https://www.infobae.com/politica/2026/11/26/negociaciones-contrarreloj-el-gobierno-cede-con-los-aliados-para-conseguir-el-quorum-en-ambas-camaras/",
     "fuentes": [
-     "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD",
-     "https://diariopanorama.com/noticia/573444/gobierno-logro-dictamen-para-suspender-paso-2027-senado-debatira-reforma-electoral-proximo-jueves"
+     "https://www.infobae.com/politica/2026/11/26/negociaciones-contrarreloj-el-gobierno-cede-con-los-aliados-para-conseguir-el-quorum-en-ambas-camaras/",
+     "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/",
+     "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
     ]
    }
   },
@@ -692,14 +725,14 @@
    "estado_sugerido": "alineado",
    "lectura": "Lectura propia: negocian el Presupuesto 2027 y la suspensión de las PASO; el apoyo es transaccional (fondos, deudas, obras y regímenes como biocombustibles) y no es parejo. El 17/11 firmaron el dictamen del Presupuesto, con disidencias, los bloques de Catamarca, Tucumán (Independencia) y el MID, y sin disidencias el de San Juan; Provincias Unidas (Llaryora, Pullaro y otros) no firmó y el 18/11 dejó sin quórum una sesión del oficialismo. En el Senado, la suspensión de las PASO tuvo dictamen el 18/11, pero los 37 votos siguen sin asegurar; Jaldo sigue en contra. La postura de cada gobernador está en la sección Afinidades.",
    "ultimo_hecho": {
-    "fecha": "2026-11-18",
-    "hecho": "Se cayó por falta de quórum (126 de 129) la sesión de Diputados por la ley Malvinas y la reforma del Banco Central: los diputados de Provincias Unidas de Llaryora y Pullaro no se sentaron, en reclamo por el Consejo de la Magistratura, la ley de biocombustibles y el Presupuesto 2027; tampoco dieron quórum el MID y los diputados de Jalil.",
-    "fuente": "https://perfil.com/politica/la-pelea-por-el-consejo-de-la-magistratura-biocombustibles-y-quejas-de-los-aliados-por-que-se-cayo-la-sesion-de-la-ley-malvinas-aEdaW8m56MUP",
+    "fecha": "2026-11-26",
+    "hecho": "Los bloques de Provincias Unidas, Catamarca, Tucumán y San Juan dieron quórum para el Presupuesto 2027 (La Posta Diario), pero varios votaron el texto opositor de universidades (El Cronista). El mismo día Caputo anunció créditos de Fonplata con garantía nacional por US$347 millones para Catamarca, Chaco, Jujuy y Río Negro (El Economista, El Argentino Diario).",
+    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
     "fuentes": [
-     "https://perfil.com/politica/la-pelea-por-el-consejo-de-la-magistratura-biocombustibles-y-quejas-de-los-aliados-por-que-se-cayo-la-sesion-de-la-ley-malvinas-aEdaW8m56MUP",
-     "https://www.contextotucuman.com/nota/428774/diputados-el-oficialismo-no-consiguio-quorum-y-se-cayo-la-sesion-por-la-ley-malvinas-y-la-reforma-del-banco-central.html",
-     "https://perfil.com/cordoba/llaryora-y-pullaro-dejaron-al-gobierno-sin-quorum-en-diputados-y-endurecieron-sus-reclamos-asstd5X43x3c",
-     "https://www.ellitoral.com/politica/provinciasunidas-leydebiocombustibles-giselascaglia-quorum-santafe-biocombustibles_0_HTFjVxey0K.html"
+     "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
+     "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/",
+     "https://eleconomista.com.ar/economia/caputo-anuncio-una-lluvia-dolares-cuales-son-cuatro-provincias-beneficiadas-cuanto-recibira-cada-una-n99942",
+     "https://elargentinodiario.com.ar/politica/26/11/2026/caputo-anuncio-cuatro-creditos-de-fonplata-por-us347-millones-para-provincias/"
     ]
    }
   },
@@ -708,27 +741,31 @@
    "estado_sugerido": "ruptura",
    "lectura": "Lectura propia, sobre todo por el eje con Kicillof: varias demandas ante la Corte Suprema. El grupo es heterogéneo.",
    "ultimo_hecho": {
-    "fecha": "2026-10-30",
-    "hecho": "La Corte Suprema aceptó su competencia en la demanda de Buenos Aires por la eliminación del Fondo Compensador del transporte del interior (DNU 280/2024) y le dio a la Nación 60 días para responder. El 28/10, Milei criticó a Quintela en Catamarca («La Rioja no tiene ni un proyecto productivo») y el 04/11 Insfrán cuestionó al Presidente («se la pasa afuera»).",
-    "fuente": "https://www.eltribuno.com/nacionales/2026-10-30-16-18-0-la-corte-suprema-interviene-en-la-disputa-entre-javier-milei-y-axel-kicillof-por-los-subsidios-al-transporte",
+    "fecha": "2026-11-26",
+    "hecho": "Los senadores del interbloque justicialista, el Frente Cívico por Santiago y Convicción Federal votaron contra la suspensión de las PASO; en su informe del 25/11 Santilli criticó a Kicillof por el reclamo de coparticipación.",
+    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
     "fuentes": [
-     "https://www.eltribuno.com/nacionales/2026-10-30-16-18-0-la-corte-suprema-interviene-en-la-disputa-entre-javier-milei-y-axel-kicillof-por-los-subsidios-al-transporte",
-     "https://www.inforegion.com.ar/2026/10/30/la-corte-intimo-a-milei-por-un-reclamo-de-la-provincia/",
-     "https://laredlarioja.com.ar/milei-apunto-contra-quintela-la-rioja-no-tiene-ni-un-proyecto-productivo/",
-     "https://www.eldestapeweb.com/informacion-general/acto-inauguracion-obra-publica-insfran-cruzo-milei-cuestiono-modelo-pais-pasa-afuera-2026114202958"
+     "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+     "https://www.rionegro.com.ar/politica/en-vivo-diego-santilli-da-su-primer-informe-en-el-senado-en-una-semana-clave-para-el-gobierno-en-el-congreso-4813146/"
     ]
    }
   },
   {
    "actor": "CGT y sindicatos",
    "estado_sugerido": "ruptura",
-   "lectura": "Lectura propia: cuatro paros generales y diálogo congelado desde mayo de 2026; en octubre la CGT bajó la intensidad (archivó el quinto paro). Tras la visita de León XIV retomó el plan de protesta: según La Noticia Web (20/11), su mesa chica resolvió marchar el 26/11 a la Superintendencia de Servicios de Salud por la crisis de las obras sociales y prepara para mediados de diciembre un cese de dos a cuatro horas con asambleas, sin fecha fijada. Las CTA y los gremios docentes y universitarios siguen con paros.",
+   "lectura": "Lectura propia: cuatro paros generales y diálogo congelado desde mayo de 2026; en octubre la CGT bajó la intensidad (archivó el quinto paro). Tras la visita de León XIV retomó el plan de protesta: marchó el 26/11 a la Superintendencia de Servicios de Salud por la crisis de las obras sociales y anunció un cese de 4 horas con asambleas para la primera quincena de diciembre, sin fecha fijada y sin paro general. Las CTA y los gremios docentes y universitarios siguen con paros.",
    "ultimo_hecho": {
-    "fecha": "2026-10-28",
-    "hecho": "La CGT archivó el quinto paro general y evalúa un paro de 2 a 4 horas y un acto en un estadio antes de fin de año.",
-    "fuente": "https://www.infobae.com/politica/2026/10/28/sin-paros-generales-y-con-un-acto-en-una-cancha-la-nueva-estrategia-de-la-cgt-que-pone-en-la-mira-tanto-al-gobierno-como-al-pj/"
+    "fecha": "2026-11-26",
+    "hecho": "La CGT marchó a la Superintendencia de Servicios de Salud por la crisis de las obras sociales, sin paro (La Gaceta, Ámbito). Anunció para la primera quincena de diciembre un cese de actividades de 4 horas con asambleas en los lugares de trabajo, sin paro general (Perfil, 25/11; Infobae, 23/11).",
+    "fuente": "https://www.lagaceta.com.ar/nota/1164443/politica/cgt-marcho-crisis-obras-sociales-acuso-al-gobierno-robarse-plata-trabajadores.html",
+    "fuentes": [
+     "https://www.lagaceta.com.ar/nota/1164443/politica/cgt-marcho-crisis-obras-sociales-acuso-al-gobierno-robarse-plata-trabajadores.html",
+     "https://www.ambito.com/politica/la-cgt-denuncio-desfinanciamiento-obras-sociales-pero-el-gobierno-lo-nego-no-son-numeros-reales-n6349873",
+     "https://perfil.com/politica/la-cgt-activa-una-agenda-de-protestas-en-la-calle-contra-el-gobierno-aR3m04h5jN8O",
+     "https://www.infobae.com/politica/2026/11/23/agitado-debate-en-la-cgt-sobre-la-nueva-modalidad-de-protesta-que-estrenaran-en-diciembre/"
+    ]
    },
-   "nota": "La marcha del 26/11 y el cese de diciembre salen de una sola fuente con nombres (La Noticia Web, 20/11/2026: https://www.lanoticiaweb.com.ar/la-cgt-prepara-una-nueva-marcha-para-el-26-de-noviembre-y-una-medida-de-fuerza-para-diciembre/); Radio Dos (20/11, vía Minuto Uno e InfoGremiales: https://www.radiodos.com.ar/217423-la-cgt-anuncio-un-paro-general-antes-de-fin-de-ano-cese-de-actividades-de-2-o-3-horas-por-turno) habla de un cese de 2 o 3 horas por turno «antes de fin de año» citando fuentes sin nombre. No se cargó como hecho del timeline hasta que haya convocatoria formal o una segunda fuente. La nota de El Destape (20/11) sobre el paro de dos horas no abrió (redirección en bucle)."
+   "nota": "El cese de diciembre: 4 horas según Perfil (25/11) e Infobae (23/11), que habla además de un «agitado debate» interno con fuentes sin nombre. La franja horaria no está definida."
   }
  ],
  "indicadores": {

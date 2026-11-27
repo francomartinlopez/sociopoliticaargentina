@@ -67,3 +67,12 @@ Consulta: 25/10/2026. Archivo: `estado.json`.
 - **Vacantes:** no hay medición posterior al 18/10.
 - **Pliegos aprobados en 2026:** sigue sin cerrarse la cifra (170 a 177). No hubo sesiones con pliegos judiciales entre el 28/08 y el 20/11.
 - **Tanda de fines de octubre:** no está claro si las 29 postulaciones del 19/11 son esa misma tanda (27, 28 o 30 pliegos) o incluyen otras.
+
+## Corte del 27/11/2026
+- **Sesión del 26/11:** el Senado aprobó por 67-0-0 un paquete de pliegos judiciales, del Ministerio Público y diplomáticos ([Parlamentario](https://www.parlamentario.com/2026/11/26/el-senado-aprobo-mas-de-medio-centenar-de-pliegos-diplomaticos-judiciales-y-del-ministerio-publico/), [Quórum](https://revistaquorum.com.ar/2026/11/26/el-senado-aprobo-los-pliegos-de-jueces-conjueces-fiscales-y-defensores-publicos/), Radio Franca y La Capital). No hay total oficial y las listas no coinciden. Se cargó en `sesiones_senado`; no se suma a los totales de 2026.
+- **Audiencia del 27/11:** última del período ordinario, sin dictámenes ([Parlamentario](https://www.parlamentario.com/2026/11/27/comision-de-acuerdos-se-cerraron-las-audiencias-publicas-del-periodo-ordinario/)).
+- **Corte Suprema y Procurador:** sin novedades halladas.
+
+### Pendientes
+- Número de pliegos aprobados el 26/11 (acta o lista oficial del Senado).
+- Vacantes: sin medición posterior al 18/10.

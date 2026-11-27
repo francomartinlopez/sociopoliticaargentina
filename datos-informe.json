@@ -1,12 +1,12 @@
 {
  "web": "Monitor Sociopolítico",
  "version": "1.3",
- "generado": "2026-11-25T14:06:24-03:00",
+ "generado": "2026-11-27T20:14:24-03:00",
  "indicadores": [
   {
    "id": "conflictividad-mes-nacional",
    "nombre": "Conflictos relevados en el mes · total del país",
-   "valor": 34,
+   "valor": 37,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
@@ -42,7 +42,7 @@
     },
     {
      "fecha": "2026-03-31",
-     "valor": 29
+     "valor": 32
     },
     {
      "fecha": "2026-04-30",
@@ -50,7 +50,7 @@
     },
     {
      "fecha": "2026-05-31",
-     "valor": 19
+     "valor": 20
     },
     {
      "fecha": "2026-06-30",
@@ -70,11 +70,11 @@
     },
     {
      "fecha": "2026-10-31",
-     "valor": 34
+     "valor": 37
     }
    ],
    "variacion": {
-    "valor": 26,
+    "valor": 29,
     "unidad": "hechos",
     "contra": "mes anterior"
    }
@@ -82,7 +82,7 @@
   {
    "id": "conflictividad-mes-buenos-aires",
    "nombre": "Conflictos relevados en el mes · Buenos Aires",
-   "valor": 5,
+   "valor": 6,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
@@ -146,11 +146,11 @@
     },
     {
      "fecha": "2026-10-31",
-     "valor": 5
+     "valor": 6
     }
    ],
    "variacion": {
-    "valor": 5,
+    "valor": 6,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -610,7 +610,7 @@
     },
     {
      "fecha": "2026-03-31",
-     "valor": 1
+     "valor": 3
     },
     {
      "fecha": "2026-04-30",
@@ -902,7 +902,7 @@
   {
    "id": "conflictividad-mes-la-pampa",
    "nombre": "Conflictos relevados en el mes · La Pampa",
-   "valor": 0,
+   "valor": 1,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
@@ -966,11 +966,11 @@
     },
     {
      "fecha": "2026-10-31",
-     "valor": 0
+     "valor": 1
     }
    ],
    "variacion": {
-    "valor": 0,
+    "valor": 1,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -1028,7 +1028,7 @@
     },
     {
      "fecha": "2026-05-31",
-     "valor": 1
+     "valor": 2
     },
     {
      "fecha": "2026-06-30",
@@ -1594,7 +1594,7 @@
     },
     {
      "fecha": "2026-03-31",
-     "valor": 0
+     "valor": 1
     },
     {
      "fecha": "2026-04-30",
@@ -1722,7 +1722,7 @@
   {
    "id": "conflictividad-mes-santa-fe",
    "nombre": "Conflictos relevados en el mes · Santa Fe",
-   "valor": 2,
+   "valor": 3,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
@@ -1786,11 +1786,11 @@
     },
     {
      "fecha": "2026-10-31",
-     "valor": 2
+     "valor": 3
     }
    ],
    "variacion": {
-    "valor": 2,
+    "valor": 3,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -2050,7 +2050,7 @@
   {
    "id": "conflictividad-mes-rubro-industria",
    "nombre": "Conflictos relevados en el mes · Industria",
-   "valor": 1,
+   "valor": 2,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
@@ -2116,11 +2116,11 @@
     },
     {
      "fecha": "2026-10-31",
-     "valor": 1
+     "valor": 2
     }
    ],
    "variacion": {
-    "valor": 1,
+    "valor": 2,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -2134,7 +2134,7 @@
   {
    "id": "conflictividad-mes-rubro-agro",
    "nombre": "Conflictos relevados en el mes · Agro",
-   "valor": 0,
+   "valor": 1,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
@@ -2200,11 +2200,11 @@
     },
     {
      "fecha": "2026-10-31",
-     "valor": 0
+     "valor": 1
     }
    ],
    "variacion": {
-    "valor": -1,
+    "valor": 0,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -2554,6 +2554,44 @@
  ],
  "novedades": [
   {
+   "id": "2026-11-26-caba-marcha-de-la-cgt-a-la-superintendencia-de-servicios-de-salud-f66282",
+   "fecha_dato": "2026-11-26",
+   "titulo": "Movilización · Multisectorial · CABA",
+   "resumen": "La CGT marchó a la Superintendencia de Servicios de Salud (Bartolomé Mitre 400) por la crisis de las obras sociales sindicales y entregó un petitorio. Hablaron Cristian Jerónimo, Jorge Sola y Octavio Argüello; las columnas más visibles fueron las de UOCRA, Comercio y la CATT. El gobierno negó las cifras de desfinanciamiento.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "CABA",
+    "localidad": "CABA",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lagaceta.com.ar/nota/1164443/politica/cgt-marcho-crisis-obras-sociales-acuso-al-gobierno-robarse-plata-trabajadores.html"
+  },
+  {
+   "id": "2026-11-23-cordoba-toma-de-la-recapadora-neumaticos-ruiz-por-salarios-impagos-589fe7",
+   "fecha_dato": "2026-11-23",
+   "titulo": "Toma de empresa · Industria · Córdoba",
+   "resumen": "Treinta y un operarios tomaron la planta recapadora Neumáticos Ruiz, en la zona sur de la ciudad, para reclamar salarios impagos; es una nueva toma después de la de junio. Según Germán Silva (SUTNA Córdoba), la empresa rescindió 54 contratos.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Córdoba",
+    "localidad": "Córdoba",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://examedia.com.ar/portada/post/88315984"
+  },
+  {
    "id": "2026-11-16-bariloche-marcha-de-uthgra-3b5cb0",
    "fecha_dato": "2026-11-16",
    "titulo": "Movilización · Comercio y servicios · Bariloche (Río Negro)",
@@ -2592,6 +2630,26 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://www.infobae.com/politica/2026/11/16/una-denuncia-penal-y-acusaciones-sobre-la-marcha-de-gastronomicos-crece-la-pelea-entre-barrionuevo-y-pettovello/"
+  },
+  {
+   "id": "2026-11-12-anelo-toma-del-obrador-de-chediack-sobre-la-ruta-7-333fc1",
+   "fecha_dato": "2026-11-12",
+   "titulo": "Toma de empresa · Construcción · Añelo (Neuquén)",
+   "resumen": "Un grupo que dijo ser de la UOCRA de Rincón de los Sauces irrumpió en el obrador de la constructora Chediack, echó a los trabajadores y paralizó el asfaltado de la Ruta 7 para YPF.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Neuquén",
+    "localidad": "Añelo",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Construcción"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lmneuquen.com/neuquen/una-constructora-denuncio-que-la-uocra-tomo-su-obrador-la-ruta-7-y-paralizo-la-obra-asfalto-ypf-n1261381"
   },
   {
    "id": "2026-11-12-caba-paro-total-del-subte-y-el-premetro-eb6a81",
@@ -2634,6 +2692,26 @@
    "url": "https://www.lapiramide.net/noticias/2026/11/11/364931-trabajadores-de-granja-tres-arroyos-volvieron-al-monumento-urquiza-y-reclaman-el-pago-total-de-las-indemnizaciones"
   },
   {
+   "id": "2026-11-07-anelo-uocra-paraliza-la-obra-de-un-tanque-de-petroleo-para-ypf-en-loma-campana-1076e6",
+   "fecha_dato": "2026-11-07",
+   "titulo": "Paro · Construcción · Añelo (Neuquén)",
+   "resumen": "La UOCRA mantiene paralizada desde el 7/11 la construcción de un tanque que la contratista Buccolini SA hace para YPF en Vaca Muerta, porque no pagó la segunda quincena de octubre; el 16/11 el gremio pidió que YPF retenga lo que factura la contratista.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Neuquén",
+    "localidad": "Añelo",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Construcción"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lmneuquen.com/neuquen/se-paro-la-obra-un-tanque-petroleo-vaca-muerta-una-contratista-tiro-la-toalla-un-viejo-conflicto-n1262777"
+  },
+  {
    "id": "2026-11-04-la-banda-planta-de-pauny-d717df",
    "fecha_dato": "2026-11-04",
    "titulo": "Toma de empresa · Industria · La Banda (Santiago del Estero)",
@@ -2652,6 +2730,46 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://www.infobae.com/economia/2026/11/04/crisis-en-una-reconocida-fabrica-de-tractores-los-trabajadores-tomaron-las-plantas-y-exigen-el-pago-de-sueldos/"
+  },
+  {
+   "id": "2026-10-30-villa-constitucion-vigilia-de-trabajadores-despedidos-dentro-de-la-planta-de-plantium-7de4d7",
+   "fecha_dato": "2026-10-30",
+   "titulo": "Toma de empresa · Industria · Villa Constitución (Santa Fe)",
+   "resumen": "Tras recibir los telegramas de despido, los trabajadores de la fábrica de maquinaria agrícola Plantium se quedaron en vigilia dentro de la planta hasta el 3/11, por más de tres meses de sueldos adeudados; después siguió un acampe frente a la fábrica.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Santa Fe",
+    "localidad": "Villa Constitución",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.iprofesional.com/negocios/468190-plantium-acordo-pagar-salarios-adeudados-tras-despedir-a-100-despidos"
+  },
+  {
+   "id": "2026-10-28-la-plata-tractorazo-de-productores-horticolas-de-la-utt-frenado-en-44-y-186-7cbb65",
+   "fecha_dato": "2026-10-28",
+   "titulo": "Movilización · Agro · La Plata (Buenos Aires)",
+   "resumen": "Productores hortícolas de la UTT salieron en tractorazo hacia la Municipalidad para reclamar por el estado de los caminos rurales; la Patrulla Municipal y Control Urbano los frenaron en la avenida 44 y 186.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Buenos Aires",
+    "localidad": "La Plata",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Agro"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.laplata1.com/2026-10-28/productores-horticolas-de-la-plata-marcharan-con-un-tractorazo-al-municipio-por-el-estado-de-los-caminos-rurales-126876/"
   },
   {
    "id": "2026-10-23-san-fernando-frigorifico-ecocarnes-354795",

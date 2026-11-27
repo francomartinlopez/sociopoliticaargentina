@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Designaciones: Corte Suprema, pliegos judiciales y organismos de control",
-  "actualizado": "2026-11-20",
+  "actualizado": "2026-11-27",
   "relacion": "Los conteos de vacantes, pliegos y Corte salen de datos/justicia/estado.json (corte 13/11/2026). Este archivo agrega la cronología de las designaciones por decreto y los organismos de control."
  },
  "kpis": {
@@ -25,7 +25,7 @@
    "valor": 129,
    "fecha": "2026-08-27",
    "fuente_local": "datos/justicia/estado.json",
-   "nota": "La suma de sesiones da 141; ver nota_inconsistencia en estado.json."
+   "nota": "La suma de sesiones da 141 al 27/08; ver nota_inconsistencia en estado.json. El 26/11/2026 se aprobó otra tanda por 67-0-0, sin total oficial (más de 50 pliegos, incluidos diplomáticos): no se suma al valor hasta tener el número."
   },
   "pliegos_rechazados_desde_2023_12": {
    "valor": 2,
@@ -177,6 +177,15 @@
      "https://www.ambito.com/politica/sesion-senado-aprobar-discapacidad-patentes-y-la-ley-tierras-n6346844"
     ],
     "discrepancias": "Tamaño de la tanda: 29 postulaciones en la lista de Parlamentario; 27 en total según Examedia (Rafecas más otros 26) y Palabras del Derecho; unos 30 según Parlamentario del 06/11."
+   },
+   {
+    "fecha": "2026-11-26",
+    "hecho": "El Senado aprobó por 67-0-0 un paquete de pliegos judiciales, del Ministerio Público y diplomáticos (más de 50 según Parlamentario; sin total oficial), entre ellos el de Leonardo Toia, secretario del presidente de la Corte, Horacio Rosatti, para un juzgado contencioso administrativo federal.",
+    "fuentes": [
+     "https://www.parlamentario.com/2026/11/26/el-senado-aprobo-mas-de-medio-centenar-de-pliegos-diplomaticos-judiciales-y-del-ministerio-publico/",
+     "https://revistaquorum.com.ar/2026/11/26/el-senado-aprobo-los-pliegos-de-jueces-conjueces-fiscales-y-defensores-publicos/"
+    ],
+    "fuente_local": "datos/justicia/estado.json"
    }
   ]
  },
@@ -260,6 +269,7 @@
   "Número exacto de pliegos de la tanda del 30/10-03/11/2026: 29 en la lista de Parlamentario (19/11), 27 según Examedia y Palabras del Derecho.",
   "Cantidad exacta de pliegos aprobados el 16/07/2026: entre 29 y 36, según la fuente.",
   "Audiencia de Acuerdos del 17/11/2026: no se encontró cobertura; tampoco dictámenes de las audiencias del 17 y 18/11. Queda la del 27/11.",
-  "ENRGE: no se encontró designación de nuevo presidente tras el concurso abierto en julio de 2026."
+  "ENRGE: no se encontró designación de nuevo presidente tras el concurso abierto en julio de 2026.",
+  "Total de pliegos aprobados el 26/11/2026: las listas de Parlamentario y de Quórum no coinciden y no hay cifra oficial."
  ]
 }

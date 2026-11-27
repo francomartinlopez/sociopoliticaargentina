@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Incumplimientos legales: leyes no ejecutadas, fallos y plazos",
-  "actualizado": "2026-11-20",
+  "actualizado": "2026-11-27",
   "estados_posibles": [
    "vigente sin cumplir",
    "suspendida",
@@ -21,7 +21,7 @@
    "fecha": "2025-09-22",
    "ultima_novedad": {
     "fecha": "2026-11-19",
-    "hecho": "El Senado sancionó por unanimidad (71 votos; ausente con licencia Anabel Fernández Sagasti) la ley de Fortalecimiento, Sostenibilidad y Eficiencia Permanente del Sistema de Discapacidad, que ya tenía media sanción de Diputados (237-9-4, según Chequeado). Reemplaza el carácter transitorio de la emergencia de la Ley 27.793 (vence el 31/12/2026) por un régimen permanente: mantiene el nomenclador único con actualización automática de aranceles atada a la movilidad jubilatoria y obliga al Ejecutivo a presentar en 30 días un cronograma de pago de las deudas con prestadores, con un máximo de 90 días para regularizarlas (Minuto Uno). Alejandra Vigo objetó que no repara el atraso real de los aranceles, que estimó en casi 30 %. Falta la promulgación.",
+    "hecho": "El Senado sancionó por unanimidad (71 votos; ausente con licencia Anabel Fernández Sagasti) la ley de Fortalecimiento, Sostenibilidad y Eficiencia Permanente del Sistema de Discapacidad, que ya tenía media sanción de Diputados (237-9-4, según Chequeado). Reemplaza el carácter transitorio de la emergencia de la Ley 27.793 (vence el 31/12/2026) por un régimen permanente: mantiene el nomenclador único con actualización automática de aranceles atada a la movilidad jubilatoria y obliga al Ejecutivo a presentar en 30 días un cronograma de pago de las deudas con prestadores, con un máximo de 90 días para regularizarlas (Minuto Uno). Alejandra Vigo objetó que no repara el atraso real de los aranceles, que estimó en casi 30 %. Falta la promulgación. Al 27/11/2026 no se encontró la promulgación ni el número de la nueva ley.",
     "fuente": "https://www.ambito.com/politica/sesion-senado-aprobar-discapacidad-patentes-y-la-ley-tierras-n6346844"
    },
    "posicion_gobierno": "Aplicarla sin financiamiento pondría en riesgo la estabilidad fiscal; la ley no especifica fuentes de recursos (art. 38, Ley 24.156).",
@@ -46,9 +46,9 @@
    "estado_nota": "Sentencia de primera instancia del 06/10/2026, apelada por el Estado (recurso concedido con efecto suspensivo). La cautelar sigue formalmente vigente, pero el Gobierno sostiene que ya la cumplió y la Sala III tiene en trámite dos apelaciones sobre su ejecución y las multas a Santilli (suspendidas desde el 15/10). Al 20/11 no se encontró resolución de la Cámara.",
    "fecha": "2025-10-21",
    "ultima_novedad": {
-    "fecha": "2026-10-20",
-    "hecho": "La Sala III de la Cámara Contencioso Administrativo Federal admitió la queja del Estado y habilitó su apelación contra la decisión de Cormick de seguir ejecutando la cautelar; antes (15/10) había suspendido las multas diarias a Santilli. Antecedente que faltaba; se incorpora en el corte del 20/11/2026. Sin novedades judiciales entre el 14/11 y el 20/11.",
-    "fuente": "https://www.a24.com/politica/ley-financiamiento-universitario-la-justicia-acepto-una-nueva-apelacion-del-gobierno-n1608235"
+    "fecha": "2026-11-24",
+    "hecho": "El fiscal ante la Cámara Contencioso Administrativo Federal, Rodrigo Cuesta, dictaminó que el Decreto 759/2025 es inconstitucional y respaldó el fallo de Cormick que ordena aplicar la ley; resuelve la Sala III. Las multas diarias a Santilli siguen suspendidas. Una sola fuente (La Nación, 25/11). El 26-27/11 Diputados aprobó en el Presupuesto 2027 el texto opositor de $11 billones para universidades.",
+    "fuente": "https://www.lanacion.com.ar/sociedad/financiamiento-universitario-el-fiscal-de-camara-respaldo-el-fallo-que-ordena-aplicar-la-ley-nid25112026/"
    },
    "posicion_gobierno": "La ley no tiene fuente de financiamiento. En el juicio, el Estado sostuvo que el acuerdo salarial del 10/06/2026 dejó sin sustento la cautelar.",
    "fuentes": [
@@ -59,7 +59,8 @@
     "https://www.canal26.com/politica/2025/12/23/reves-para-milei-frenaron-el-decreto-del-gobierno-que-suspendia-la-ley-de-financiamiento-universitario/",
     "https://www.iprofesional.com/legales/466705-multas-gobierno-universidades-suspendida-respiro-inesperado",
     "https://www.a24.com/politica/ley-financiamiento-universitario-la-justicia-acepto-una-nueva-apelacion-del-gobierno-n1608235",
-    "https://www.ellitoral.com/politica/financiamiento-universitario-medida-cautelar-universidades-publicas-leydefinanciamientouniversitario-medidacautelar-martincormick-salariosdocentes-ministeriodecapitalhumano-becasestudiantiles_0_lEHKaDNIpq.html"
+    "https://www.ellitoral.com/politica/financiamiento-universitario-medida-cautelar-universidades-publicas-leydefinanciamientouniversitario-medidacautelar-martincormick-salariosdocentes-ministeriodecapitalhumano-becasestudiantiles_0_lEHKaDNIpq.html",
+    "https://www.lanacion.com.ar/sociedad/financiamiento-universitario-el-fiscal-de-camara-respaldo-el-fallo-que-ordena-aplicar-la-ley-nid25112026/"
    ]
   },
   {
@@ -90,19 +91,19 @@
    "id": "art-101-informes-jgm",
    "norma_o_fallo": "Art. 101 de la Constitución – informe mensual del jefe de Gabinete al Congreso",
    "que_establece": "El jefe de Gabinete 'debe concurrir al Congreso al menos una vez por mes', alternando las cámaras, durante las sesiones ordinarias (1 de marzo al 30 de noviembre). No prevé sanción.",
-   "que_hizo_el_gobierno": "Posse presentó 1 informe de 3 (33 %). Francos presentó 5 en 14 meses de sesiones ordinarias (36 %); su último informe en el Senado fue el 26/06/2025. Adorni presentó uno solo, en Diputados, el 29/04/2026, y nunca fue al Senado. Santilli, en funciones desde el 30/06/2026, no concurrió a ninguna cámara hasta el 20/10/2026.",
+   "que_hizo_el_gobierno": "Posse presentó 1 informe de 3 (33 %). Francos presentó 5 en 14 meses de sesiones ordinarias (36 %); su último informe en el Senado fue el 26/06/2025. Adorni presentó uno solo, en Diputados, el 29/04/2026, y nunca fue al Senado. Santilli, en funciones desde el 30/06/2026, presentó su primer informe en el Senado el 25/11/2026.",
    "estado": "vigente sin cumplir",
-   "fecha": "2026-10-28",
+   "fecha": "2026-11-25",
    "kpi": {
-    "informes_presentados_desde_2023_12": 7,
-    "meses_de_sesiones_ordinarias_hasta_2026_10": 26,
+    "informes_presentados_desde_2023_12": 8,
+    "meses_de_sesiones_ordinarias_hasta_2026_11": 27,
     "informes_no_presentados_estimados": 19,
-    "nota": "Cálculo propio: 9 meses en 2024, 9 en 2025 y 8 en 2026 (marzo a octubre), menos 7 informes (1+5+1+0). No descuenta prórrogas ni sesiones extraordinarias."
+    "nota": "Cálculo propio: 9 meses en 2024, 9 en 2025 y 9 en 2026 (marzo a noviembre), menos 8 informes (1+5+1+1). No descuenta prórrogas ni sesiones extraordinarias."
    },
    "ultima_novedad": {
-    "fecha": "2026-11-20",
-    "hecho": "Se confirmó para el miércoles 25/11 (desde las 15) el primer informe de Santilli en el Senado. Recibió 1.659 preguntas de doce bloques, agrupadas en 1.287 consultas (Perfil); Parlamentario habla de más de 1.600. Hasta el 20/11 no concurrió a ninguna cámara, por lo que el conteo no cambia.",
-    "fuente": "https://www.parlamentario.com/2026/11/20/santilli-dara-su-primer-informe-de-gestion-en-el-senado/"
+    "fecha": "2026-11-25",
+    "hecho": "Santilli presentó su primer informe de gestión en el Senado, desde las 15 y hasta las 22:07: respondió por escrito 1.287 consultas que agrupaban 1.659 preguntas de doce bloques, en un informe de 2.202 páginas. El número del informe no coincide entre medios (146 según Elonce, 147 según Diario Río Negro). Fue el primero de un jefe de Gabinete en el Senado desde el 26/06/2025.",
+    "fuente": "https://www.rionegro.com.ar/politica/en-vivo-diego-santilli-da-su-primer-informe-en-el-senado-en-una-semana-clave-para-el-gobierno-en-el-congreso-4813146/"
    },
    "posicion_gobierno": "El entorno de Santilli invoca su 'reciente desembarco en el ministerio'.",
    "fuentes": [
@@ -110,7 +111,10 @@
     "https://www.lanacion.com.ar/politica/crece-el-malestar-en-el-senado-por-la-demora-de-santilli-en-concurrir-a-brindar-su-informe-nid20102026/",
     "https://www.noticiasdelacalle.com.ar/noticias/2026/09/17/195202-el-pj-exige-que-santilli-vaya-al-senado-hace-15-meses-que-no-viene-un-jefe-de-gabinete",
     "https://www.parlamentario.com/2026/11/20/santilli-dara-su-primer-informe-de-gestion-en-el-senado/",
-    "https://www.perfil.com/politica/diego-santilli-llega-al-congreso-para-responder-1659-preguntas-sobre-la-gestion-de-javier-milei-aLVv39y4gnx4"
+    "https://www.perfil.com/politica/diego-santilli-llega-al-congreso-para-responder-1659-preguntas-sobre-la-gestion-de-javier-milei-aLVv39y4gnx4",
+    "https://www.elonce.com/politica/santilli-defendio-la-gestion-del-gobierno-en-el-senado-milei-esta-cambiando-la-argentina-para-siempre.htm",
+    "https://www.diariohuarpe.com/nota/diego-santilli-envio-al-senado-1-287-respuestas-antes-de-su-informe-2026112417430",
+    "https://www.todojujuy.com/pais/minuto-minuto-diego-santilli-presento-el-senado-su-primer-informe-como-jefe-de-gabinete-n299348"
    ]
   },
   {
@@ -135,6 +139,7 @@
   "Resolución del amparo colectivo del Garrahan sobre la Ley 27.796 (la emergencia ya venció el 21/10/2026): no se encontró al 20/11.",
   "Ley 27.795: no se encontró resolución de la Cámara (Sala III) sobre la apelación de la sentencia ni sobre la ejecución de la cautelar y las multas al 20/11.",
   "Nueva ley de discapacidad (sancionada el 19/11/2026): promulgación, número de ley y si deroga expresamente la Ley 27.793; cumplimiento de los plazos de pago a prestadores.",
-  "Informe de Santilli en el Senado previsto para el 25/11/2026: se actualizará el conteo del art. 101 si ocurre."
+  "Informe de Santilli en el Senado previsto para el 25/11/2026: se actualizará el conteo del art. 101 si ocurre.",
+  "Promulgación y número de la nueva ley de discapacidad (sancionada el 19/11/2026); fallo de la Sala III sobre la Ley 27.795."
  ]
 }

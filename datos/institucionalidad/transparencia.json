@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Falta de transparencia: acceso a la información, secreto, datos públicos y prensa",
-  "actualizado": "2026-11-20",
+  "actualizado": "2026-11-27",
   "tipos": [
    "Acceso a la información",
    "Secreto",
@@ -167,6 +167,18 @@
    "fuentes": [
     "https://www.perfil.com/politica/diego-santilli-llega-al-congreso-para-responder-1659-preguntas-sobre-la-gestion-de-javier-milei-aLVv39y4gnx4",
     "https://www.parlamentario.com/2026/11/20/santilli-dara-su-primer-informe-de-gestion-en-el-senado/"
+   ]
+  },
+  {
+   "fecha": "2026-11-25",
+   "hecho": "Santilli presentó su primer informe de gestión en el Senado: 1.287 respuestas a 1.659 preguntas de doce bloques, en 2.202 páginas (Diario Huarpe, 24/11; Diario Río Negro, 25/11). Fue el primer informe de un jefe de Gabinete en el Senado desde el 26/06/2025.",
+   "tipo": "Informes de gestión",
+   "que_establece_la_norma": "Art. 101 CN: el jefe de Gabinete debe concurrir al Congreso al menos una vez por mes, alternando las cámaras.",
+   "posicion_gobierno": "Santilli defendió la gestión: «Milei está cambiando la Argentina para siempre» (Elonce).",
+   "fuentes": [
+    "https://www.diariohuarpe.com/nota/diego-santilli-envio-al-senado-1-287-respuestas-antes-de-su-informe-2026112417430",
+    "https://www.rionegro.com.ar/politica/en-vivo-diego-santilli-da-su-primer-informe-en-el-senado-en-una-semana-clave-para-el-gobierno-en-el-congreso-4813146/",
+    "https://www.elonce.com/politica/santilli-defendio-la-gestion-del-gobierno-en-el-senado-milei-esta-cambiando-la-argentina-para-siempre.htm"
    ]
   }
  ],

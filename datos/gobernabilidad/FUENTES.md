@@ -112,3 +112,20 @@ Búsqueda del 14/11 al 20/11/2026 (WebSearch + WebFetch). Se agregó una entrada
 - **Renuncias:** no se encontraron salidas de primera o segunda línea entre el 14 y el 20/11.
 - **iProfesional (18/11)** sobre la caída de la sesión de Diputados no abrió (permiso no respondido); se usaron Perfil, Contexto Tucumán y El Litoral.
 - **Composición de Diputados en 2026:** sigue sin actualización.
+
+## Corte del 27/11/2026
+Búsqueda del 21/11 al 27/11/2026. Se agregó una entrada al timeline (34 en total), se actualizaron cuatro estados (uno pasó a cerrada) y seis relaciones.
+- **Nueva entrada (26/11, gravedad sugerida 2):** en la sesión del Presupuesto 2027 el oficialismo perdió el capítulo de universidades (su texto se rechazó 121-130 y se aprobó el opositor de $11 billones) y el de INTA, INTI, SENASA y CONICET, con votos de aliados y de bloques de gobernadores que habían dado quórum (Infobae, elDiarioAR, Perfil; quién votó qué, solo El Cronista).
+- **Estados actualizados (lectura propia):**
+  - PASO, 01/11: pasa a **cerrada (acuerdo)**. Media sanción en el Senado por 43-29 el 26/11.
+  - Presupuesto, 04/11: sigue abierta. Media sanción, con derrota en universidades; falta el Senado.
+  - Quórum, 18/11: sigue abierta. El 26/11 Provincias Unidas, Catamarca, Tucumán y San Juan dieron quórum (La Posta Diario), pero los reclamos siguen.
+  - Bullrich, 11/11: sigue abierta. Mesa política del 24/11 (Crónica) y declaraciones del 27/11 en radio Mitre (réplica de Examedia de TN, una sola fuente).
+- **Relaciones actualizadas:** Vicepresidenta (sesión del 26/11 y viaje de Milei a Paraguay: El Destape y Crónica), CGT (marcha del 26/11 y cese de 4 horas en diciembre: La Gaceta, Ámbito, Perfil e Infobae), PRO, UCR, gobernadores que negocian (Fonplata) y opositores, e interna de LLA.
+- **Fracturas abiertas:** 14, igual que el corte anterior.
+
+### Pendientes
+- Boletín Oficial del 21 al 27/11 (renuncias y designaciones) y titular actual del Ministerio del Interior: no se revisaron por el cupo de búsquedas web.
+- Rumor de salida de Luis Caputo: desmentido por Quirno (El Destape, 26/11), sin origen identificado; no se cargó.
+- Críticas anónimas de la Casa Rosada a Martín Menem (Infobae, 26/11): off the record, no se cargó.
+- Fecha concreta del cese de 4 horas de la CGT; decreto de extraordinarias.

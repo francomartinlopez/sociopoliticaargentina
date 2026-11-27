@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-11-20"
+  "actualizado": "2026-11-27"
  },
  "vacantes": {
   "ultimo": {
@@ -202,9 +202,21 @@
     "rechazados": 0,
     "detalle": "45 jueces, 9 fiscales, 12 defensores y 1 nuevo acuerdo. Bertuzzi aprobado 44-23 y Yadarola 66-0. El Senado lleva 129 pliegos aprobados en 2026.",
     "fuente": "https://www.diariojudicial.com/news-104263-mas-y-mas-pliegos"
+   },
+   {
+    "fecha": "2026-11-26",
+    "aprobados": "más de 50 (sin total oficial)",
+    "rechazados": 0,
+    "detalle": "Paquete de acuerdos aprobado por 67-0-0 con pliegos judiciales, del Ministerio Público y diplomáticos. Los listados no coinciden: en el de Parlamentario se cuentan unos 53 judiciales, 18 del Ministerio Público y 60 diplomáticos; en el de Quórum, 71 entre jueces, conjueces, fiscales y defensores (conteos propios de nombres). Incluye a Leonardo Toia (Juzgado Contencioso Administrativo Federal 7; secretario de Rosatti), Almeida Pons (Civil y Comercial Federal, Sala III), Rosalía Romero (Cámara del Trabajo, Sala VIII) y cinco jueces federales de garantías de Santa Fe. El pliego de Rafecas para Casación quedó para el año próximo. Falta que el Ejecutivo firme los decretos.",
+    "fuentes": [
+     "https://www.parlamentario.com/2026/11/26/el-senado-aprobo-mas-de-medio-centenar-de-pliegos-diplomaticos-judiciales-y-del-ministerio-publico/",
+     "https://revistaquorum.com.ar/2026/11/26/el-senado-aprobo-los-pliegos-de-jueces-conjueces-fiscales-y-defensores-publicos/",
+     "https://www.radiofrancafm.com.ar/2026/11/27/el-senado-aprobo-pliegos-de-jueces-y-cito-para-la-comision-de-acuerdos-a-magistrados-con-competencia-electoral/",
+     "https://www.lacapital.com.ar/politica/el-senado-aprobo-cinco-jueces-federales-santa-fe-n10294485.html"
+    ]
    }
   ],
-  "nota_inconsistencia": "Sesiones encontradas en 2026: 04/06 (74), 16/07 (29 a 36) y 27/08 (67), que suman entre 170 y 177, en línea con las 'unas 170 designaciones' que menciona Parlamentario (06 y 12/11/2026). La cifra de 129 aprobados al 27/08 que publicó la prensa no coincide con esa suma: puede deberse a cómo se cuentan conjueces y nuevos acuerdos. No se encontraron sesiones con pliegos judiciales aprobados entre el 28/08 y el 20/11/2026: en la sesión del 19/11 no se votaron pliegos judiciales (solo el ascenso del jefe de la Casa Militar, 59-3-1, según Diario Río Negro). A confirmar en senado.gob.ar.",
+  "nota_inconsistencia": "Sesiones encontradas en 2026: 04/06 (74), 16/07 (29 a 36) y 27/08 (67), que suman entre 170 y 177, en línea con las 'unas 170 designaciones' que menciona Parlamentario (06 y 12/11/2026). La cifra de 129 aprobados al 27/08 que publicó la prensa no coincide con esa suma: puede deberse a cómo se cuentan conjueces y nuevos acuerdos. No hubo sesiones con pliegos judiciales aprobados entre el 28/08 y el 25/11/2026 (el 19/11 solo se votó el ascenso del jefe de la Casa Militar, 59-3-1). El 26/11 se aprobó otra tanda por 67-0-0, sin total oficial (más de 50 pliegos entre judiciales, del Ministerio Público y diplomáticos). A confirmar en senado.gob.ar.",
   "designaciones": {
    "decretos_08_09_2026": 63,
    "acumulado_ultimo_anio_segun_mahiques": 166,
@@ -230,6 +242,11 @@
      "fecha": "2026-11-18",
      "detalle": "Segunda audiencia: expuso «una treintena» de postulantes a jueces, fiscales y defensores. También se pasaron a la firma los dictámenes de un centenar de ascensos diplomáticos.",
      "fuente": "https://www.parlamentario.com/2026/11/18/una-treintena-de-candidatos-al-poder-judicial-expusieron-en-el-senado/"
+    },
+    {
+     "fecha": "2026-11-27",
+     "detalle": "Última audiencia del período ordinario, presidida por Abad: expusieron Gassull (Juzgado Federal 1 de San Juan), Vallejos (Juzgado Federal 1 de Corrientes), Cascone (defensora), Belloqui (Tribunal Oral en lo Criminal y Correccional 22) y Garciarena (fiscal en Mendoza). No se firmaron dictámenes; los pliegos pasan a extraordinarias.",
+     "fuente": "https://www.parlamentario.com/2026/11/27/comision-de-acuerdos-se-cerraron-las-audiencias-publicas-del-periodo-ordinario/"
     }
    ],
    "nota_20_11": "Perfil (15/11) habla de 63 candidatos para el 17 y el 18/11, sobre todo del fuero del Trabajo, Civil y Comercial Federal, Contencioso Administrativo Federal, Seguridad Social y defensorías. Queda la audiencia del 27/11. No se informó fecha de sesión para votar estos pliegos."
