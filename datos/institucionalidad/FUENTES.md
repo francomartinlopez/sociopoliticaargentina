@@ -145,3 +145,17 @@ Búsqueda del 21/11 al 27/11/2026, incompleta: se agotó el cupo de búsquedas w
 - $LIBRA: decisión del tribunal ampliado, querella y reapertura. ANDIS: resto de las indagatorias y decisión de Lijo. Espert: Cámara de San Martín. Adorni: incompetencia.
 - Promulgación de la ley de discapacidad; Sala III sobre la Ley 27.795.
 - Reidel, Banco Nación, Francisco Adorni, organismos de control, declaraciones juradas y prensa acreditada: no se pudieron buscar a fondo.
+
+## Corte del 04/12/2026
+Búsqueda del 28/11 al 04/12/2026.
+- **$LIBRA (imputación; sobreseimiento no firme):** el 27/11 se sortearon Petrone y Hornos para integrar con Slokar el tribunal que resolverá las recusaciones de Ledesma y Yacobucci ([Perfil, 27/11](https://perfil.com/politica/causa-libra-designan-a-los-jueces-que-deben-definir-la-recusacion-contra-ledesma-y-yacobucci-aqqR14R3F73x)); pasa a tener dos fuentes. Sin decisión al 04/12.
+- **ANDIS, Espert, Adorni, Reidel, Banco Nación y Francisco Adorni:** sin novedades halladas en la semana.
+- **Harbour/Energía (denuncia):** La Política Online (01/10) ubica la causa (CFP 4810/2026) en el Federal 11 subrogado por Lijo, con Pollicita; Perfil (18/11) nombra a Stornelli. Discrepancia anotada en el caso y en `faltantes`.
+- **Denuncias sin avance:** se agregó la ampliación de la denuncia por el oro del BCRA (senadores Di Tullio, López y Soria, 01/12, con un informe de la AGN del 26/11; Parlamentario). Es solo una denuncia.
+- **Incumplimientos:** la ley de discapacidad no estaba promulgada al 30/11 (Base Infoleg act. 02/12, sin leyes publicadas en noviembre). Ley 27.795: la Cámara no resolvió; el gobierno espera el fallo antes de fin de año (Perfil, 27/11).
+- **Designaciones:** pliegos del 26/11 sin total oficial (Palabras del Derecho habla de 43 en el texto y su desglose suma 71). Corte, Procurador, AGN, SIGEN, Defensoría y ENRGE: sin novedades.
+- **Transparencia:** sin novedades halladas sobre la AAIP, declaraciones juradas ni prensa acreditada.
+
+### Pendientes
+- $LIBRA: decisión sobre las recusaciones y la reapertura. ANDIS: decisión de Lijo sobre el pedido de Spagnuolo. Espert: Cámara de San Martín. Adorni: incompetencia.
+- Promulgación de la ley de discapacidad; fallo de la Sala III sobre la Ley 27.795.

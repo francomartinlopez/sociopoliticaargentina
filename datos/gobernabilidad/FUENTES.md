@@ -129,3 +129,16 @@ Búsqueda del 21/11 al 27/11/2026. Se agregó una entrada al timeline (34 en tot
 - Rumor de salida de Luis Caputo: desmentido por Quirno (El Destape, 26/11), sin origen identificado; no se cargó.
 - Críticas anónimas de la Casa Rosada a Martín Menem (Infobae, 26/11): off the record, no se cargó.
 - Fecha concreta del cese de 4 horas de la CGT; decreto de extraordinarias.
+
+## Corte del 04/12/2026
+Búsqueda del 28/11 al 04/12/2026. Sin entradas nuevas en el timeline; se actualizaron dos estados y dos relaciones.
+- **Presupuesto (04/11):** sigue abierta. Perfil (27/11) informó que el gobierno buscaba bajar universidades a unos $9,5 billones en el Senado; Letra P (30/11, una sola fuente) que Bullrich y la bancada radical rechazaron cambiar el texto; Milei no descartó un veto (Perfil, 01/12). Comisión de Presupuesto del Senado convocada para el 03/12 y sesión prevista para el 17/12 (Parlamentario, 01/12).
+- **Sesión del 26/11:** se precisó la votación del texto universitario (138-109-4 en la mayoría de las fuentes).
+- **Relaciones actualizadas:** CGT (el Consejo Directivo fijó el 03/12 un cese de 4 horas para el lunes 21/12; la UTA no adhiere: Guau Formosa, Uno Santa Fe, Ámbito e iProfesional) y UCR (Letra P, 30/11).
+- **Ministerio del Interior:** no existe desde el Decreto 571/2026 (BO 03/07/2026); sus funciones pasaron a la Jefatura de Gabinete de Diego Santilli, con una Vicejefatura de Interior a cargo de Gustavo Coria (Decreto 575/2026) ([Infobae, 03/07/2026](https://www.infobae.com/politica/2026/07/03/el-gobierno-elimino-el-ministerio-del-interior-y-santilli-absorbera-sus-funciones-bajo-la-jefatura-de-gabinete/)). Estaba pendiente.
+- **Fracturas abiertas:** 14, igual que el corte anterior.
+
+### Pendientes
+- Revisión completa del Boletín Oficial del 21/11 al 04/12 (renuncias y designaciones): solo se halló la Resolución 2028/2026 de Economía sobre la firma de la Coordinación de Energía y Minería tras la salida de Daniel González (Ámbito, 27/11, una sola fuente).
+- Rumores sobre la continuidad de Luis Caputo (Ámbito, 29/11): interpretación del medio, no se cargó.
+- Hechos de la semana de la vicepresidenta: no se encontraron.

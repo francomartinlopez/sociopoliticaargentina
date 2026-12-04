@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Falta de transparencia: acceso a la información, secreto, datos públicos y prensa",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-04",
   "tipos": [
    "Acceso a la información",
    "Secreto",
@@ -32,10 +32,11 @@
    "id": "informes_jgm_no_presentados",
    "label": "Informes del jefe de Gabinete al Congreso no presentados",
    "valor": 19,
-   "nota": "Cálculo propio: 26 meses de sesiones ordinarias (mar. 2024 – oct. 2026) menos 7 informes presentados (Posse 1, Francos 5, Adorni 1, Santilli 0). No incluye noviembre de 2026: se recalcula tras el informe previsto para el 25/11. Ver incumplimientos.json.",
+   "nota": "Cálculo propio: 27 meses de sesiones ordinarias (mar. 2024 – nov. 2026) menos 8 informes presentados (Posse 1, Francos 5, Adorni 1, Santilli 1: Senado, 25/11/2026). Ver incumplimientos.json. Nota corregida en el corte del 04/12/2026: el valor ya era 19, pero el texto seguía describiendo el conteo anterior.",
    "fuentes": [
     "https://chequeado.com/el-explicador/manuel-adorni-ira-por-primera-vez-al-congreso-los-jefes-de-gabinete-que-mas-cumplieron-con-esta-obligacion-constitucional/",
-    "https://www.lanacion.com.ar/politica/crece-el-malestar-en-el-senado-por-la-demora-de-santilli-en-concurrir-a-brindar-su-informe-nid20102026/"
+    "https://www.lanacion.com.ar/politica/crece-el-malestar-en-el-senado-por-la-demora-de-santilli-en-concurrir-a-brindar-su-informe-nid20102026/",
+    "https://chequeado.com/el-explicador/santilli-va-hoy-al-congreso-por-primera-vez-debia-asistir-5-veces-y-esta-entre-los-jefes-de-gabinete-con-menor-cumplimiento/"
    ]
   },
   {

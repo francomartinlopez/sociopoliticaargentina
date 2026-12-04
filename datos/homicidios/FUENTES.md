@@ -38,3 +38,6 @@ Por eso las cifras vienen de prensa que cita el SNIC y de la serie de datos.gob.
 
 ## Corte del 27/11/2026
 - **Sin cambios en las cifras.** La página del informe SNIC no abrió y la búsqueda web no se pudo hacer por el cupo de búsquedas del turno. Se actualizó `meta.actualizado` y se agregó `meta.control_2026_11_27`.
+
+## Corte del 04/12/2026
+- **Sin cambios en las cifras.** No se buscó un informe SNIC nuevo en este corte. Se actualizó `meta.actualizado` y se agregó `meta.control_2026_12_04`.

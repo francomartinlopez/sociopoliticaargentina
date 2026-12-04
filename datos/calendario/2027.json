@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-04",
   "descripcion": "Elecciones 2027: calendario nacional y qué elige cada distrito. Ver FUENTES.md."
  },
  "nacional": {
@@ -8,7 +8,7 @@
    "estado": "vigentes por ley; suspensión con media sanción del Senado (falta Diputados)",
    "fecha_legal": "2027-08-08",
    "regla": "Ley 26.571: segundo domingo de agosto del año de la elección nacional.",
-   "det": "Al 27/11/2026 no hay ley que suspenda las PASO 2027. El 26/11 el Senado aprobó en general, por 43 a 29 y sin abstenciones ni ausentes, el proyecto que suspende las PASO «durante el año 2027» (los candidatos se definen por las cartas orgánicas de cada partido y la Cámara Nacional Electoral publicará el calendario), deroga la veda, deja el debate presidencial obligatorio solo para el balotaje, incorpora Ficha Limpia y da a las provincias 90 días para adherir a la simultaneidad; las colectoras quedaron afuera (Parlamentario, Ámbito y La Nación, 26/11/2026). Pasa a Diputados, que necesita 129 votos y lo trataría en sesiones extraordinarias. Si no se sanciona una ley, se hacen el 8/8/2027.",
+   "det": "Al 04/12/2026 no hay ley que suspenda las PASO 2027. El 26/11 el Senado aprobó en general, por 43 a 29 y sin abstenciones ni ausentes, el proyecto que suspende las PASO «durante el año 2027» (los candidatos se definen por las cartas orgánicas de cada partido y la Cámara Nacional Electoral publicará el calendario), deroga la veda, deja el debate presidencial obligatorio solo para el balotaje, incorpora Ficha Limpia y da a las provincias 90 días para adherir a la simultaneidad; las colectoras quedaron afuera (Parlamentario, Ámbito y La Nación, 26/11/2026). Pasa a Diputados, que necesita 129 votos: está en el temario de extraordinarias (Decreto 1433/2026, BO 30/11/2026) y la sesión se prevé para el 15 o 16/12 (Parlamentario, 01/12/2026). Si no se sanciona una ley, se hacen el 8/8/2027.",
    "fuentes": [
     "https://www.parlamentario.com/2026/11/26/el-senado-aprobo-la-reforma-electoral-con-la-suspension-de-las-paso-para-2027/",
     "https://www.ambito.com/politica/el-senado-vuelve-sesionar-aprobar-y-girar-diputados-la-eliminacion-las-paso-n6349308",
@@ -31,7 +31,8 @@
     "https://perfil.com/politica/sin-paso-ni-debate-obligatorio-pero-con-ficha-limpia-y-avales-digitales-punto-por-punto-que-cambia-con-la-reforma-electoral-aSa4A3V8Q8zD",
     "https://diariopanorama.com/noticia/573444/gobierno-logro-dictamen-para-suspender-paso-2027-senado-debatira-reforma-electoral-proximo-jueves",
     "https://www.ellitoral.com/politica/reformaelectoral-senado-paso-patriciabullrich-josemayans-fichalimpia-javiermilei-ahora-hoy_0_NEoSF7H1yv.html",
-    "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU"
+    "https://perfil.com/politica/tras-la-reunion-de-la-mesa-que-encabezo-macri-el-pro-respalda-suspender-las-paso-y-pide-ficha-limpia-awvCk5K7QiFU",
+    "https://www.parlamentario.com/2026/12/01/diputados-preve-ir-dos-veces-al-recinto-este-mes-con-la-reforma-electoral-y-la-ley-malvinas-como-prioridades/"
    ]
   },
   "generales": {
@@ -886,10 +887,12 @@
    "gob": {
     "vota": true,
     "fecha": "2027-06-13",
-    "estado_fecha": "a confirmar",
+    "estado_fecha": "fijada",
     "desdobla": true,
-    "det": "Cronograma previsto: PASO provinciales 18/04/2027 y generales 13/06/2027. A confirmar: no se encontró el decreto de convocatoria firmado (consulta del 13/11/2026); según Infobae (13/11/2026), se firmaría hacia fin de año y Pullaro mantiene las PASO provinciales del 18/04. Nuevo Código Electoral aprobado por unanimidad (Senado, 27/08/2026), rige para 2027: mantiene las PASO, baja el piso para pasar a las generales de 1,5 % a 1 % del padrón, sube el piso para entrar a Diputados de 3 % a 4 % y obliga a debatir a los candidatos a gobernador.",
+    "det": "Fecha fijada por decreto de Pullaro (informado el 01/12/2026; el número no figura en las fuentes): PASO provinciales el 18/04/2027 y generales el 13/06/2027, con cierre de alianzas el 07/02 y de listas el 12/02/2027 (La Capital y Noticias NQN, 01/12/2026). Nuevo Código Electoral aprobado por unanimidad (Senado, 27/08/2026), rige para 2027: mantiene las PASO, baja el piso para pasar a las generales de 1,5 % a 1 % del padrón, sube el piso para entrar a Diputados de 3 % a 4 % y obliga a debatir a los candidatos a gobernador.",
     "fuentes": [
+     "https://www.lacapital.com.ar/c10295203",
+     "https://www.noticiasnqn.com.ar/noticias/2026/12/01/363036-santa-fe-ya-tiene-calendario-electoral-cuando-seran-las-paso-y-las-elecciones-generales-de-2027",
      "https://www.letrap.com.ar/politica/asi-sera-el-cronograma-electoral-santa-fe-2027-paso-el-18-abril-y-generales-el-13-junio-n5427251",
      "https://santafe.mitelefe.com/legislativas/santa-fe-tiene-nuevo-codigo-electoral-los-cambios-que-regiran-desde-2027-pid2564301",
      "https://www.infobae.com/politica/2026/11/13/hay-que-acelerar-el-gobierno-presiona-a-los-gobernadores-para-suspender-las-paso-y-define-el-calendario-electoral/"

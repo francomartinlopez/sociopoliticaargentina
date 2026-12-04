@@ -346,3 +346,23 @@ Actualizado: 2026-10-25. Esta sección completa los campos `tna` e `indicadores.
 - Al cierre de noviembre: pasar el mes a `por_mes_millones["2026-11"]`, mover la ventana a dic-2025–nov-2026 y recalcular los indicadores `atn_*`.
 - Actualizar el acumulado de TNA 2026 al 25/11.
 - Confirmar en prensa el ATN a Santa Cruz.
+
+## Corte del 04/12/2026 — senadores
+- **Sin votaciones nominales nuevas** (no hubo sesiones en el recinto entre el 28/11 y el 04/12). La votación del Senado sobre la Carta Orgánica del BCRA (24/09, 46-22) se cargó en `congreso/votaciones.json`, pero sin lista nominal no se computa.
+
+### Pendientes
+- Alta de Claudia López en la nómina; listas nominales de Propiedad Privada (19/11), Salud Mental (29/10) y Carta Orgánica del BCRA (24/09).
+
+## Corte del 04/12/2026 — gobernadores
+- **Sin cambios de categoría** (6 afines, 13 neutrales y 5 opositoras).
+- **Hechos cargados:** Córdoba y Santa Fe, biocombustibles en el temario de extraordinarias, según Tiempo Argentino por presión de los dos gobernadores (una sola fuente para el motivo; el temario lo confirma iProfesional); Santa Fe, calendario electoral 2027 por decreto (La Capital y Noticias NQN, 01/12).
+- **Sin hechos fechados en la semana** para Kicillof, Torres, Ziliotto, Quintela, Insfrán, Melella, Vidal, Zamora, Jorge Macri, Orrego, Valdés, Weretilneck y Frigerio.
+
+## Corte del 04/12/2026 — transferencias
+- **ATN, noviembre cerrado:** Presupuesto Abierto (ejercicio 2026 actualizado el 02/12/2026; consulta del 04/12 con el mismo endpoint y filtro) sigue dando 199.500 millones pagados en 2026, igual que al 25/11. Noviembre cierra con 15.500: Chaco 4.000, Corrientes 3.500, Entre Ríos 3.000, Misiones 3.000 y Santa Cruz 2.000. Se pasó a `por_mes_millones["2026-11"]`, se movió la ventana a dic-2025–nov-2026 (sale nov-2025, que era 0 en todas) y se recalcularon `atn_12m_millones` (275.500) y los indicadores `atn_*`.
+- **Devengado sin pagar:** 13.000 millones (Corrientes 2.000, Jujuy 2.000, Misiones 5.000 y Santa Fe 4.000). Con el criterio de octubre, se cargan en el mes en que se paguen. Sin confirmación periodística.
+- **TNA 2026:** no se actualizó (sigue al 18/11/2026).
+
+### Pendientes
+- Confirmar en prensa el ATN a Santa Cruz (noviembre) y los devengados de fines de noviembre.
+- Actualizar el acumulado de TNA 2026.

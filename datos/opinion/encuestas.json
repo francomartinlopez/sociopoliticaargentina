@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generado": "2026-11-27",
+  "generado": "2026-12-04",
   "periodo": [
    "2025-11-01",
-   "2026-11-27"
+   "2026-12-04"
   ],
   "criterio_inclusion": "Encuestas nacionales con al menos fechas de campo o n informados, de encuestadoras que publican ficha técnica. Cada número tiene URL y fecha de la fuente.",
   "metodo_promedio": "Promedio aritmético simple (sin ponderar por n ni por encuestadora) de aprobación y desaprobación de las encuestas con tipo_medicion='gestion' cuya fecha de fin de campo cae en el mes. Se excluyen: mediciones de imagen del presidente (Opina Argentina, Giacobbe), encuestas sin fecha de campo conocida, y olas sin cifras. Las olas de AtlasIntel y D'Alessio se asignan por fin de campo, no por el rótulo del informe (ver mes_etiqueta_informe). Redondeo a 1 decimal.",
@@ -18,10 +18,11 @@
    "Noviembre 2026: al corte del 20/11 hay tres encuestas con campo terminado en noviembre (AtlasIntel 5-9/11, ESPOP-UdeSA 4-12/11 y Equipo Mide 28/10-6/11). Mide no informa el modo de la encuesta. Giacobbe (28/10-2/11) mide solo imagen y queda fuera del promedio."
   ],
   "verificacion_2026_10_25": "Revisado contra las fuentes primarias: dalessio-2025-12 (PDF de D'Alessio: 23-28/12, n=1.000, 46/53) y atlas-2025-11 (Bloomberg Línea: 22-27/11, n=3.111, ±2, 42,6/52). Se agregaron zentrix-2025-12, zentrix-2026-08, zentrix-2026-09, pulso-2026-03 y zuban-2026-03; se completaron las fichas de mf-2026-07, zentrix-2026-07, espop-2026-10, zuban-2026-07 y zuban-2026-09.",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-04",
   "cambios_2026_11_06": "Se agregaron zentrix-2026-10, analogias-2026-10 y pulso-2026-10 (todas con campo en octubre). Octubre pasa de 5 a 8 encuestadoras. Sin encuestas con campo en noviembre.",
   "cambios_2026_11_13": "Se agregó atlas-2026-10w (campo 5 al 9/11, rotulada octubre). Noviembre entra en promedio_mensual con una sola encuestadora y alerta. Se corrigió la ficha de pulso-2026-10 (campo 10 al 17/10, 1.500 casos, online, ±3,0, según Perfil); sus cifras no cambian y octubre queda igual.",
-  "cambios_2026_11_20": "Se agregaron espop-2026-11 (campo 4 al 12/11, 34/62), mide-2026-10w (campo 28/10 al 6/11, rotulada octubre, 31/55) y giacobbe-2026-11 (solo imagen, fuera del promedio). Noviembre pasa de 1 a 3 encuestadoras: 33,7 % de aprobación y 59,2 % de desaprobación, sin alerta. Se sumaron a atlas-2026-10w la imagen de diez dirigentes más y Perfil como cruce de la ficha. Índice UTDT de noviembre: no publicado al 20/11."
+  "cambios_2026_11_20": "Se agregaron espop-2026-11 (campo 4 al 12/11, 34/62), mide-2026-10w (campo 28/10 al 6/11, rotulada octubre, 31/55) y giacobbe-2026-11 (solo imagen, fuera del promedio). Noviembre pasa de 1 a 3 encuestadoras: 33,7 % de aprobación y 59,2 % de desaprobación, sin alerta. Se sumaron a atlas-2026-10w la imagen de diez dirigentes más y Perfil como cruce de la ficha. Índice UTDT de noviembre: no publicado al 20/11.",
+  "cambios_2026_12_04": "Management & Fit nov-2026 entra al promedio: Noticias (01/12) confirma 37,6/58,1. Se agregó delfos-2026-11 (campo 21 al 25/11, 4.719 casos online, ±1,5; 36/62), fuera del promedio por tener una sola fuente. Noviembre queda con 5 encuestadoras: 33,8 % de aprobación y 59,1 % de desaprobación. Índice UTDT de diciembre: no publicado al 04/12. Sin olas de diciembre con ficha."
  },
  "promedio_mensual": [
   {
@@ -192,15 +193,16 @@
   },
   {
    "mes": "2026-11",
-   "aprobacion": 32.9,
-   "desaprobacion": 59.3,
-   "n_encuestas": 4,
-   "n_encuestadoras": 4,
+   "aprobacion": 33.8,
+   "desaprobacion": 59.1,
+   "n_encuestas": 5,
+   "n_encuestadoras": 5,
    "encuestas": [
     "atlas-2026-10w",
     "espop-2026-11",
     "mide-2026-10w",
-    "analogias-2026-11"
+    "analogias-2026-11",
+    "mfit-2026-11"
    ],
    "alerta": null
   }
@@ -3142,9 +3144,31 @@
    "fuente_fecha": "2026-11-26",
    "fuentes_cruce": [
     "https://www.perfil.com/politica/encuesta-como-ven-los-argentinos-una-posible-ruptura-entre-patricia-bullrich-con-la-libertad-avanza-arOp29E3Guhh",
-    "https://www.lacapital.com.ar/economia/la-desocupacion-se-consolida-como-la-principal-preocupacion-los-argentinos-n10294347.html"
+    "https://www.lacapital.com.ar/economia/la-desocupacion-se-consolida-como-la-principal-preocupacion-los-argentinos-n10294347.html",
+    "https://noticias.perfil.com/noticias/politica/encuesta-solo-el-182-por-ciento-dice-que-la-situacion-del-pais-es-positiva.phtml"
    ],
-   "notas": "Fuera del promedio hasta tener una segunda fuente: la aprobación (37,6) y la desaprobación (58,1) de la gestión solo aparecen en El Cronista (26/11). Perfil (27/11) coincide en la ficha y la imagen; La Capital (26/11), en la ficha y los problemas. En septiembre la aprobación era 36,6. 42,5 % elige continuidad total o parcial y 54,7 % cambio total.",
+   "notas": "Entra al promedio desde el corte del 04/12/2026: la aprobación (37,6) y la desaprobación (58,1) de la gestión, que hasta el corte anterior solo daba El Cronista (26/11), las confirma Noticias (01/12), que también trae Ns/Nc 4,3 y la misma ficha. Perfil (27/11) coincide en la ficha y la imagen; La Capital (26/11), en la ficha y los problemas. En septiembre la aprobación era 36,6. 42,5 % elige continuidad total o parcial y 54,7 % cambio total.",
+   "en_promedio": true
+  },
+  {
+   "id": "delfos-2026-11",
+   "encuestadora": "Delfos",
+   "campo_inicio": "2026-11-21",
+   "campo_fin": "2026-11-25",
+   "n": 4719,
+   "metodo": "online, nacional",
+   "margen_error_pp": 1.5,
+   "aprobacion": 36,
+   "desaprobacion": 62,
+   "tipo_medicion": "gestion",
+   "mes_etiqueta_informe": "2026-11",
+   "imagen_dirigentes": {},
+   "problemas": {},
+   "confianza_instituciones": {},
+   "fuente_url": "https://www.perfil.com/cordoba/nueva-encuesta-la-imagen-de-milei-rebota-en-noviembre-y-los-datos-inquietan-a-llaryora-aW2cR5a0qtfV",
+   "fuente_fecha": "2026-11-30",
+   "fuentes_cruce": [],
+   "notas": "Fuera del promedio hasta tener una segunda fuente: ficha y cifras solo en Perfil Córdoba (30/11). En octubre, según la misma nota, 28 % aprobaba y 70 % desaprobaba. La imagen de la gestión, medida aparte, da 33 % positiva y 61 % negativa; la nota no trae la redacción de las preguntas.",
    "en_promedio": false
   }
  ],

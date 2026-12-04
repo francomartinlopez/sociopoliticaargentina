@@ -1,9 +1,9 @@
 {
  "meta": {
   "titulo": "Ejecutivo frente al Congreso: DNU, vetos e insistencias",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-04",
   "granularidad": {
-   "dnu_firmados": "MENSUAL desde dic. 2023 hasta oct. 2026, por fecha de firma (fecha_sancion de Infoleg). Fuente: Base Infoleg de Normativa Nacional (datos.jus.gob.ar, act. 02/11/2026, último BO cargado 30/10/2026), decretos con clase_norma = DNU. Dic. 2023–sep. 2026 validado con el texto completo de cada norma en argentina.gob.ar/normativa; oct. 2026 es PRELIMINAR: al 13/11/2026 argentina.gob.ar tenía el texto de 36 de los 177 decretos publicados en octubre, entre ellos los dos DNU marcados (1157 y 1286/2026), que tienen la fórmula completa de DNU. Lista completa en dnu_lista.",
+   "dnu_firmados": "MENSUAL desde dic. 2023 hasta nov. 2026, por fecha de firma (fecha_sancion de Infoleg). Fuente: Base Infoleg de Normativa Nacional (datos.jus.gob.ar, act. 02/12/2026, último BO cargado 30/11/2026), decretos con clase_norma = DNU. Dic. 2023–sep. 2026 validado con el texto completo de cada norma en argentina.gob.ar/normativa; oct. 2026 es PRELIMINAR: al 13/11/2026 argentina.gob.ar tenía el texto de 36 de los 177 decretos publicados en octubre, entre ellos los dos DNU marcados (1157 y 1286/2026), que tienen la fórmula completa de DNU. Nov. 2026 también es PRELIMINAR (pueden faltar decretos firmados el 28-30/11 que salgan en diciembre); sus dos DNU (1391 y 1428/2026) se validaron con el texto completo el 04/12/2026. Lista completa en dnu_lista.",
    "dnu_validados_rechazados": "Por evento, con fecha. Son los casos documentados en prensa y en el informe del ODCL; no es un conteo exhaustivo verificado contra los registros de la Bicameral. Los meses en 0 quieren decir «no se encontró ninguna votación», no «está confirmado que no hubo».",
    "vetos": "Por evento, con fecha. La lista está completa hasta dic. 2025 según Chequeado (al 12/09/2025) y el ODCL (todas las leyes de 2025). Para 2026 va null porque no se encontró ningún veto y tampoco hay una fuente que confirme cero. Control del 06/11/2026: en la Base Infoleg (act. 02/11/2026, BO hasta el 30/10/2026) no aparece en 2026 ningún decreto que observe (vete) total o parcialmente una ley, según la búsqueda de «observase» y «veto» en título y resumen; la prensa del 30/10 al 06/11 tampoco informa vetos. Sigue en null porque la búsqueda por resumen no es exhaustiva: aplicada a 2025, encuentra 4 de los 5 decretos de veto (424, 647, 651 y 652/2025) y no el 534/2025, que vetó tres leyes. Control del 13/11/2026: la Base Infoleg no tuvo versión nueva (sigue la del 02/11/2026) y la prensa del 07 al 13/11 no informa vetos. Control del 20/11/2026: la Base Infoleg sigue sin versión nueva (02/11/2026) y la prensa del 14 al 20/11 no informa vetos.",
    "insistencias": "Por evento. 'insistencias_completadas' cuenta las leyes que lograron los 2/3 en ambas cámaras y se cuentan en el mes de la segunda votación."
@@ -13,24 +13,24 @@
    "fuente": "Ministerio de Justicia, Base Infoleg de Normativa Nacional (datos abiertos)",
    "dataset": "https://datos.jus.gob.ar/dataset/base-infoleg-de-normativa-nacional (id d9a963ea-8b1d-4ca3-9dd9-07a4773e8c23)",
    "recurso": "https://datos.jus.gob.ar/dataset/d9a963ea-8b1d-4ca3-9dd9-07a4773e8c23/resource/bf0ec116-ad4e-4572-a476-e57167a84403/download/base-infoleg-normativa-nacional.zip",
-   "actualizacion_recurso": "2026-11-02 (CSV generado 2026-11-01); la versión anterior era del 2026-10-05",
-   "corte_datos": "Última fecha_boletin cargada: 2026-10-30; última fecha_sancion: 2026-10-29.",
+   "actualizacion_recurso": "2026-12-02 (CSV generado 2026-12-01); las versiones anteriores eran del 2026-11-02 y el 2026-10-05",
+   "corte_datos": "Última fecha_boletin cargada: 2026-11-30; última fecha_sancion: 2026-11-27.",
    "criterio": "tipo_norma = Decreto y clase_norma = DNU, firmados desde el 10/12/2023. Se cuenta por mes de firma (fecha_sancion); la serie por mes de publicación en el Boletín Oficial está en dnu_publicados_mensual.",
    "validacion": "Se leyó el texto completo de los 116 DNU de Infoleg y de los 3.229 decretos no marcados firmados entre el 10/12/2023 y el 30/09/2026 en argentina.gob.ar/normativa/nacional/norma-<id>/texto. Correcciones: se excluye el 44/2026 (decreto simple mal clasificado) y se agregan 493/2025, 521/2025 y 867/2026 (DNU sin marcar). El 302/2024 es DNU aunque el texto escribe «MNISTROS». El 254/2024 (promulgación parcial de la Ley 27.739, art. 80 CN) lleva acuerdo general de ministros pero no es DNU y no se cuenta. Casos conocidos: 70/2023 (20/12/2023), 656/2024 (19/07/2024), 179/2025 (10/03/2025), 340/2025 (20/05/2025) y 681/2026 (29/07/2026) son DNU; el 681/2025 es la promulgación de la Ley 27.793, no un DNU.",
    "totales_por_anio_firma": {
     "2023": 7,
     "2024": 47,
     "2025": 35,
-    "2026": 31
+    "2026": 33
    },
    "totales_por_anio_publicacion": {
     "2023": 7,
     "2024": 47,
     "2025": 33,
-    "2026": 33
+    "2026": 35
    },
    "cruce_odcl": "Coincide con el ODCL (U. Austral) en 2023 (7), 2024 (47) y 2025 (35), y con su detalle mensual de dic. 2025 (2), ene. 2026 (8) y feb. 2026 hasta el 6/2 (1). Sin las correcciones, Infoleg solo daba 33 en 2025 (le faltaban el 493 y el 521) y 9 en enero de 2026 (incluía el 44). Por fecha de publicación, 2025 da 33, porque el 941 y el 942/2025 (firmados el 31/12/2025) salieron en el BO del 02/01/2026.",
-   "nota_2026": "2026 (ene–oct, por firma): 31 DNU (29 validados ene–sep + 2 preliminares de oct.). No hay un total publicado para cruzarlo.",
+   "nota_2026": "2026 (ene–nov, por firma): 33 DNU (29 validados ene–sep, 2 de oct. y 2 de nov., los cuatro validados con el texto completo). Noviembre es preliminar: los decretos firmados el 28-30/11 que salgan en el BO de diciembre entran con la próxima versión de Infoleg. No hay un total publicado para cruzarlo.",
    "cruce_acumulados": [
     "2024-09-10: publicado 39 (ODCL – Universidad Austral (sep. 2024)) · lista Infoleg 39",
     "2024-09-23: publicado 42 (ODCL – Universidad Austral (sep. 2024)) · lista Infoleg 42",
@@ -42,7 +42,8 @@
    "validacion_oct_2026": "Preliminar. Consulta del 13/11/2026 a argentina.gob.ar/normativa/nacional/norma-<id>/texto sobre los 177 decretos publicados en el BO entre el 01/10 y el 30/10/2026 (lista de la Base Infoleg act. 02/11/2026): 36 devolvieron el texto y 141 siguen con error 404 (el 06/11 eran 10 y 167). Los dos DNU marcados por Infoleg ya tienen texto y quedan validados: 1157/2026 (norma 431081) y 1286/2026 (norma 431682) tienen la fórmula «en acuerdo general de ministros», invocan el art. 99 inc. 3 de la Constitución y citan la Ley 26.122. Ninguno de los otros 34 textos leídos tiene esas marcas. No se puede descartar un DNU sin marcar entre los 141 decretos sin texto. Los decretos firmados el 30 y el 31/10 que salgan en el BO de noviembre todavía no están en la base.",
    "control_2026_11_13": "La API de datos.jus.gob.ar (package_show del dataset, consultada el 13/11/2026) da la última modificación del recurso el 02/11/2026: no hubo versión nueva de la Base Infoleg desde el corte anterior. Noviembre no se carga.",
    "control_2026_11_20": "La API de datos.jus.gob.ar (package_show del dataset, consultada el 20/11/2026) sigue dando la última modificación del recurso el 02/11/2026: no hubo versión nueva de la Base Infoleg. Noviembre no se cuenta: el mes va con dnu_firmados null y el DNU 1391/2026 se registra por prensa en serie_mensual[2026-11].dnu_conocidos_prensa. La validación de octubre no se repitió en este corte.",
-   "control_2026_11_27": "La API de datos.jus.gob.ar (resource_show del recurso, consultada el 27/11/2026) sigue dando la última modificación el 02/11/2026: no hubo versión nueva de la Base Infoleg. Noviembre sigue con dnu_firmados null. La búsqueda en prensa del 20 al 27/11 no encontró DNU nuevos (el último verificado es el 1391/2026, BO 19/11), vetos ni insistencias; la búsqueda quedó incompleta porque se agotó el cupo de búsquedas web del turno."
+   "control_2026_11_27": "La API de datos.jus.gob.ar (resource_show del recurso, consultada el 27/11/2026) sigue dando la última modificación el 02/11/2026: no hubo versión nueva de la Base Infoleg. Noviembre sigue con dnu_firmados null. La búsqueda en prensa del 20 al 27/11 no encontró DNU nuevos (el último verificado es el 1391/2026, BO 19/11), vetos ni insistencias; la búsqueda quedó incompleta porque se agotó el cupo de búsquedas web del turno.",
+   "control_2026_12_04": "Base Infoleg act. 02/12/2026 (CSV del 01/12; último BO cargado: 30/11/2026; última fecha de sanción: 27/11/2026), consultada el 04/12/2026 por la API de datos.jus.gob.ar. DNU marcados en noviembre: 1391/2026 (firmado 18/11, BO 19/11, modificación del Presupuesto 2026; norma 432370) y 1428/2026 (firmado 27/11, BO 30/11, autoriza el despliegue de medios y personal de fuerzas nacionales en el ejercicio «Operación Dragón» en Itaoca, Brasil, del 30/11 al 13/12/2026; norma 432707). Los dos se validaron el 04/12 con el texto completo en argentina.gob.ar: acuerdo general de ministros, art. 99, inciso 3 CN y Ley 26.122. No aparecen en la base DNU de octubre firmados el 30-31/10, ni decretos de veto («obsérvase») ni leyes publicadas en el BO entre el 01 y el 30/11. El Decreto 1433/2026 (convocatoria a sesiones extraordinarias del 01 al 31/12) figura firmado el 27/11 y publicado en el BO del 30/11 (norma 432708)."
   }
  },
  "serie_mensual": [
@@ -826,7 +827,7 @@
   },
   {
    "mes": "2026-11",
-   "dnu_firmados": null,
+   "dnu_firmados": 2,
    "dnu_validados_dip": 0,
    "dnu_validados_sen": 0,
    "dnu_rechazados_dip": 0,
@@ -838,7 +839,7 @@
    "vetos_detalle": [],
    "insistencias_completadas": null,
    "votos_insistencia_por_camara": [],
-   "dnu_firmados_nota": "Fuera del corte de la Base Infoleg (último BO cargado: 30/10/2026; sin versión nueva al 27/11/2026). Sin dato del total. DNU de noviembre conocidos por prensa, sin conteo exhaustivo: 1391/2026 (BO 19/11/2026). No se encontraron otros entre el 20 y el 27/11.",
+   "dnu_firmados_nota": "Base Infoleg act. 02/12/2026 (último BO cargado: 30/11/2026). Preliminar: faltan los decretos firmados el 28-30/11 que se publiquen en diciembre. Los dos DNU se validaron con el texto completo el 04/12/2026.",
    "dnu_conocidos_prensa": [
     {
      "numero": "1391/2026",
@@ -849,9 +850,14 @@
       "https://www.radioestacion.com.ar/el-gobierno-modifico-el-presupuesto-2026-y-amplio-en-787-billones-el-tope-de-endeudamiento/",
       "https://www.analisisdigital.com.ar/nacionales/2026/11/20/milei-dispuso-un-aumento-de-6157-millones-en-el-presupuesto-de-la-side"
      ],
-     "nota": "Las dos fuentes lo llaman DNU; Radio Estación dice que se firmó en acuerdo general de ministros el 18/11. No se validó con el texto completo (Boletín Oficial bloqueado; Infoleg sin versión nueva)."
+     "nota": "Las dos fuentes lo llaman DNU. Validado con el texto completo (argentina.gob.ar, norma 432370) el 04/12/2026."
     }
-   ]
+   ],
+   "dnu_firmados_detalle": [
+    "1391/2026 (18/11)",
+    "1428/2026 (27/11)"
+   ],
+   "dnu_firmados_estado": "preliminar"
   }
  ],
  "dnu_firmados_anual": [
@@ -1617,7 +1623,7 @@
   }
  ],
  "dnu_publicados_mensual": {
-  "nota": "Mismos DNU de dnu_lista contados por mes de publicación en el Boletín Oficial (fecha_boletin de Infoleg). Corte: 30/10/2026 (oct. 2026 preliminar).",
+  "nota": "Mismos DNU de dnu_lista contados por mes de publicación en el Boletín Oficial (fecha_boletin de Infoleg). Corte: 30/11/2026 (oct. y nov. 2026 preliminares).",
   "serie": [
    {
     "mes": "2023-12",
@@ -1757,6 +1763,10 @@
    },
    {
     "mes": "2026-10",
+    "dnu_publicados": 2
+   },
+   {
+    "mes": "2026-11",
     "dnu_publicados": 2
    }
   ]
@@ -2727,6 +2737,24 @@
    "tema": "PODER EJECUTIVO NACIONAL",
    "url": "https://www.argentina.gob.ar/normativa/nacional/norma-431682",
    "nota": "Marcado DNU por Infoleg (base act. 02/11/2026). Validado con el texto completo en argentina.gob.ar el 13/11/2026: acuerdo general de ministros, art. 99 inc. 3 CN y Ley 26.122. Obra Social de las Fuerzas Armadas (OSFA)."
+  },
+  {
+   "numero": "1391/2026",
+   "fecha": "2026-11-18",
+   "fecha_boletin": "2026-11-19",
+   "titulo": "MODIFICACION",
+   "tema": "PRESUPUESTO",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-432370",
+   "nota": "Marcado DNU por Infoleg (base act. 02/12/2026). Validado con el texto completo en argentina.gob.ar el 04/12/2026: acuerdo general de ministros, art. 99, inciso 3 CN y Ley 26.122."
+  },
+  {
+   "numero": "1428/2026",
+   "fecha": "2026-11-27",
+   "fecha_boletin": "2026-11-30",
+   "titulo": "OPERACION DRAGON",
+   "tema": "PODER EJECUTIVO NACIONAL",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-432707",
+   "nota": "Marcado DNU por Infoleg (base act. 02/12/2026). Validado con el texto completo en argentina.gob.ar el 04/12/2026: acuerdo general de ministros, art. 99, inciso 3 CN y Ley 26.122. Autoriza el despliegue de fuerzas nacionales en un ejercicio en Brasil (30/11 al 13/12/2026)."
   }
  ]
 }

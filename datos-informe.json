@@ -1,20 +1,20 @@
 {
  "web": "Monitor Sociopolítico",
  "version": "1.3",
- "generado": "2026-11-27T20:14:24-03:00",
+ "generado": "2026-12-04T20:08:33-03:00",
  "indicadores": [
   {
    "id": "conflictividad-mes-nacional",
    "nombre": "Conflictos relevados en el mes · total del país",
-   "valor": 37,
+   "valor": 44,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -70,11 +70,15 @@
     },
     {
      "fecha": "2026-10-31",
-     "valor": 37
+     "valor": 38
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 44
     }
    ],
    "variacion": {
-    "valor": 29,
+    "valor": 6,
     "unidad": "hechos",
     "contra": "mes anterior"
    }
@@ -82,15 +86,15 @@
   {
    "id": "conflictividad-mes-buenos-aires",
    "nombre": "Conflictos relevados en el mes · Buenos Aires",
-   "valor": 6,
+   "valor": 2,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -147,10 +151,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 6
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 2
     }
    ],
    "variacion": {
-    "valor": 6,
+    "valor": -4,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -164,15 +172,15 @@
   {
    "id": "conflictividad-mes-caba",
    "nombre": "Conflictos relevados en el mes · CABA",
-   "valor": 7,
+   "valor": 13,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -229,6 +237,10 @@
     {
      "fecha": "2026-10-31",
      "valor": 7
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 13
     }
    ],
    "variacion": {
@@ -246,15 +258,15 @@
   {
    "id": "conflictividad-mes-catamarca",
    "nombre": "Conflictos relevados en el mes · Catamarca",
-   "valor": 2,
+   "valor": 1,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -311,10 +323,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 2
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 1
     }
    ],
    "variacion": {
-    "valor": 2,
+    "valor": -1,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -328,15 +344,15 @@
   {
    "id": "conflictividad-mes-chaco",
    "nombre": "Conflictos relevados en el mes · Chaco",
-   "valor": 0,
+   "valor": 2,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -393,10 +409,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 0
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 2
     }
    ],
    "variacion": {
-    "valor": 0,
+    "valor": 2,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -410,15 +430,15 @@
   {
    "id": "conflictividad-mes-chubut",
    "nombre": "Conflictos relevados en el mes · Chubut",
-   "valor": 0,
+   "valor": 2,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -475,10 +495,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 0
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 2
     }
    ],
    "variacion": {
-    "valor": 0,
+    "valor": 2,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -492,15 +516,15 @@
   {
    "id": "conflictividad-mes-cordoba",
    "nombre": "Conflictos relevados en el mes · Córdoba",
-   "valor": 0,
+   "valor": 2,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -557,10 +581,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 0
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 2
     }
    ],
    "variacion": {
-    "valor": 0,
+    "valor": 2,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -574,15 +602,15 @@
   {
    "id": "conflictividad-mes-corrientes",
    "nombre": "Conflictos relevados en el mes · Corrientes",
-   "valor": 2,
+   "valor": 1,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -639,10 +667,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 2
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 1
     }
    ],
    "variacion": {
-    "valor": 2,
+    "valor": -1,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -656,15 +688,15 @@
   {
    "id": "conflictividad-mes-entre-rios",
    "nombre": "Conflictos relevados en el mes · Entre Ríos",
-   "valor": 1,
+   "valor": 2,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -721,10 +753,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 1
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 2
     }
    ],
    "variacion": {
-    "valor": -1,
+    "valor": 1,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -738,15 +774,15 @@
   {
    "id": "conflictividad-mes-formosa",
    "nombre": "Conflictos relevados en el mes · Formosa",
-   "valor": 2,
+   "valor": 1,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -803,10 +839,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 2
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 1
     }
    ],
    "variacion": {
-    "valor": 2,
+    "valor": -1,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -827,8 +867,8 @@
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -885,10 +925,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 1
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 1
     }
    ],
    "variacion": {
-    "valor": 1,
+    "valor": 0,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -902,15 +946,15 @@
   {
    "id": "conflictividad-mes-la-pampa",
    "nombre": "Conflictos relevados en el mes · La Pampa",
-   "valor": 1,
+   "valor": 0,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -967,10 +1011,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 1
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 0
     }
    ],
    "variacion": {
-    "valor": 1,
+    "valor": -1,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -984,15 +1032,15 @@
   {
    "id": "conflictividad-mes-la-rioja",
    "nombre": "Conflictos relevados en el mes · La Rioja",
-   "valor": 2,
+   "valor": 0,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -1049,10 +1097,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 2
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 0
     }
    ],
    "variacion": {
-    "valor": 2,
+    "valor": -2,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -1073,8 +1125,8 @@
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -1131,6 +1183,10 @@
     {
      "fecha": "2026-10-31",
      "valor": 1
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 1
     }
    ],
    "variacion": {
@@ -1148,15 +1204,15 @@
   {
    "id": "conflictividad-mes-misiones",
    "nombre": "Conflictos relevados en el mes · Misiones",
-   "valor": 2,
+   "valor": 1,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -1213,10 +1269,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 2
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 1
     }
    ],
    "variacion": {
-    "valor": 1,
+    "valor": -1,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -1230,15 +1290,15 @@
   {
    "id": "conflictividad-mes-neuquen",
    "nombre": "Conflictos relevados en el mes · Neuquén",
-   "valor": 1,
+   "valor": 4,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -1295,10 +1355,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 1
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 4
     }
    ],
    "variacion": {
-    "valor": 1,
+    "valor": 3,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -1312,15 +1376,15 @@
   {
    "id": "conflictividad-mes-rio-negro",
    "nombre": "Conflictos relevados en el mes · Río Negro",
-   "valor": 0,
+   "valor": 2,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -1377,10 +1441,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 0
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 2
     }
    ],
    "variacion": {
-    "valor": -1,
+    "valor": 2,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -1394,15 +1462,15 @@
   {
    "id": "conflictividad-mes-salta",
    "nombre": "Conflictos relevados en el mes · Salta",
-   "valor": 0,
+   "valor": 2,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -1459,10 +1527,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 0
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 2
     }
    ],
    "variacion": {
-    "valor": -2,
+    "valor": 2,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -1483,8 +1555,8 @@
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -1540,11 +1612,15 @@
     },
     {
      "fecha": "2026-10-31",
+     "valor": 1
+    },
+    {
+     "fecha": "2026-11-30",
      "valor": 0
     }
    ],
    "variacion": {
-    "valor": 0,
+    "valor": -1,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -1558,15 +1634,15 @@
   {
    "id": "conflictividad-mes-san-luis",
    "nombre": "Conflictos relevados en el mes · San Luis",
-   "valor": 2,
+   "valor": 0,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -1623,10 +1699,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 2
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 0
     }
    ],
    "variacion": {
-    "valor": 2,
+    "valor": -2,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -1640,15 +1720,15 @@
   {
    "id": "conflictividad-mes-santa-cruz",
    "nombre": "Conflictos relevados en el mes · Santa Cruz",
-   "valor": 1,
+   "valor": 2,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -1705,6 +1785,10 @@
     {
      "fecha": "2026-10-31",
      "valor": 1
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 2
     }
    ],
    "variacion": {
@@ -1722,15 +1806,15 @@
   {
    "id": "conflictividad-mes-santa-fe",
    "nombre": "Conflictos relevados en el mes · Santa Fe",
-   "valor": 3,
+   "valor": 1,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -1787,10 +1871,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 3
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 1
     }
    ],
    "variacion": {
-    "valor": 3,
+    "valor": -2,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -1811,8 +1899,8 @@
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -1869,10 +1957,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 1
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 1
     }
    ],
    "variacion": {
-    "valor": 1,
+    "valor": 0,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -1886,15 +1978,15 @@
   {
    "id": "conflictividad-mes-tierra-del-fuego",
    "nombre": "Conflictos relevados en el mes · Tierra del Fuego",
-   "valor": 0,
+   "valor": 2,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -1951,10 +2043,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 0
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 2
     }
    ],
    "variacion": {
-    "valor": 0,
+    "valor": 2,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -1968,15 +2064,15 @@
   {
    "id": "conflictividad-mes-tucuman",
    "nombre": "Conflictos relevados en el mes · Tucumán",
-   "valor": 2,
+   "valor": 1,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -2033,10 +2129,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 2
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 1
     }
    ],
    "variacion": {
-    "valor": 2,
+    "valor": -1,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -2050,15 +2150,15 @@
   {
    "id": "conflictividad-mes-rubro-industria",
    "nombre": "Conflictos relevados en el mes · Industria",
-   "valor": 2,
+   "valor": 3,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -2117,10 +2217,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 2
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 3
     }
    ],
    "variacion": {
-    "valor": 2,
+    "valor": 1,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -2134,15 +2238,15 @@
   {
    "id": "conflictividad-mes-rubro-agro",
    "nombre": "Conflictos relevados en el mes · Agro",
-   "valor": 1,
+   "valor": 0,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -2201,10 +2305,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 1
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 0
     }
    ],
    "variacion": {
-    "valor": 0,
+    "valor": -1,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -2218,15 +2326,15 @@
   {
    "id": "conflictividad-mes-rubro-mineria",
    "nombre": "Conflictos relevados en el mes · Minería",
-   "valor": 2,
+   "valor": 0,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -2285,10 +2393,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 2
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 0
     }
    ],
    "variacion": {
-    "valor": 2,
+    "valor": -2,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -2302,15 +2414,15 @@
   {
    "id": "conflictividad-mes-rubro-energia",
    "nombre": "Conflictos relevados en el mes · Energía",
-   "valor": 1,
+   "valor": 0,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -2369,10 +2481,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 1
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 0
     }
    ],
    "variacion": {
-    "valor": 1,
+    "valor": -1,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -2386,15 +2502,15 @@
   {
    "id": "conflictividad-mes-rubro-construccion",
    "nombre": "Conflictos relevados en el mes · Construcción",
-   "valor": 0,
+   "valor": 4,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -2453,10 +2569,14 @@
     {
      "fecha": "2026-10-31",
      "valor": 0
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 4
     }
    ],
    "variacion": {
-    "valor": -1,
+    "valor": 4,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -2470,15 +2590,15 @@
   {
    "id": "conflictividad-mes-rubro-comercio-y-servicios",
    "nombre": "Conflictos relevados en el mes · Comercio y servicios",
-   "valor": 1,
+   "valor": 3,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "mensual"
    ],
-   "fecha_dato": "2026-10-31",
-   "periodo": "2026-10",
+   "fecha_dato": "2026-11-30",
+   "periodo": "2026-11",
    "fuente_original": "Relevamiento propio de medios del Monitor Sociopolítico (cada hecho con sus fuentes)",
    "eje": "Política nacional",
    "alcance": {
@@ -2536,7 +2656,11 @@
     },
     {
      "fecha": "2026-10-31",
-     "valor": 1
+     "valor": 2
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 3
     }
    ],
    "variacion": {
@@ -2553,6 +2677,86 @@
   }
  ],
  "novedades": [
+  {
+   "id": "2026-12-03-andalgala-corte-del-acceso-oeste-camino-a-belen-para-exigir-trabajo-en-los-proyectos-mineros-6f3bad",
+   "fecha_dato": "2026-12-03",
+   "titulo": "Movilización · Minería · Andalgalá (Catamarca)",
+   "resumen": "Jóvenes desocupados capacitados por la UOCRA cortaron el ingreso oeste de Andalgalá para pedir que las empresas mineras de la zona contraten mano de obra local.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Catamarca",
+    "localidad": "Andalgalá",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Minería"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://inforama.com.ar/actualidad/2026/12/03/andalgala-cortan-la-ruta-para-exigir-trabajo-en-los-proyectos-mineros/"
+  },
+  {
+   "id": "2026-12-03-rafaela-marcha-de-atilra-a-los-tribunales-por-la-quiebra-de-sancor-9c2104",
+   "fecha_dato": "2026-12-03",
+   "titulo": "Movilización · Industria · Rafaela (Santa Fe)",
+   "resumen": "Trabajadores lácteos de ATILRA marcharon a los Tribunales de Rafaela durante una audiencia de la quiebra de SanCor para reclamar una solución que reactive las plantas y preserve los puestos de trabajo.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Santa Fe",
+    "localidad": "Rafaela",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://radiorafaela.com.ar/locales/atilra-se-movilizo-en-rafaela-por-la-quiebra-de-sancor-y-hubo-cortes-de-transito-en-distintos-sectores"
+  },
+  {
+   "id": "2026-12-02-villa-constitucion-marcha-de-despedidos-de-plantium-gentec-justicia-por-beto-01d433",
+   "fecha_dato": "2026-12-02",
+   "titulo": "Movilización · Industria · Villa Constitución (Santa Fe)",
+   "resumen": "Trabajadores despedidos de la fábrica de maquinaria agrícola Plantium-Gentec marcharon por la ciudad para pedir justicia por Norberto «Beto» Fernández, un despedido que murió de un paro cardiorrespiratorio, y respuestas del gobierno provincial. Los acompañaron Aceiteros, Comercio, AMSAFE y Camioneros.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Santa Fe",
+    "localidad": "Villa Constitución",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.infogremiales.com.ar/justicia-por-beto-trabajadores-de-plantium-gentec-marcharon-en-villa-constitucion-por-el-companero-que-fallecio-en-medio-de-los-reclamos-y-demandan-respuestas-al-gobernador-pullaro/"
+  },
+  {
+   "id": "2026-12-01-caba-paro-nacional-de-la-asociacion-bancaria-en-las-sucursales-del-banco-santander-1-y-2-12-09536c",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Paro · Comercio y servicios · CABA",
+   "resumen": "La Asociación Bancaria hizo un paro parcial en todas las sucursales del Banco Santander del país, en las últimas tres horas de atención del 1 y el 2 de diciembre, contra el cierre de sucursales y la pérdida de puestos de trabajo. Hubo volanteadas frente a sucursales y en la sede del gremio.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "CABA",
+    "localidad": "CABA",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Comercio y servicios"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.baenegocios.com/negocios/paro-en-banco-santander-por-despidos-y-cierres-de-50-sucursales/"
+  },
   {
    "id": "2026-11-26-caba-marcha-de-la-cgt-a-la-superintendencia-de-servicios-de-salud-f66282",
    "fecha_dato": "2026-11-26",
@@ -2630,6 +2834,26 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://www.infobae.com/politica/2026/11/16/una-denuncia-penal-y-acusaciones-sobre-la-marcha-de-gastronomicos-crece-la-pelea-entre-barrionuevo-y-pettovello/"
+  },
+  {
+   "id": "2026-11-13-malargue-corte-parcial-de-la-rn-40-y-protesta-de-obreros-de-la-uocra-en-la-obra-de-la-escuela-tecnica-eugenio-izsaky-0c0d6f",
+   "fecha_dato": "2026-11-13",
+   "titulo": "Movilización · Construcción · Malargüe (Mendoza)",
+   "resumen": "Obreros de la construcción, con la UOCRA, cortaron parcialmente la RN 40 en Malargüe y después se movilizaron a la obra de una escuela técnica para reclamar un mes de salarios adeudados.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Mendoza",
+    "localidad": "Malargüe",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Construcción"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://seryhacerdemalargue.online/81168/"
   },
   {
    "id": "2026-11-12-anelo-toma-del-obrador-de-chediack-sobre-la-ruta-7-333fc1",
@@ -2730,6 +2954,26 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://www.infobae.com/economia/2026/11/04/crisis-en-una-reconocida-fabrica-de-tractores-los-trabajadores-tomaron-las-plantas-y-exigen-el-pago-de-sueldos/"
+  },
+  {
+   "id": "2026-11-03-cobos-bloqueo-de-la-obra-de-bacheo-de-cartellone-en-el-acceso-por-la-rn-9-6d505f",
+   "fecha_dato": "2026-11-03",
+   "titulo": "Movilización · Construcción · Cobos (Salta)",
+   "resumen": "Desocupados del departamento General Güemes bloquearon la obra de bacheo de Cartellone en el acceso a Cobos para reclamar puestos en la obra y cuestionaron a la UOCRA. La concesionaria denunció el bloqueo.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Salta",
+    "localidad": "Cobos",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Construcción"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://elmonterizo.com/desocupados-frenan-el-bacheo-de-la-ruta-9-en-cobos-y-apuntan-contra-la-uocra"
   },
   {
    "id": "2026-10-30-villa-constitucion-vigilia-de-trabajadores-despedidos-dentro-de-la-planta-de-plantium-7de4d7",
@@ -2850,6 +3094,26 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://inforama.com.ar/economia/2026/10/07/fiambala-manifestantes-cortan-el-ingreso-a-la-planta-de-litio"
+  },
+  {
+   "id": "2026-10-07-san-juan-retencion-de-servicios-de-los-choferes-de-colectivos-de-la-uta-46a4c4",
+   "fecha_dato": "2026-10-07",
+   "titulo": "Paro · Comercio y servicios · San Juan",
+   "resumen": "Los choferes de la UTA hicieron una retención de servicios que dejó a San Juan sin colectivos, para reclamar el pago de la nueva escala salarial. La Subsecretaría de Trabajo dictó la conciliación obligatoria.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "San Juan",
+    "localidad": "San Juan",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Comercio y servicios"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://diariolaprovinciasj.com/sociedad/paro-de-colectivos-en-san-juan-uta-insistio-en-el-reclamo-salarial-a-los-empresarios-386015/"
   },
   {
    "id": "2026-09-19-caba-congreso-plaza-de-mayo-62239f",

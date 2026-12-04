@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Afinidad de cada gobernador con el gobierno nacional (Javier Milei)",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-04",
   "unidad": "Gobernador o jefe de Gobierno en funciones al 27/11/2026.",
   "regla": "Lectura propia. afin: el gobernador fue aliado electoral de La Libertad Avanza en 2025 (listas conjuntas o acuerdo explícito) o respalda en público la agenda del gobierno sin oponerse a sus leyes clave. neutral: acompaña algunas iniciativas y se opone a otras (gobernadores dialoguistas, miembros de Provincias Unidas, peronistas que negocian votos con el gobierno). opositora: confronta abiertamente con el gobierno (conducción de Fuerza Patria o kirchnerista, o gobernadores que encabezan la oposición), o sus legisladores votan en contra de todas las leyes clave.",
   "evidencia": "Hechos de 2024-2026: Pacto de Mayo (09/07/2024), alianzas de las legislativas del 26/10/2025, votos de los senadores del espacio del gobernador en el Presupuesto 2026, la reforma laboral y Propiedad Privada (de datos/afinidades/senadores.json), reuniones y acuerdos con la Jefatura de Gabinete, viajes con el Presidente, la sesión opositora contra el DNU 70/23 del 15/10/2026, declaraciones y conflictos judiciales.",
@@ -502,6 +502,14 @@
       "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/",
       "https://www.letrap.com.ar/politica/presupuesto-2027-el-gobierno-logro-la-aprobacion-pero-la-oposicion-impuso-un-aumento-universidades-n5428563/amp"
      ]
+    },
+    {
+     "fecha": "2026-11-28",
+     "hecho": "El gobierno incluyó el régimen de biocombustibles en el temario de sesiones extraordinarias (Decreto 1433/2026); según Tiempo Argentino, por presión de los gobernadores de Córdoba y Santa Fe (una sola fuente para el motivo).",
+     "fuentes": [
+      "https://tiempoar.com.ar/ta_article/presupuesto-el-gobierno-busca-reducir-lo-destinado-a-universidades-en-el-senado",
+      "https://www.iprofesional.com/politica/470347-sesiones-extraordinarias-que-proyectos-tratara-el-congreso-en-diciembre"
+     ]
     }
    ],
    "alianza_2025": "Provincias Unidas, en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -510,9 +518,9 @@
     "https://www.ambito.com/a-un-ano-su-lanzamiento-que-queda-provincias-unidas-el-frente-los-gobernadores-que-desafio-javier-milei-n6305005/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "Los diputados de Llaryora dieron quórum para el Presupuesto 2027 (La Posta Diario) y votaron el texto opositor de $11 billones para universidades (El Cronista); según Letra P, tres de ellos (Brügge, García Aresca y Basualdo) votaron en contra en general.",
-    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
+    "fecha": "2026-11-28",
+    "hecho": "Biocombustibles entró al temario de extraordinarias; según Tiempo Argentino, por presión de Córdoba y Santa Fe (una sola fuente para el motivo).",
+    "fuente": "https://tiempoar.com.ar/ta_article/presupuesto-el-gobierno-busca-reducir-lo-destinado-a-universidades-en-el-senado"
    }
   },
   "CORRIENTES": {
@@ -1584,6 +1592,22 @@
       "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
       "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/"
      ]
+    },
+    {
+     "fecha": "2026-11-28",
+     "hecho": "El gobierno incluyó el régimen de biocombustibles en el temario de sesiones extraordinarias (Decreto 1433/2026); según Tiempo Argentino, por presión de los gobernadores de Córdoba y Santa Fe (una sola fuente para el motivo).",
+     "fuentes": [
+      "https://tiempoar.com.ar/ta_article/presupuesto-el-gobierno-busca-reducir-lo-destinado-a-universidades-en-el-senado",
+      "https://www.iprofesional.com/politica/470347-sesiones-extraordinarias-que-proyectos-tratara-el-congreso-en-diciembre"
+     ]
+    },
+    {
+     "fecha": "2026-12-01",
+     "hecho": "Pullaro fijó por decreto el calendario electoral provincial: PASO el 18/04/2027 y generales el 13/06/2027, separadas de la elección nacional.",
+     "fuentes": [
+      "https://www.lacapital.com.ar/c10295203",
+      "https://www.noticiasnqn.com.ar/noticias/2026/12/01/363036-santa-fe-ya-tiene-calendario-electoral-cuando-seran-las-paso-y-las-elecciones-generales-de-2027"
+     ]
     }
    ],
    "alianza_2025": "Provincias Unidas, en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -1592,9 +1616,9 @@
     "https://www.ambito.com/a-un-ano-su-lanzamiento-que-queda-provincias-unidas-el-frente-los-gobernadores-que-desafio-javier-milei-n6305005/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "Los diputados de Pullaro en Provincias Unidas dieron quórum para el Presupuesto 2027 (La Posta Diario) y votaron el texto opositor de $11 billones para universidades, redactado por la radical Mariela Coletta (El Cronista).",
-    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
+    "fecha": "2026-12-01",
+    "hecho": "Pullaro fijó por decreto PASO provinciales el 18/04/2027 y generales el 13/06/2027 (La Capital y Noticias NQN).",
+    "fuente": "https://www.lacapital.com.ar/c10295203"
    }
   },
   "SANTIAGO DEL ESTERO": {

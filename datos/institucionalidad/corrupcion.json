@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Causas judiciales que involucran a funcionarios del gobierno actual",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-04",
   "etapas": [
    "denuncia",
    "imputación",
@@ -316,6 +316,9 @@
      "fecha": "2026-11-21",
      "hecho": "El Esquiú informa que la denuncia quedó en el Juzgado Federal 11 con el fiscal Pollicita (las notas del 17-18/11 hablaban de medidas de Lijo a pedido de Stornelli: discrepancia sin resolver). Delitos indicados en forma provisoria: incumplimiento de deberes y negociaciones incompatibles; la PIA aclara que no tiene elementos de pagos. Harbour niega interés en el proyecto Sea Lion (Infobae, 20/11)."
     }
+   ],
+   "discrepancias": [
+    "Juzgado y fiscal: Federal 11 subrogado por Lijo (La Política Online, 01/10: https://www.lapoliticaonline.com/energia/denunciaron-penalmente-a-funcionarios-de-energia-por-el-rigi-a-harbour-y-el-caso-sacude-la-gira-en-paris/), con fiscal Pollicita según esa nota y Stornelli según Perfil (18/11: https://perfil.com/actualidad/denunciaron-a-maria-tettamanti-y-eduardo-rodriguez-chirillo-por-habilitar-a-una-petrolera-inhabilitada-por-operar-en-malvinas-azZup3y1u9t8)."
    ]
   }
  ],
@@ -324,17 +327,22 @@
    "caso": "Ley de Emergencia Pediátrica: denuncia penal de la APyT del Garrahan contra Milei, Lugones, Francos y Caputo por incumplimiento de deberes (24/10/2025)",
    "estado": "denuncia; no se encontró actividad judicial posterior",
    "fuente": "https://www.minutouno.com/politica/trabajadores-del-hospital-garrahan-denunciaron-penalmente-javier-milei-no-aplicar-la-ley-emergencia-pediatrica-n6205754"
+  },
+  {
+   "caso": "Oro del BCRA: el 01/12/2026 los senadores Di Tullio, López y Soria ampliaron una denuncia penal contra Milei, Caputo y Bausili con un informe de la AGN del 26/11",
+   "estado": "denuncia (ampliación); no se informó actividad judicial",
+   "fuente": "https://www.parlamentario.com/2026/12/01/senadores-peronistas-ampliaron-la-denuncia-penal-por-el-oro-del-bcra-tras-el-informe-de-la-agn/"
   }
  ],
  "faltantes": [
-  "$LIBRA: decisión de Martínez de Giorgi sobre la reapertura pedida por la PIA (Taiano se opuso el 12/11) y, si la rechaza, de la Cámara Federal; resolución de las recusaciones contra Ledesma y Yacobucci y luego del fondo en Casación (esperado para 2027). Al 27/11 sin novedades del juzgado; tribunal ampliado de Casación para las recusaciones (Slokar, Petrone y Hornos, una sola fuente).",
+  "$LIBRA: decisión de Martínez de Giorgi sobre la reapertura pedida por la PIA (Taiano se opuso el 12/11) y, si la rechaza, de la Cámara Federal; resolución de las recusaciones contra Ledesma y Yacobucci y luego del fondo en Casación (esperado para 2027). Al 04/12 sin novedades del juzgado. El 27/11 se sortearon Petrone y Hornos para integrar con Slokar el tribunal que resolverá las recusaciones (Perfil, 27/11, y Examedia); sin decisión al 04/12.",
   "ANDIS: decisión de Lijo sobre el pedido de sobreseimiento y nulidad de Spagnuolo (19/11); si cita a Spagnuolo por el tramo Suizo Argentina; resultado de las indagatorias del 23 al 26/11 (solo se confirmó la de Atchabahian, 24/11).",
-  "Espert: sin novedades entre el 14/11 y el 27/11; falta la resolución de la Cámara Federal de San Martín sobre el procesamiento.",
-  "Adorni: decisión de Lijo sobre la incompetencia pedida por Pollicita (06/11/2026); al 27/11 no se encontró resolución.",
+  "Espert: sin novedades entre el 14/11 y el 04/12; falta la resolución de la Cámara Federal de San Martín sobre el procesamiento.",
+  "Adorni: decisión de Lijo sobre la incompetencia pedida por Pollicita (06/11/2026); al 04/12 no se encontró resolución (el 13/11 Noticias informó que Lijo evaluaba pedir más pruebas antes de decidir).",
   "Reidel/Nucleoeléctrica: no se encontró actividad posterior al 08/05/2026.",
   "Secretaría de Energía (Harbour): si hay requerimiento de instrucción o imputación formal; respuesta de la Secretaría de Energía.",
   "Créditos hipotecarios del Banco Nación a funcionarios: la Cámara unificó la causa en el juzgado de Capuchetti (Perfil, Cronista); no se cargó porque no se verificó su etapa actual.",
   "Francisco Adorni: según Tiempo de San Juan (06/07/2026) tiene una causa por presunta malversación ligada al IOSFA (juez Ramos, fiscal González, sin medidas de prueba) y otra por enriquecimiento ilícito (Rafecas subrogante, fiscal Marijuán, con pedido de indagatoria y medidas ordenadas en julio, según Tiempo Argentino del 08/07/2026). No se verificó su estado actual.",
-  "Harbour/Energía: juzgado a cargo (Federal 4, Lijo, según La Nación y Perfil del 17-18/11; Federal 11 con Pollicita según El Esquiú del 21/11)."
+  "Harbour/Energía: la causa (CFP 4810/2026, sorteada el 29/09) tramita en el Juzgado Criminal y Correccional Federal 11, subrogado por Ariel Lijo, según La Política Online (01/10); el fiscal es Pollicita según esa nota y Stornelli según Perfil (18/11), que dice que pidió medidas de prueba. Discrepancia sin resolver; antes La Nación y Perfil hablaban del Federal 4."
  ]
 }

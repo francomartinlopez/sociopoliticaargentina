@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Gobernabilidad: fracturas y tensiones en la coalición de gobierno",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-04",
   "periodo": "desde el 10/12/2023",
   "aviso": "Los hechos llevan fuente. 'estado', 'gravedad_sugerida' y 'estado_sugerido' son lectura propia y se indican como tal.",
   "criterio_gravedad": {
@@ -563,7 +563,7 @@
    ],
    "tipo": "aliados",
    "que_paso": "El Presupuesto 2027 sigue sin dictamen en Diputados. Además de los pedidos del PRO, la UCR reclama más fondos para universidades y discapacidad y mantener la actualización automática de la AUH; Provincias Unidas cuestiona el aumento de los subsidios al transporte del AMBA, y los bloques provinciales piden fondos para las cajas previsionales no transferidas. Una fuente oficial describió la discusión como «en un limbo» y sostuvo que la meta fiscal es innegociable para el Presidente. El dictamen pasó a noviembre (se mencionan el 11 o el 17/11) y la sesión prevista para el 18/11 podría correrse al 25/11.",
-   "estado": "abierta (el 26-27/11 Diputados dio media sanción al Presupuesto 2027 por 137-111-3, pero el oficialismo perdió el capítulo de universidades y el de INTA, INTI, SENASA y CONICET con votos de aliados; ver 2026-11-26. Falta el Senado, previsto para mediados de diciembre)",
+   "estado": "abierta (el 26-27/11 Diputados dio media sanción al Presupuesto 2027 por 137-111-3, pero el oficialismo perdió el capítulo de universidades y el de INTA, INTI, SENASA y CONICET con votos de aliados; ver 2026-11-26. Falta el Senado: la Comisión de Presupuesto lo convocó para el 03/12 (sin dato de dictamen) y la sesión se prevé para el 17/12 (Parlamentario, 01/12). Perfil (27/11) informó que el gobierno buscaba bajar universidades a unos $9,5 billones; Letra P (30/11, una sola fuente) que Bullrich y la UCR rechazaron cambiar el texto, y Milei no descartó un veto (Perfil, 01/12))",
    "gravedad_sugerida": 2,
    "criterio": "Condiciona una ley clave (dictamen postergado) por reclamos de varios aliados, sin ruptura de bloque ni voto en contra.",
    "fuentes": [
@@ -576,7 +576,10 @@
     "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/",
     "https://www.perfil.com/noticias/amp/politica/discapacidad-rutas-y-universidades-el-gobierno-cedio-ante-sus-aliados-para-conseguir-dictamen-del-presupuesto-2027-avmeu3P1XoeP.phtml",
     "https://www.infobae.com/politica/2026/11/27/el-gobierno-logro-aprobar-el-presupuesto-en-diputados-pero-tuvo-que-aumentar-los-fondos-para-las-universidades/",
-    "https://www.eldiarioar.com/politica/presupuesto-2027-tuvo-media-sancion-diputados-oposicion-logro-mayor-aumento-universidades-conicet-inti-inta-senasa_1_13697975.html"
+    "https://www.eldiarioar.com/politica/presupuesto-2027-tuvo-media-sancion-diputados-oposicion-logro-mayor-aumento-universidades-conicet-inti-inta-senasa_1_13697975.html",
+    "https://www.parlamentario.com/2026/12/01/el-senado-abre-el-debate-del-presupuesto-2027-este-jueves-al-mediodia/",
+    "https://www.letrap.com.ar/congreso/presupuesto-2027-patricia-bullrich-y-la-ucr-avalan-el-aumento-universidades-y-javier-milei-prepara-un-veto-n5428640",
+    "https://perfil.com/politica/pese-a-la-aprobacion-en-diputados-milei-no-descarto-vetar-el-financiamiento-universitario-en-el-presupuesto-2027-aHG3W5Y1farM"
    ]
   },
   {
@@ -637,7 +640,7 @@
     "La Libertad Avanza (Martín Menem)"
    ],
    "tipo": "aliados",
-   "que_paso": "En la sesión que dio media sanción al Presupuesto 2027 (137-111-3, en la madrugada del 27/11), el oficialismo perdió dos capítulos con votos de aliados: se rechazó su texto para universidades ($7,35 billones) por 121-130 y se aprobó el texto opositor de $11 billones (138-109 según Infobae y Diagonales; 136-111 tras dos rectificaciones según La Nación); también cayó el capítulo de INTA, INTI, SENASA y CONICET. Según El Cronista, votaron el texto opositor Argentina Federal, los diputados de Pullaro y Llaryora, Convicción Federal y los bloques de Jaldo, Jalil y Sáenz. A pedido de los aliados se retiró el artículo que eliminaba la actualización de la AUH (Infobae). El gobierno busca restituir la cifra en el Senado y evitar un veto.",
+   "que_paso": "En la sesión que dio media sanción al Presupuesto 2027 (137-111-3, en la madrugada del 27/11), el oficialismo perdió dos capítulos con votos de aliados: se rechazó su texto para universidades ($7,35 billones) por 121-130 y se aprobó el texto opositor de $11 billones (138-109-4 según elDiarioAR, Perfil y Tiempo Argentino; 138-109 sin abstenciones en Infobae, Diagonales y Ámbito; 136-111 tras dos rectificaciones solo según La Nación); también cayó el capítulo de INTA, INTI, SENASA y CONICET. Según El Cronista, votaron el texto opositor Argentina Federal, los diputados de Pullaro y Llaryora, Convicción Federal y los bloques de Jaldo, Jalil y Sáenz. A pedido de los aliados se retiró el artículo que eliminaba la actualización de la AUH (Infobae). El gobierno busca restituir la cifra en el Senado y evitar un veto.",
    "estado": "abierta",
    "gravedad_sugerida": 2,
    "criterio": "Aliados y bloques de gobernadores que dieron quórum votan contra el oficialismo en un capítulo clave de una ley prioritaria, con impacto legislativo concreto, sin ruptura formal.",
@@ -710,14 +713,9 @@
    "estado_sugerido": "tensión",
    "lectura": "Lectura propia: los gobernadores radicales acompañan 'con matices'; un sector del partido busca candidato propio para 2027. El 17/11 la diputada Verasay firmó sin disidencias el dictamen del Presupuesto 2027, aunque universidades quedó en $7,3 billones (los rectores pedían $11 billones). En el Senado, Vischi y Suárez firmaron el dictamen de suspensión de las PASO tras el retiro de las colectoras; Fama firmó en disidencia parcial y Abad y Kroneberger seguían en contra según la prensa.",
    "ultimo_hecho": {
-    "fecha": "2026-11-26",
-    "hecho": "Los diez senadores radicales votaron la suspensión de las PASO (incluidos Abad, Kroneberger y Fama, que se oponían a comienzos de noviembre). En Diputados, el Comité Nacional pidió rechazar el Presupuesto, pero la jefa del bloque, Pamela Verasay, había firmado el dictamen sin disidencias (Infobae); el texto opositor de universidades que se aprobó es de la radical Mariela Coletta (El Cronista).",
-    "fuente": "https://www.infobae.com/politica/2026/11/26/negociaciones-contrarreloj-el-gobierno-cede-con-los-aliados-para-conseguir-el-quorum-en-ambas-camaras/",
-    "fuentes": [
-     "https://www.infobae.com/politica/2026/11/26/negociaciones-contrarreloj-el-gobierno-cede-con-los-aliados-para-conseguir-el-quorum-en-ambas-camaras/",
-     "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/",
-     "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
-    ]
+    "fecha": "2026-11-30",
+    "hecho": "Según Letra P, la bancada radical del Senado y Patricia Bullrich rechazaron el pedido de la Casa Rosada de modificar el capítulo universitario del Presupuesto 2027 aprobado en Diputados; Eduardo Vischi dijo que acompañarán el texto sin cambios. En el partido, el titular Chiarella pidió a los diputados que devuelvan el sello partidario y Pamela Verasay le respondió (una sola fuente).",
+    "fuente": "https://www.letrap.com.ar/congreso/presupuesto-2027-patricia-bullrich-y-la-ucr-avalan-el-aumento-universidades-y-javier-milei-prepara-un-veto-n5428640"
    }
   },
   {
@@ -753,16 +751,16 @@
   {
    "actor": "CGT y sindicatos",
    "estado_sugerido": "ruptura",
-   "lectura": "Lectura propia: cuatro paros generales y diálogo congelado desde mayo de 2026; en octubre la CGT bajó la intensidad (archivó el quinto paro). Tras la visita de León XIV retomó el plan de protesta: marchó el 26/11 a la Superintendencia de Servicios de Salud por la crisis de las obras sociales y anunció un cese de 4 horas con asambleas para la primera quincena de diciembre, sin fecha fijada y sin paro general. Las CTA y los gremios docentes y universitarios siguen con paros.",
+   "lectura": "Lectura propia: cuatro paros generales y diálogo congelado desde mayo de 2026; en octubre la CGT bajó la intensidad (archivó el quinto paro). Tras la visita de León XIV retomó el plan de protesta: marchó el 26/11 a la Superintendencia de Servicios de Salud por la crisis de las obras sociales y el 03/12 su Consejo Directivo fijó un cese de actividades de 4 horas para el lunes 21/12, con asambleas en los lugares de trabajo y sin paralizar toda la jornada; la UTA anunció que no se suma. Las CTA y los gremios docentes y universitarios siguen con paros.",
    "ultimo_hecho": {
-    "fecha": "2026-11-26",
-    "hecho": "La CGT marchó a la Superintendencia de Servicios de Salud por la crisis de las obras sociales, sin paro (La Gaceta, Ámbito). Anunció para la primera quincena de diciembre un cese de actividades de 4 horas con asambleas en los lugares de trabajo, sin paro general (Perfil, 25/11; Infobae, 23/11).",
-    "fuente": "https://www.lagaceta.com.ar/nota/1164443/politica/cgt-marcho-crisis-obras-sociales-acuso-al-gobierno-robarse-plata-trabajadores.html",
+    "fecha": "2026-12-03",
+    "hecho": "El Consejo Directivo de la CGT resolvió un cese de actividades de 4 horas para el lunes 21/12, sin franja horaria informada (Guau Formosa y Uno Santa Fe, 03/12). La UTA anunció que no adhiere (Ámbito e iProfesional, 04/12).",
+    "fuente": "https://www.unosantafe.com.ar/el-pais/la-cgt-convoco-un-paro-cuatro-horas-el-21-diciembre-contra-el-gobierno-milei-n10295694.html",
     "fuentes": [
-     "https://www.lagaceta.com.ar/nota/1164443/politica/cgt-marcho-crisis-obras-sociales-acuso-al-gobierno-robarse-plata-trabajadores.html",
-     "https://www.ambito.com/politica/la-cgt-denuncio-desfinanciamiento-obras-sociales-pero-el-gobierno-lo-nego-no-son-numeros-reales-n6349873",
-     "https://perfil.com/politica/la-cgt-activa-una-agenda-de-protestas-en-la-calle-contra-el-gobierno-aR3m04h5jN8O",
-     "https://www.infobae.com/politica/2026/11/23/agitado-debate-en-la-cgt-sobre-la-nueva-modalidad-de-protesta-que-estrenaran-en-diciembre/"
+     "https://www.guauformosa.com.ar/noticias/2026/12/03/43481-con-un-tibio-plan-de-lucha-la-cgt-definio-un-paro-de-cuatro-horas-para-el-21-de-diciembre",
+     "https://www.unosantafe.com.ar/el-pais/la-cgt-convoco-un-paro-cuatro-horas-el-21-diciembre-contra-el-gobierno-milei-n10295694.html",
+     "https://www.ambito.com/politica/baja-importante-el-paro-la-cgt-la-uta-critico-la-medida-y-no-se-sumara-n6352770",
+     "https://www.iprofesional.com/politica/471137-habra-colectivos-la-uta-no-se-suma-a-la-protesta-de-la-cgt-y-debilita-el-impacto-del-paro"
     ]
    },
    "nota": "El cese de diciembre: 4 horas según Perfil (25/11) e Infobae (23/11), que habla además de un «agitado debate» interno con fuentes sin nombre. La franja horaria no está definida."

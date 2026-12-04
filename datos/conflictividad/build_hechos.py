@@ -2,7 +2,7 @@ import json,collections,sys,os
 import numpy as np
 BASE=os.path.dirname(os.path.abspath(__file__))
 # Período: últimos 12 meses hasta la fecha de corte (argumento AAAA-MM-DD)
-CORTE=sys.argv[1] if len(sys.argv)>1 else '2026-11-27'
+CORTE=sys.argv[1] if len(sys.argv)>1 else '2026-12-04'
 DESDE=str(int(CORTE[:4])-1)+CORTE[4:]
 PROV={'BUENOS AIRES','CATAMARCA','CHACO','CHUBUT','CIUDAD AUTONOMA DE BUENOS AIRES','CORDOBA','CORRIENTES','ENTRE RIOS','FORMOSA','JUJUY','LA PAMPA','LA RIOJA','MENDOZA','MISIONES','NEUQUEN','RIO NEGRO','SALTA','SAN JUAN','SAN LUIS','SANTA CRUZ','SANTA FE','SANTIAGO DEL ESTERO','TIERRA DEL FUEGO','TUCUMAN'}
 CATS={'paro','toma','pol','mil','mpac','mvio','aten','carc','saq'}
@@ -23,6 +23,7 @@ COORD=[('San Fernando del Valle de Catamarca',-28.4696,-65.7795),('San Miguel de
  ('Puerto Tirol',-27.3720,-59.0824),('Comodoro Rivadavia',-45.8641,-67.4966),
  ('Bariloche',-41.1335,-71.3103),('Puerto Santa Cruz',-50.0186,-68.5226),('Concepción del Uruguay',-32.4825,-58.2372),('La Banda',-27.7333,-64.2500),
  ('Paso de los Libres',-29.7130,-57.0870),('Villa Constitución',-33.2300,-60.3300),
+ ('Rafaela',-31.2503,-61.4867),('Malargüe',-35.4745,-69.5856),('Cobos',-24.7400,-65.0800),
  ('CABA',-34.6037,-58.3816),('Nacional',-34.6037,-58.3816),('General Roca',-39.0333,-67.5833),('Rosario',-32.9468,-60.6393),
  ('San Salvador de Jujuy',-24.1858,-65.2995),('Mendoza',-32.8895,-68.8458),('Córdoba',-31.4201,-64.1888),('Mar del Plata',-38.0055,-57.5426),
  ('Neuquén',-38.9516,-68.0591),('San Juan',-31.5375,-68.5364),('Salta',-24.7821,-65.4232),('Río Gallegos',-51.6230,-69.2168),
@@ -57,7 +58,7 @@ meta=dict(titulo='Conflictividad social en Argentina: hechos significativos',per
    'procesados':'Personas con imputación o cargos formales informados; null si no se informó. Ver nota en cada caso.',
    'danos.nivel':'sin daños | menores | importantes | graves; null = sin dato.',
    'lat/lon':'Coordenadas del centro de la ciudad, no del punto exacto. Los paros nacionales se ubican en CABA y llevan aclaración en nota.'},
-  advertencias=['Cobertura parcial: '+str(len(out))+' hechos. Es una selección de hechos significativos con crónica verificable, no un censo: faltan muchas marchas semanales de jubilados, cortes de ruta y paros provinciales. San Juan, Formosa, La Rioja y Santiago del Estero tienen 5 casos; La Pampa, Chaco, Jujuy, Salta, Tucumán, Tierra del Fuego, San Luis y Entre Ríos, 6.','Muchos hechos tienen una sola fuente; algunos se apoyan en medios partidarios o militantes (La Izquierda Diario, FARCO, El Cohete a la Luna) y otros en crónicas previas del mismo día. Está indicado en cada nota.','No se encontraron saqueos ni conflictos militares en el período con las búsquedas hechas. Eso no prueba que no los haya habido.'])
+  advertencias=['Cobertura parcial: '+str(len(out))+' hechos. Es una selección de hechos significativos con crónica verificable, no un censo: faltan muchas marchas semanales de jubilados, cortes de ruta y paros provinciales. La Rioja y Santiago del Estero tienen 5 casos; La Pampa, San Juan, Tucumán, Tierra del Fuego, San Luis, Formosa y Entre Ríos, 6.','Muchos hechos tienen una sola fuente; algunos se apoyan en medios partidarios o militantes (La Izquierda Diario, FARCO, El Cohete a la Luna) y otros en crónicas previas del mismo día. Está indicado en cada nota.','No se encontraron saqueos ni conflictos militares en el período con las búsquedas hechas. Eso no prueba que no los haya habido.'])
 piq=dict(fuente='Diagnóstico Político, citado por Chequeado (01/03/2026) y por La Nación (13/01/2026)',
   urls=['https://chequeado.com/nota/javier-milei-en-la-apertura-de-sesiones-2026-hemos-terminado-con-los-piquetes-de-una-vez-por-todas-los-cuales-pasaron-de-9-mil-por-ano-a-0','https://www.lanacion.com.ar/politica/los-piquetes-se-redujeron-mas-del-527-desde-que-asumio-milei-hay-menos-protestas-de-las-nid13012026/'],
   anual={'2023':8239,'2024':5996,'2025':3893},

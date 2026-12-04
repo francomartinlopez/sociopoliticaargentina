@@ -76,3 +76,10 @@ Consulta: 25/10/2026. Archivo: `estado.json`.
 ### Pendientes
 - Número de pliegos aprobados el 26/11 (acta o lista oficial del Senado).
 - Vacantes: sin medición posterior al 18/10.
+
+## Corte del 04/12/2026
+- **Pliegos del 26/11:** Palabras del Derecho habla de «43 pliegos» en el texto, pero su desglose suma 71 (22 jueces, 31 conjueces, 11 fiscales y 7 defensores); incluye 5 jueces federales de garantías de Santa Fe (La Capital, 27/11). Sigue sin total oficial; se anotó en `sesiones_senado`.
+- **Corte Suprema y Procurador:** sin novedades halladas.
+
+### Pendientes
+- Total oficial de pliegos aprobados el 26/11; decretos de designación.

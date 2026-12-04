@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Votaciones clave en el Congreso desde el 10/12/2023",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-04",
   "convenciones": {
    "afirmativos/negativos/abstenciones/ausentes": "Tal como los publican las fuentes; null = no publicado o no encontrado.",
    "DNU": "En los ítems con dnu=true los números siguen el sentido de la validez del decreto: afirmativos = a favor del decreto, negativos = por el rechazo. Muchas fuentes los informan al revés, como votos por el rechazo; cada caso lo aclara en 'nota'.",
@@ -814,7 +814,7 @@
    "id": "ley-discapacidad-2026",
    "nombre": "Ley de Fortalecimiento, Sostenibilidad y Eficiencia Permanente del Sistema de Discapacidad",
    "impulsor": "gobierno",
-   "estado": "Sancionada (19/11/2026). Convierte en régimen permanente buena parte de la emergencia en discapacidad de 2025.",
+   "estado": "Sancionada (19/11/2026). Convierte en régimen permanente buena parte de la emergencia en discapacidad de 2025. Al 30/11/2026 no figuraba promulgada en el Boletín Oficial (Base Infoleg act. 02/12/2026); la promulgación de diciembre queda pendiente.",
    "votaciones": [
     {
      "camara": "Diputados",
@@ -901,7 +901,7 @@
    "id": "presupuesto-2027",
    "nombre": "Presupuesto 2027",
    "impulsor": "gobierno",
-   "estado": "Media sanción en Diputados (sesión del 26/11/2026, votación en general en la madrugada del 27/11): 137-111-3. El oficialismo perdió el capítulo de universidades: se rechazó su texto ($7,35 billones) y se aprobó el de la oposición ($11 billones); también cayó el capítulo de INTA, INTI, SENASA y CONICET. Pasa al Senado, donde el gobierno busca tratarlo a mediados de diciembre, en extraordinarias, sin fecha formal.",
+   "estado": "Media sanción en Diputados (sesión del 26/11/2026, votación en general en la madrugada del 27/11): 137-111-3. El oficialismo perdió el capítulo de universidades: se rechazó su texto ($7,35 billones) y se aprobó el de la oposición ($11 billones); también cayó el capítulo de INTA, INTI, SENASA y CONICET. Pasa al Senado: está en el temario de extraordinarias (Decreto 1433/2026, BO 30/11); la Comisión de Presupuesto lo convocó para el 03/12 (sin dato de dictamen) y la sesión está prevista para el 17/12 (Parlamentario, 01/12). Milei no descartó vetar el aumento universitario (Perfil, 01/12).",
    "votaciones": [
     {
      "camara": "Diputados",
@@ -927,7 +927,7 @@
        "url": "https://www.diagonales.com/nacion/diputados-dio-media-sancion-al-presupuesto-2027-y-la-oposicion-logro-un-aumento-para-las-universidades_a6b097847c34cf90c9ce8518e"
       }
      ],
-     "nota": "La sesión empezó el jueves 26/11 (quórum a las 12:20 según La Nación, con 129 presentes según Infobae) y la votación en general fue en la madrugada del viernes 27/11. Ninguna fuente publica los ausentes (serían 6 por diferencia sobre 257, sin confirmar). En particular: el capítulo II del dictamen oficial (universidades, $7,35 billones) se rechazó 121-130 (elDiarioAR, Diagonales, Letra P); el texto alternativo ($11 billones) se aprobó 138-109 según Infobae y Diagonales (138-109-4 según elDiarioAR; La Nación informa que dos diputados rectificaron y quedó 136-111). En contra votaron UxP, la izquierda, los 3 diputados de Jalil y 3 cordobeses de Llaryora; se abstuvieron Gutiérrez, Schiaretti y Torres (solo Letra P). La lista nominal de La Nación abrió sin la tabla."
+     "nota": "La sesión empezó el jueves 26/11 (quórum a las 12:20 según La Nación, con 129 presentes según Infobae) y la votación en general fue en la madrugada del viernes 27/11. Ninguna fuente publica los ausentes (serían 6 por diferencia sobre 257, sin confirmar). En particular: el capítulo II del dictamen oficial (universidades, $7,35 billones) se rechazó 121-130 (elDiarioAR, Diagonales, Letra P); el texto alternativo ($11 billones) se aprobó 138-109-4 (elDiarioAR, Perfil y Tiempo Argentino; 138-109 sin abstenciones en Infobae, Diagonales, Forbes, El Ancasti y Ámbito); solo La Nación informa que dos diputados rectificaron y quedó 136-111. En el total en general también hay diferencias: 137-111-3 (Infobae, Perfil, Forbes, El Ancasti, Tiempo Argentino), 136-111-3 (Letra P) y 136-112-3 (Parlamentario, 01/12). En contra votaron UxP, la izquierda, los 3 diputados de Jalil y 3 cordobeses de Llaryora; se abstuvieron Gutiérrez, Schiaretti y Torres (solo Letra P). La lista nominal de La Nación abrió sin la tabla."
     }
    ],
    "fuentes_estado": [
@@ -950,6 +950,14 @@
     {
      "medio": "Perfil (27/11/2026)",
      "url": "https://www.perfil.com/politica/el-oficialismo-consiguio-aprobar-el-presupuesto-2027-en-diputados-pero-perdio-un-articulo-clave-vinculado-a-las-universidades-aMsXP9X6HTdR"
+    },
+    {
+     "medio": "Parlamentario (01/12/2026)",
+     "url": "https://www.parlamentario.com/2026/12/01/el-senado-abre-el-debate-del-presupuesto-2027-este-jueves-al-mediodia/"
+    },
+    {
+     "medio": "Perfil (01/12/2026)",
+     "url": "https://perfil.com/politica/pese-a-la-aprobacion-en-diputados-milei-no-descarto-vetar-el-financiamiento-universitario-en-el-presupuesto-2027-aHG3W5Y1farM"
     }
    ],
    "nota": "Dictamen de mayoría del 17/11/2026: las 27 firmas coinciden en Parlamentario, El Sol y Mundo Empresarial (El Sol las cuenta sobre 49 integrantes de la comisión; los otros dos, sobre 48 presentes). Los detalles de la votación del 26-27/11 están en la nota de la votación.",
@@ -970,7 +978,7 @@
    "id": "eliminacion-paso-2027",
    "nombre": "Eliminación/suspensión de las PASO 2027 (reforma electoral)",
    "impulsor": "gobierno",
-   "estado": "Media sanción en el Senado (26/11/2026): 43-29-0, con 72 presentes (hacían falta 37). Suspende las PASO solo para 2027, incorpora Ficha Limpia (condena por delito doloso confirmada en segunda instancia), deroga la veda, deja el debate presidencial obligatorio solo para el balotaje, baja la publicidad audiovisual gratuita y elige el Parlasur en forma indirecta; las provincias tienen 90 días para adherir a la simultaneidad. Quedaron afuera las colectoras. Pasa a Diputados, probablemente en extraordinarias.",
+   "estado": "Media sanción en el Senado (26/11/2026): 43-29-0, con 72 presentes (hacían falta 37). Suspende las PASO solo para 2027, incorpora Ficha Limpia (condena por delito doloso confirmada en segunda instancia), deroga la veda, deja el debate presidencial obligatorio solo para el balotaje, baja la publicidad audiovisual gratuita y elige el Parlasur en forma indirecta; las provincias tienen 90 días para adherir a la simultaneidad. Quedaron afuera las colectoras. Pasa a Diputados: está en el temario de extraordinarias (Decreto 1433/2026) y la sesión se prevé para el 15 o 16/12 (Parlamentario, 01/12).",
    "votaciones": [
     {
      "camara": "Senado",
@@ -1047,6 +1055,10 @@
     {
      "medio": "Noticias NQN (18/11/2026)",
      "url": "https://www.noticiasnqn.com.ar/noticias/2026/11/18/361425-el-senado-firmo-el-dictamen-para-suspender-las-paso-de-2027-y-eliminar-la-veda-electoral"
+    },
+    {
+     "medio": "Parlamentario (01/12/2026)",
+     "url": "https://www.parlamentario.com/2026/12/01/diputados-preve-ir-dos-veces-al-recinto-este-mes-con-la-reforma-electoral-y-la-ley-malvinas-como-prioridades/"
     }
    ],
    "nota": "Hace falta mayoría absoluta: 37 senadores y 129 diputados. Según Parlamentario, LLA tiene 20 senadores hasta que asuma el reemplazo de Pagotto, que falleció. Parlamentario (18/11) nombra 8 firmas sin disidencia y dice que faltaban firmas para llegar a las necesarias; Noticias NQN suma 11 con las 3 disidencias.",
@@ -1067,8 +1079,30 @@
    "id": "carta-organica-bcra-2026",
    "nombre": "Reforma de la Carta Orgánica del Banco Central",
    "impulsor": "gobierno",
-   "estado": "Sancionada (26/11/2026): Diputados aceptó los cambios del Senado con 141 afirmativos y 99 abstenciones. Entre los cambios, la remoción de autoridades del BCRA requiere 37 votos en el Senado.",
+   "estado": "Sancionada (26/11/2026): Diputados aceptó los cambios del Senado con 141 afirmativos y 99 abstenciones. Entre los cambios, la remoción de autoridades del BCRA requiere 37 votos en el Senado. Al 30/11/2026 la ley no figuraba publicada en el Boletín Oficial (Base Infoleg act. 02/12/2026).",
    "votaciones": [
+    {
+     "camara": "Senado",
+     "fecha": "2026-09-24",
+     "etapa": "Media sanción con cambios (vuelve a Diputados)",
+     "tipo": "en general",
+     "afirmativos": 46,
+     "negativos": 22,
+     "abstenciones": null,
+     "ausentes": null,
+     "resultado": "Aprobada con modificaciones; vuelve a Diputados",
+     "fuentes": [
+      {
+       "medio": "Forbes Argentina (24/09/2026)",
+       "url": "https://www.forbesargentina.com/today/el-senado-aprobo-reforma-carta-organica-banco-central-vuelve-diputados-n98699"
+      },
+      {
+       "medio": "El Litoral (24/09/2026)",
+       "url": "https://www.ellitoral.com/politica/senado-cartaorganica-bcra-patriciabullrich_0_0MnQJnoWtW.html"
+      }
+     ],
+     "nota": "46-22 en las dos fuentes; ninguna informa abstenciones ni ausentes. Los cambios tocan la designación y remoción de autoridades. Cargada en el corte del 04/12/2026 (estaba pendiente). Sin lista nominal: no se computa en el alineamiento de senadores."
+    },
     {
      "camara": "Diputados",
      "fecha": "2026-11-26",
@@ -1089,10 +1123,20 @@
        "url": "https://noticiasargentinas.com/politica/diputados-convirtio-en-ley-la-reforma-de-la-carta-organica-del-banco-central-con-los-ajustes-realizados-en-el-senado_a6b0860fb272556b8ed7af2f3"
       }
      ],
-     "nota": "141 afirmativos y 99 abstenciones en las dos fuentes; los 0 negativos solo los informa La Nación. Se abstuvieron UxP, el FIT, Elijo Catamarca, Encuentro Federal y parte de Provincias Unidas (La Nación). Falta cargar la votación del Senado del 24/09/2026 (pendiente)."
+     "nota": "141 afirmativos y 99 abstenciones en las dos fuentes; los 0 negativos solo los informa La Nación. Se abstuvieron UxP, el FIT, Elijo Catamarca, Encuentro Federal y parte de Provincias Unidas (La Nación)."
     }
    ],
    "resumen_index": [
+    {
+     "camara": "Senado",
+     "fecha": "2026-09-24",
+     "etapa": "Media sanción",
+     "v": [
+      46,
+      22,
+      null
+     ]
+    },
     {
      "camara": "Diputados",
      "fecha": "2026-11-26",

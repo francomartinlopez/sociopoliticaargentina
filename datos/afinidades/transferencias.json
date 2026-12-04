@@ -2,7 +2,7 @@
  "meta": {
   "generado": "2026-10-25",
   "unidad": "millones de pesos corrientes (sin deflactar)",
-  "periodo_transferencias": "2025-11..2026-10 (últimos 12 meses con dato). Oct-2026: no hubo ATN pagados (Economis, 03/11/2026); los 13.500 millones devengados el 30/10 se pagaron a comienzos de noviembre.",
+  "periodo_transferencias": "2025-12..2026-11 (últimos 12 meses con dato). Desde el corte del 04/12/2026 sale nov-2025 (0 en todas las provincias) y entra nov-2026 (15.500 millones pagados). Antes: 2025-11..2026-10 (últimos 12 meses con dato). Oct-2026: no hubo ATN pagados (Economis, 03/11/2026); los 13.500 millones devengados el 30/10 se pagaron a comienzos de noviembre.",
   "definiciones": {
    "TNA": "Transferencias no automáticas (corrientes + capital) de la Administración Nacional a provincias y CABA. Politikon Chaco las mide en etapa 'pagado' con base en Presupuesto Abierto e INCLUYE los ATN: para el indicador del sitio (no automáticas + ATN) no hay que sumar los ATN dos veces.",
    "ATN": "Aportes del Tesoro Nacional (Ley 23.548, art. 3 inc. d), giros discrecionales del fondo ATN."
@@ -20,14 +20,15 @@
   ],
   "metodo_tna": "Presupuesto Abierto, visualización «¿Dónde se gasta?» (endpoint REST público rest-api/visualizaciones/donde-se-gasta/{ejercicio}/filter), crédito PAGADO por ubicación geográfica, filtrado por inciso 5, principal 7 (corrientes) y 8 (capital) y parcial 1 a 5 (Administración Pública Provincial; 2 y 5 sin movimientos; 3 empresas públicas provinciales; 4 instituciones de enseñanza provinciales). Los ATN se identifican con el mismo endpoint filtrando servicio 325 (Ministerio del Interior), programa 19 (Relaciones con las Provincias y Desarrollo Regional), actividad 21 (ATN). Por qué año 2025 y no nov-2025 a oct-2026 (ventana de los ATN): la fuente accesible solo da acumulados por ejercicio. Las bases mensuales (credito-mensual en dgsiaf-repo.mecon.gob.ar) siguen bloqueadas y la API /api/v1/credito pide un token personal. 2025 es el último período de 12 meses completo por provincia y coincide con el año del denominador. 2026 va como acumulado al 18/11/2026 (antes, al 04/11/2026 y al 23/10/2026).",
   "control_2026_10_30": "Presupuesto Abierto (¿Dónde se gasta?, servicio 325, programa 19, actividad 21), consultado el 30/10/2026: el ATN pagado de 2026 sigue en 184.000 millones, igual que el acumulado ene-sep. No se registran giros de ATN en octubre hasta la última actualización de la fuente; octubre no se carga hasta que termine el mes y lo confirme una segunda fuente.",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-04",
   "control_2026_11_06": "Presupuesto Abierto (rest-api/ejercicio/allForVisualizaciones: ejercicio 2026 actualizado el 04/11/2026), consultado el 06/11/2026: ATN pagado 2026 = 197.500 millones (184.000 a septiembre + 13.500 en Chaco 4.000, Corrientes 3.500, Entre Ríos 3.000 y Misiones 3.000). Economis (03/11/2026) informa que en octubre no hubo ATN pagados y que esos montos se devengaron el 30/10 y se pagan en noviembre. Se carga oct-2026 = 0 en las 24 jurisdicciones; los 13.500 van a nov-2026 cuando cierre el mes.",
   "control_2026_11_13": "Presupuesto Abierto (rest-api/ejercicio/allForVisualizaciones: ejercicio 2026 actualizado el 11/11/2026), consultado el 13/11/2026: ATN pagado 2026 = 197.500 millones, sin cambios desde el 04/11 (no hubo otros giros de ATN hasta la última actualización). La distribución de los 13.500 pagados a comienzos de noviembre (Chaco 4.000, Corrientes 3.500, Entre Ríos 3.000, Misiones 3.000) la confirman Politikon Chaco (Diario Río Negro/NA, 04/11; El Argentino Diario, 05/11) y Argañaraz (Economis, 04/11), y coincide provincia por provincia con Presupuesto Abierto. Se carga en atn.nov_2026_parcial_millones de cada provincia. Noviembre no cerró: la ventana de 12 meses (nov-2025 a oct-2026), total_12m_millones y los indicadores no cambian. Al cierre de noviembre, la ventana pasa a dic-2025 a nov-2026 (sale nov-2025, que es 0 en las 24).",
   "control_2026_11_20": "Presupuesto Abierto (rest-api/ejercicio/allForVisualizaciones: ejercicio 2026 actualizado el 18/11/2026), consultado el 20/11/2026: ATN pagado 2026 = 197.500 millones, sin cambios desde el 04/11; coincide provincia por provincia con acumulado_2026_al_11_11_millones. No hubo otros giros de ATN hasta la última actualización de la fuente, y la búsqueda en prensa (13 al 20/11) no encontró giros nuevos: solo notas sobre los 13.500 de comienzos de noviembre. Noviembre no cerró: la ventana de 12 meses (nov-2025 a oct-2026), total_12m_millones y los indicadores atn_* no cambian. Se actualizó el acumulado TNA 2026 al 18/11/2026 (1.103.931,4 millones; antes 1.097.403,1 al 04/11) y se recalcularon participacion_2026_pct y discrecionales_2026_acum_*. La cifra de TNA de octubre (89.259) queda confirmada con Politikon Chaco (Contexto Tucumán, 04/11/2026).",
-  "control_2026_11_27": "Presupuesto Abierto (rest-api/ejercicio/allForVisualizaciones: ejercicio 2026 actualizado el 25/11/2026), consultado el 27/11/2026: ATN pagado 2026 = 199.500 millones (197.500 al 18/11). La diferencia es un giro de 2.000 millones a Santa Cruz (acumulado 2026: 8.000; antes 6.000), que se suma a su parcial de noviembre. Las demás provincias coinciden con acumulado_2026_al_11_11_millones. La búsqueda en prensa no se pudo hacer en este corte (cupo de búsquedas agotado): el giro a Santa Cruz no tiene confirmación periodística. Noviembre no cerró: la ventana de 12 meses (nov-2025 a oct-2026), total_12m_millones y los indicadores atn_* no cambian. El acumulado de TNA 2026 no se actualizó en este corte (sigue al 18/11/2026)."
+  "control_2026_11_27": "Presupuesto Abierto (rest-api/ejercicio/allForVisualizaciones: ejercicio 2026 actualizado el 25/11/2026), consultado el 27/11/2026: ATN pagado 2026 = 199.500 millones (197.500 al 18/11). La diferencia es un giro de 2.000 millones a Santa Cruz (acumulado 2026: 8.000; antes 6.000), que se suma a su parcial de noviembre. Las demás provincias coinciden con acumulado_2026_al_11_11_millones. La búsqueda en prensa no se pudo hacer en este corte (cupo de búsquedas agotado): el giro a Santa Cruz no tiene confirmación periodística. Noviembre no cerró: la ventana de 12 meses (nov-2025 a oct-2026), total_12m_millones y los indicadores atn_* no cambian. El acumulado de TNA 2026 no se actualizó en este corte (sigue al 18/11/2026).",
+  "control_2026_12_04": "Presupuesto Abierto: el ejercicio 2026 se actualizó el 02/12/2026 (rest-api/ejercicio/allForVisualizaciones); consulta del 04/12 con el mismo endpoint y filtro (servicio 325, programa 19, actividad 21). ATN pagado 2026: 199.500 millones, sin cambios desde el 25/11: noviembre cierra con 15.500 (Chaco 4.000, Corrientes 3.500, Entre Ríos 3.000, Misiones 3.000 y Santa Cruz 2.000). Se movió la ventana a dic-2025–nov-2026 y se recalcularon atn_12m y los indicadores atn_*. Devengado y no pagado: 13.000 millones (Corrientes 2.000, Jujuy 2.000, Misiones 5.000, Santa Fe 4.000); sin confirmación periodística en este corte. TNA 2026: no se actualizó (sigue al 18/11/2026)."
  },
  "totales_nacionales": {
-  "atn_12m_millones": 260000,
+  "atn_12m_millones": 275500,
   "atn_2025_millones": {
    "valor": 207500,
    "f": "BAE Negocios (Politikon Chaco)",
@@ -193,6 +194,17 @@
    ],
    "nota": "Economis titula «9.500 millones a tres provincias» porque deja afuera a Chaco en el título; el cuerpo de la nota da los cuatro montos (13.500). El Argentino Diario y Diario Río Negro (Politikon) informan 184.000 en los diez primeros meses de 2026 (18 % de los 1.204.482 millones recaudados por el fondo) y ningún giro en octubre.",
    "acumulado_2026_al_25_11_millones": 199500
+  },
+  "atn_2026_ene_nov_millones": {
+   "valor": 199500,
+   "fuentes": [
+    {
+     "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+     "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+     "fecha": "2026-12-04"
+    }
+   ],
+   "nota": "Noviembre cerrado: 15.500 millones pagados en el mes. Además hay 13.000 millones devengados sin pagar (Corrientes 2.000, Jujuy 2.000, Misiones 5.000, Santa Fe 4.000), que se cargan cuando se paguen."
   }
  },
  "provincias": {
@@ -200,16 +212,16 @@
    "nombre": "Buenos Aires",
    "atn": {
     "total_12m_millones": 0,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 0,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 0,
     "fuentes": [
@@ -257,13 +269,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -288,7 +305,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 0,
-    "acumulado_2026_al_25_11_millones": 0
+    "acumulado_2026_al_25_11_millones": 0,
+    "acumulado_2026_ene_nov_millones": 0
    },
    "tna": {
     "total_12m_millones": 483170.7,
@@ -416,7 +434,7 @@
     "atn_por_habitante_pesos": 0.0,
     "discrecionales_pct_presupuesto": 1.321,
     "discrecionales_por_habitante_pesos": 27572.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.614,
     "discrecionales_2026_acum_por_habitante_pesos": 12804.0
    },
@@ -426,16 +444,16 @@
    "nombre": "Catamarca",
    "atn": {
     "total_12m_millones": 29000,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 10500,
      "2026-01..2026-05": 6500,
      "2026-06": 0,
      "2026-07": 5000,
      "2026-08": 0,
      "2026-09": 7000,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 18500,
     "fuentes": [
@@ -483,13 +501,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 18500,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -514,7 +537,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 18500,
-    "acumulado_2026_al_25_11_millones": 18500
+    "acumulado_2026_al_25_11_millones": 18500,
+    "acumulado_2026_ene_nov_millones": 18500
    },
    "tna": {
     "total_12m_millones": 35011.5,
@@ -593,7 +617,7 @@
     "atn_por_habitante_pesos": 67511.0,
     "discrecionales_pct_presupuesto": 1.777,
     "discrecionales_por_habitante_pesos": 81505.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 2.006,
     "discrecionales_2026_acum_por_habitante_pesos": 91992.0
    },
@@ -602,17 +626,17 @@
   "CHACO": {
    "nombre": "Chaco",
    "atn": {
-    "total_12m_millones": 21000,
-    "periodo": "2025-11..2026-10",
+    "total_12m_millones": 25000,
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 11000,
      "2026-01..2026-05": 10000,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 4000
     },
     "acumulado_2026_ene_sep_millones": 10000,
     "fuentes": [
@@ -660,6 +684,11 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 10000,
@@ -669,7 +698,7 @@
     "nov_2026_parcial_millones": {
      "valor": 4000,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -694,7 +723,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 14000,
-    "acumulado_2026_al_25_11_millones": 14000
+    "acumulado_2026_al_25_11_millones": 14000,
+    "acumulado_2026_ene_nov_millones": 14000
    },
    "tna": {
     "total_12m_millones": 109493.4,
@@ -769,11 +799,11 @@
     "cruce": null
    },
    "indicadores": {
-    "atn_pct_gasto": 0.476,
-    "atn_por_habitante_pesos": 18591.0,
+    "atn_pct_gasto": 0.566,
+    "atn_por_habitante_pesos": 22132.0,
     "discrecionales_pct_presupuesto": 2.48,
     "discrecionales_por_habitante_pesos": 96931.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 1.163,
     "discrecionales_2026_acum_por_habitante_pesos": 45482.0
    },
@@ -783,16 +813,16 @@
    "nombre": "Chubut",
    "atn": {
     "total_12m_millones": 16000,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 9500,
      "2026-01..2026-05": 6500,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 6500,
     "fuentes": [
@@ -840,13 +870,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 6500,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -871,7 +906,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 6500,
-    "acumulado_2026_al_25_11_millones": 6500
+    "acumulado_2026_al_25_11_millones": 6500,
+    "acumulado_2026_ene_nov_millones": 6500
    },
    "tna": {
     "total_12m_millones": 23345.3,
@@ -949,7 +985,7 @@
     "atn_por_habitante_pesos": 26999.0,
     "discrecionales_pct_presupuesto": 0.787,
     "discrecionales_por_habitante_pesos": 39393.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.559,
     "discrecionales_2026_acum_por_habitante_pesos": 27994.0
    },
@@ -961,16 +997,16 @@
    "nombre": "CABA",
    "atn": {
     "total_12m_millones": 0,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 0,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 0,
     "fuentes": [
@@ -1018,13 +1054,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -1049,7 +1090,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 0,
-    "acumulado_2026_al_25_11_millones": 0
+    "acumulado_2026_al_25_11_millones": 0,
+    "acumulado_2026_ene_nov_millones": 0
    },
    "tna": {
     "total_12m_millones": 1172231.3,
@@ -1131,7 +1173,7 @@
     "atn_por_habitante_pesos": 0.0,
     "discrecionales_pct_presupuesto": 8.524,
     "discrecionales_por_habitante_pesos": 375510.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.713,
     "discrecionales_2026_acum_por_habitante_pesos": 31402.0
    },
@@ -1143,16 +1185,16 @@
    "nombre": "Córdoba",
    "atn": {
     "total_12m_millones": 5000,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 0,
      "2026-06": 0,
      "2026-07": 5000,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 5000,
     "fuentes": [
@@ -1200,13 +1242,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 5000,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -1231,7 +1278,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 5000,
-    "acumulado_2026_al_25_11_millones": 5000
+    "acumulado_2026_al_25_11_millones": 5000,
+    "acumulado_2026_ene_nov_millones": 5000
    },
    "tna": {
     "total_12m_millones": 69339.7,
@@ -1322,7 +1370,7 @@
     "atn_por_habitante_pesos": 1302.0,
     "discrecionales_pct_presupuesto": 0.588,
     "discrecionales_por_habitante_pesos": 18053.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.579,
     "discrecionales_2026_acum_por_habitante_pesos": 17777.0
    },
@@ -1331,17 +1379,17 @@
   "CORRIENTES": {
    "nombre": "Corrientes",
    "atn": {
-    "total_12m_millones": 19000,
-    "periodo": "2025-11..2026-10",
+    "total_12m_millones": 22500,
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 14000,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 5000,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 3500
     },
     "acumulado_2026_ene_sep_millones": 19000,
     "fuentes": [
@@ -1389,16 +1437,22 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 19000,
     "notas": [
-     "Oct-2026: 0 pagado. Se devengaron 3.500 millones el 30/10/2026. pagados a comienzos de noviembre (Economis. 03/11/2026). Presupuesto Abierto. con datos al 04/11/2026. ya los registra como pagados: ATN 2026 = 22.500 millones. Se cargan en nov-2026 cuando cierre el mes."
+     "Oct-2026: 0 pagado. Se devengaron 3.500 millones el 30/10/2026. pagados a comienzos de noviembre (Economis. 03/11/2026). Presupuesto Abierto. con datos al 04/11/2026. ya los registra como pagados: ATN 2026 = 22.500 millones. Se cargan en nov-2026 cuando cierre el mes.",
+     "Presupuesto Abierto (ejercicio 2026 actualizado el 02/12/2026) registra 2.000 millones devengados y todavía no pagados (devengado 24.500, pagado 22.500). Con el criterio de octubre, se cargan en el mes en que se paguen."
     ],
     "nov_2026_parcial_millones": {
      "valor": 3500,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -1423,7 +1477,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 22500,
-    "acumulado_2026_al_25_11_millones": 22500
+    "acumulado_2026_al_25_11_millones": 22500,
+    "acumulado_2026_ene_nov_millones": 22500
    },
    "tna": {
     "total_12m_millones": 26708.6,
@@ -1517,11 +1572,11 @@
     "cruce": null
    },
    "indicadores": {
-    "atn_pct_gasto": 0.583,
-    "atn_por_habitante_pesos": 15668.0,
+    "atn_pct_gasto": 0.69,
+    "atn_por_habitante_pesos": 18554.0,
     "discrecionales_pct_presupuesto": 0.819,
     "discrecionales_por_habitante_pesos": 22024.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 1.644,
     "discrecionales_2026_acum_por_habitante_pesos": 44205.0
    },
@@ -1530,17 +1585,17 @@
   "ENTRE RIOS": {
    "nombre": "Entre Ríos",
    "atn": {
-    "total_12m_millones": 22000,
-    "periodo": "2025-11..2026-10",
+    "total_12m_millones": 25000,
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 7000,
      "2026-01..2026-05": 10000,
      "2026-06": 0,
      "2026-07": 5000,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 3000
     },
     "acumulado_2026_ene_sep_millones": 15000,
     "fuentes": [
@@ -1588,6 +1643,11 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 15000,
@@ -1597,7 +1657,7 @@
     "nov_2026_parcial_millones": {
      "valor": 3000,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -1622,7 +1682,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 18000,
-    "acumulado_2026_al_25_11_millones": 18000
+    "acumulado_2026_al_25_11_millones": 18000,
+    "acumulado_2026_ene_nov_millones": 18000
    },
    "tna": {
     "total_12m_millones": 61960.3,
@@ -1714,11 +1775,11 @@
     "cruce": null
    },
    "indicadores": {
-    "atn_pct_gasto": 0.441,
-    "atn_por_habitante_pesos": 15432.0,
+    "atn_pct_gasto": 0.501,
+    "atn_por_habitante_pesos": 17537.0,
     "discrecionales_pct_presupuesto": 1.242,
     "discrecionales_por_habitante_pesos": 43463.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 1.6,
     "discrecionales_2026_acum_por_habitante_pesos": 56000.0
    },
@@ -1728,16 +1789,16 @@
    "nombre": "Formosa",
    "atn": {
     "total_12m_millones": 0,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 0,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 0,
     "fuentes": [
@@ -1785,13 +1846,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -1816,7 +1882,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 0,
-    "acumulado_2026_al_25_11_millones": 0
+    "acumulado_2026_al_25_11_millones": 0,
+    "acumulado_2026_ene_nov_millones": 0
    },
    "tna": {
     "total_12m_millones": 16116.1,
@@ -1884,7 +1951,7 @@
     "atn_por_habitante_pesos": 0.0,
     "discrecionales_pct_presupuesto": 0.587,
     "discrecionales_por_habitante_pesos": 26532.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.273,
     "discrecionales_2026_acum_por_habitante_pesos": 12349.0
    },
@@ -1894,16 +1961,16 @@
    "nombre": "Jujuy",
    "atn": {
     "total_12m_millones": 13500,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 5000,
      "2026-06": 0,
      "2026-07": 5000,
      "2026-08": 0,
      "2026-09": 3500,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 13500,
     "fuentes": [
@@ -1951,13 +2018,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 13500,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -1982,7 +2054,11 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 13500,
-    "acumulado_2026_al_25_11_millones": 13500
+    "acumulado_2026_al_25_11_millones": 13500,
+    "acumulado_2026_ene_nov_millones": 13500,
+    "notas": [
+     "Presupuesto Abierto (ejercicio 2026 actualizado el 02/12/2026) registra 2.000 millones devengados y todavía no pagados (devengado 15.500, pagado 13.500). Con el criterio de octubre, se cargan en el mes en que se paguen."
+    ]
    },
    "tna": {
     "total_12m_millones": 27876.1,
@@ -2061,7 +2137,7 @@
     "atn_por_habitante_pesos": 16634.0,
     "discrecionales_pct_presupuesto": 1.201,
     "discrecionales_por_habitante_pesos": 34347.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 1.274,
     "discrecionales_2026_acum_por_habitante_pesos": 36408.0
    },
@@ -2071,16 +2147,16 @@
    "nombre": "La Pampa",
    "atn": {
     "total_12m_millones": 3500,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 0,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 3500,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 3500,
     "fuentes": [
@@ -2128,13 +2204,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 3500,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -2159,7 +2240,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 3500,
-    "acumulado_2026_al_25_11_millones": 3500
+    "acumulado_2026_al_25_11_millones": 3500,
+    "acumulado_2026_ene_nov_millones": 3500
    },
    "tna": {
     "total_12m_millones": 6632.9,
@@ -2258,7 +2340,7 @@
     "atn_por_habitante_pesos": 9672.0,
     "discrecionales_pct_presupuesto": 0.333,
     "discrecionales_por_habitante_pesos": 18330.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %. La Pampa: denominador = gasto presupuestado 2025 (Ley 3603).",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %. La Pampa: denominador = gasto presupuestado 2025 (Ley 3603).",
     "discrecionales_2026_acum_pct_gasto_2025": 2.936,
     "discrecionales_2026_acum_por_habitante_pesos": 161565.0
    },
@@ -2268,16 +2350,16 @@
    "nombre": "La Rioja",
    "atn": {
     "total_12m_millones": 0,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 0,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 0,
     "fuentes": [
@@ -2325,13 +2407,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -2356,7 +2443,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 0,
-    "acumulado_2026_al_25_11_millones": 0
+    "acumulado_2026_al_25_11_millones": 0,
+    "acumulado_2026_ene_nov_millones": 0
    },
    "tna": {
     "total_12m_millones": 15025.2,
@@ -2447,7 +2535,7 @@
     "atn_por_habitante_pesos": 0.0,
     "discrecionales_pct_presupuesto": 1.071,
     "discrecionales_por_habitante_pesos": 39142.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.256,
     "discrecionales_2026_acum_por_habitante_pesos": 9367.0
    },
@@ -2457,16 +2545,16 @@
    "nombre": "Mendoza",
    "atn": {
     "total_12m_millones": 14000,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 14000,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 14000,
     "fuentes": [
@@ -2514,13 +2602,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 14000,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -2545,7 +2638,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 14000,
-    "acumulado_2026_al_25_11_millones": 14000
+    "acumulado_2026_al_25_11_millones": 14000,
+    "acumulado_2026_ene_nov_millones": 14000
    },
    "tna": {
     "total_12m_millones": 22758.0,
@@ -2617,7 +2711,7 @@
     "atn_por_habitante_pesos": 6851.0,
     "discrecionales_pct_presupuesto": 0.478,
     "discrecionales_por_habitante_pesos": 11137.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.745,
     "discrecionales_2026_acum_por_habitante_pesos": 17348.0
    },
@@ -2626,17 +2720,17 @@
   "MISIONES": {
    "nombre": "Misiones",
    "atn": {
-    "total_12m_millones": 37000,
-    "periodo": "2025-11..2026-10",
+    "total_12m_millones": 40000,
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 12000,
      "2026-01..2026-05": 15000,
      "2026-06": 0,
      "2026-07": 5000,
      "2026-08": 0,
      "2026-09": 5000,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 3000
     },
     "acumulado_2026_ene_sep_millones": 25000,
     "fuentes": [
@@ -2684,16 +2778,22 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 25000,
     "notas": [
-     "Oct-2026: 0 pagado. Se devengaron 3.000 millones el 30/10/2026. pagados a comienzos de noviembre (Economis. 03/11/2026). Presupuesto Abierto. con datos al 04/11/2026. ya los registra como pagados: ATN 2026 = 28.000 millones. Se cargan en nov-2026 cuando cierre el mes."
+     "Oct-2026: 0 pagado. Se devengaron 3.000 millones el 30/10/2026. pagados a comienzos de noviembre (Economis. 03/11/2026). Presupuesto Abierto. con datos al 04/11/2026. ya los registra como pagados: ATN 2026 = 28.000 millones. Se cargan en nov-2026 cuando cierre el mes.",
+     "Presupuesto Abierto (ejercicio 2026 actualizado el 02/12/2026) registra 5.000 millones devengados y todavía no pagados (devengado 33.000, pagado 28.000). Con el criterio de octubre, se cargan en el mes en que se paguen."
     ],
     "nov_2026_parcial_millones": {
      "valor": 3000,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -2718,7 +2818,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 28000,
-    "acumulado_2026_al_25_11_millones": 28000
+    "acumulado_2026_al_25_11_millones": 28000,
+    "acumulado_2026_ene_nov_millones": 28000
    },
    "tna": {
     "total_12m_millones": 32378.7,
@@ -2793,11 +2894,11 @@
     "cruce": null
    },
    "indicadores": {
-    "atn_pct_gasto": 0.97,
-    "atn_por_habitante_pesos": 28932.0,
+    "atn_pct_gasto": 1.048,
+    "atn_por_habitante_pesos": 31278.0,
     "discrecionales_pct_presupuesto": 0.849,
     "discrecionales_por_habitante_pesos": 25318.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 1.589,
     "discrecionales_2026_acum_por_habitante_pesos": 47404.0
    },
@@ -2807,16 +2908,16 @@
    "nombre": "Neuquén",
    "atn": {
     "total_12m_millones": 12000,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 12000,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 12000,
     "fuentes": [
@@ -2864,13 +2965,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 12000,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -2895,7 +3001,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 12000,
-    "acumulado_2026_al_25_11_millones": 12000
+    "acumulado_2026_al_25_11_millones": 12000,
+    "acumulado_2026_ene_nov_millones": 12000
    },
    "tna": {
     "total_12m_millones": 83103.4,
@@ -2985,7 +3092,7 @@
     "atn_por_habitante_pesos": 16882.0,
     "discrecionales_pct_presupuesto": 1.133,
     "discrecionales_por_habitante_pesos": 116913.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.834,
     "discrecionales_2026_acum_por_habitante_pesos": 86046.0
    },
@@ -2995,16 +3102,16 @@
    "nombre": "Río Negro",
    "atn": {
     "total_12m_millones": 0,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 0,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 0,
     "fuentes": [
@@ -3052,13 +3159,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -3083,7 +3195,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 0,
-    "acumulado_2026_al_25_11_millones": 0
+    "acumulado_2026_al_25_11_millones": 0,
+    "acumulado_2026_ene_nov_millones": 0
    },
    "tna": {
     "total_12m_millones": 12788.2,
@@ -3169,7 +3282,7 @@
     "atn_por_habitante_pesos": 0.0,
     "discrecionales_pct_presupuesto": 0.501,
     "discrecionales_por_habitante_pesos": 17033.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.242,
     "discrecionales_2026_acum_por_habitante_pesos": 8217.0
    },
@@ -3179,16 +3292,16 @@
    "nombre": "Salta",
    "atn": {
     "total_12m_millones": 24000,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 6000,
      "2026-01..2026-05": 11000,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 7000,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 18000,
     "fuentes": [
@@ -3236,13 +3349,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 18000,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -3267,7 +3385,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 18000,
-    "acumulado_2026_al_25_11_millones": 18000
+    "acumulado_2026_al_25_11_millones": 18000,
+    "acumulado_2026_ene_nov_millones": 18000
    },
    "tna": {
     "total_12m_millones": 46570.8,
@@ -3346,7 +3465,7 @@
     "atn_por_habitante_pesos": 16651.0,
     "discrecionales_pct_presupuesto": 1.443,
     "discrecionales_por_habitante_pesos": 32311.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 1.103,
     "discrecionales_2026_acum_por_habitante_pesos": 24701.0
    },
@@ -3356,16 +3475,16 @@
    "nombre": "San Juan",
    "atn": {
     "total_12m_millones": 10000,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 10000,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 10000,
     "fuentes": [
@@ -3413,13 +3532,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 10000,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -3444,7 +3568,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 10000,
-    "acumulado_2026_al_25_11_millones": 10000
+    "acumulado_2026_al_25_11_millones": 10000,
+    "acumulado_2026_ene_nov_millones": 10000
    },
    "tna": {
     "total_12m_millones": 17516.1,
@@ -3511,7 +3636,7 @@
     "atn_por_habitante_pesos": 12153.0,
     "discrecionales_pct_presupuesto": 0.695,
     "discrecionales_por_habitante_pesos": 21287.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.697,
     "discrecionales_2026_acum_por_habitante_pesos": 21370.0
    },
@@ -3521,16 +3646,16 @@
    "nombre": "San Luis",
    "atn": {
     "total_12m_millones": 0,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 0,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 0,
     "fuentes": [
@@ -3578,13 +3703,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -3609,7 +3739,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 0,
-    "acumulado_2026_al_25_11_millones": 0
+    "acumulado_2026_al_25_11_millones": 0,
+    "acumulado_2026_ene_nov_millones": 0
    },
    "tna": {
     "total_12m_millones": 15605.2,
@@ -3677,7 +3808,7 @@
     "atn_por_habitante_pesos": 0.0,
     "discrecionales_pct_presupuesto": 0.912,
     "discrecionales_por_habitante_pesos": 28788.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.955,
     "discrecionales_2026_acum_por_habitante_pesos": 30176.0
    },
@@ -3686,17 +3817,17 @@
   "SANTA CRUZ": {
    "nombre": "Santa Cruz",
    "atn": {
-    "total_12m_millones": 6000,
-    "periodo": "2025-11..2026-10",
+    "total_12m_millones": 8000,
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 4000,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 2000,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 2000
     },
     "acumulado_2026_ene_sep_millones": 6000,
     "fuentes": [
@@ -3744,13 +3875,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 6000,
     "nov_2026_parcial_millones": {
      "valor": 2000,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -3780,7 +3916,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 6000,
-    "acumulado_2026_al_25_11_millones": 8000
+    "acumulado_2026_al_25_11_millones": 8000,
+    "acumulado_2026_ene_nov_millones": 8000
    },
    "tna": {
     "total_12m_millones": 45306.1,
@@ -3847,11 +3984,11 @@
     }
    },
    "indicadores": {
-    "atn_pct_gasto": 0.242,
-    "atn_por_habitante_pesos": 17792.0,
+    "atn_pct_gasto": 0.323,
+    "atn_por_habitante_pesos": 23723.0,
     "discrecionales_pct_presupuesto": 1.827,
     "discrecionales_por_habitante_pesos": 134349.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.436,
     "discrecionales_2026_acum_por_habitante_pesos": 32047.0
    },
@@ -3861,16 +3998,16 @@
    "nombre": "Santa Fe",
    "atn": {
     "total_12m_millones": 8000,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 3000,
      "2026-06": 0,
      "2026-07": 5000,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 8000,
     "fuentes": [
@@ -3918,13 +4055,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 8000,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -3949,7 +4091,11 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 8000,
-    "acumulado_2026_al_25_11_millones": 8000
+    "acumulado_2026_al_25_11_millones": 8000,
+    "acumulado_2026_ene_nov_millones": 8000,
+    "notas": [
+     "Presupuesto Abierto (ejercicio 2026 actualizado el 02/12/2026) registra 4.000 millones devengados y todavía no pagados (devengado 12.000, pagado 8.000). Con el criterio de octubre, se cargan en el mes en que se paguen."
+    ]
    },
    "tna": {
     "total_12m_millones": 55112.7,
@@ -4069,7 +4215,7 @@
     "atn_por_habitante_pesos": 2257.0,
     "discrecionales_pct_presupuesto": 0.513,
     "discrecionales_por_habitante_pesos": 15547.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.656,
     "discrecionales_2026_acum_por_habitante_pesos": 19882.0
    },
@@ -4079,16 +4225,16 @@
    "nombre": "Santiago del Estero",
    "atn": {
     "total_12m_millones": 0,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 0,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 0,
     "fuentes": [
@@ -4136,13 +4282,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -4167,7 +4318,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 0,
-    "acumulado_2026_al_25_11_millones": 0
+    "acumulado_2026_al_25_11_millones": 0,
+    "acumulado_2026_ene_nov_millones": 0
    },
    "tna": {
     "total_12m_millones": 26378.0,
@@ -4246,7 +4398,7 @@
     "atn_por_habitante_pesos": 0.0,
     "discrecionales_pct_presupuesto": 0.928,
     "discrecionales_por_habitante_pesos": 24864.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.422,
     "discrecionales_2026_acum_por_habitante_pesos": 11315.0
    },
@@ -4256,16 +4408,16 @@
    "nombre": "Tierra del Fuego",
    "atn": {
     "total_12m_millones": 0,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 0,
      "2026-01..2026-05": 0,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 0,
     "fuentes": [
@@ -4313,13 +4465,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -4344,7 +4501,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 0,
-    "acumulado_2026_al_25_11_millones": 0
+    "acumulado_2026_al_25_11_millones": 0,
+    "acumulado_2026_ene_nov_millones": 0
    },
    "tna": {
     "total_12m_millones": 11264.8,
@@ -4425,7 +4583,7 @@
     "atn_por_habitante_pesos": 0.0,
     "discrecionales_pct_presupuesto": 0.685,
     "discrecionales_por_habitante_pesos": 60651.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.424,
     "discrecionales_2026_acum_por_habitante_pesos": 37498.0
    },
@@ -4435,16 +4593,16 @@
    "nombre": "Tucumán",
    "atn": {
     "total_12m_millones": 20000,
-    "periodo": "2025-11..2026-10",
+    "periodo": "2025-12..2026-11",
     "por_mes_millones": {
-     "2025-11": 0,
      "2025-12": 20000,
      "2026-01..2026-05": 0,
      "2026-06": 0,
      "2026-07": 0,
      "2026-08": 0,
      "2026-09": 0,
-     "2026-10": 0
+     "2026-10": 0,
+     "2026-11": 0
     },
     "acumulado_2026_ene_sep_millones": 0,
     "fuentes": [
@@ -4492,13 +4650,18 @@
       "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (datos al 04/11/2026)",
       "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
       "fecha": "2026-11-06"
+     },
+     {
+      "f": "Presupuesto Abierto (Ministerio de Economía), «¿Dónde se gasta?», servicio 325, programa 19, actividad 21, etapa pagado (ejercicio 2026 actualizado el 02/12/2026)",
+      "url": "https://www.presupuestoabierto.gob.ar/sici/visualizacion-donde-se-gasta",
+      "fecha": "2026-12-04"
      }
     ],
     "acumulado_2026_ene_oct_millones": 0,
     "nov_2026_parcial_millones": {
      "valor": 0,
      "al": "2026-11-25",
-     "estado": "parcial: noviembre no cerró; no entra en total_12m_millones ni en los indicadores hasta el cierre del mes",
+     "estado": "cerrado: noviembre se pasó a por_mes_millones[\"2026-11\"] en el corte del 04/12/2026",
      "fuentes": [
       {
        "f": "Diario Río Negro / Noticias Argentinas (Politikon Chaco, datos de la DNAP)",
@@ -4523,7 +4686,8 @@
      ]
     },
     "acumulado_2026_al_11_11_millones": 0,
-    "acumulado_2026_al_25_11_millones": 0
+    "acumulado_2026_al_25_11_millones": 0,
+    "acumulado_2026_ene_nov_millones": 0
    },
    "tna": {
     "total_12m_millones": 74441.1,
@@ -4612,7 +4776,7 @@
     "atn_por_habitante_pesos": 11549.0,
     "discrecionales_pct_presupuesto": 1.827,
     "discrecionales_por_habitante_pesos": 42984.0,
-    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (nov-2025 a oct-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
+    "nota": "atn_pct_gasto y atn_por_habitante_pesos: ATN de 12 meses (dic-2025 a nov-2026). discrecionales_*: TNA a la provincia (incluyen los ATN, sin doble conteo) del año 2025, sobre el gasto total ejecutado 2025 (mismo año) y por habitante del Censo 2022. discrecionales_2026_acum_*: TNA del 1/1 al 18/11/2026 sobre el mismo gasto 2025 (referencia; no anualizado). Valores en %.",
     "discrecionales_2026_acum_pct_gasto_2025": 0.982,
     "discrecionales_2026_acum_por_habitante_pesos": 23100.0
    },

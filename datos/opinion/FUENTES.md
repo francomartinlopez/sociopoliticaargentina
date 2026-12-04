@@ -119,3 +119,16 @@ Actualizado: 2026-11-20. Cubre `encuestas.json`. Cada encuesta lleva al lado su 
 - Las notas de El Destape del 17/11, 18/11, 21/11 y 24/11 siguen sin abrir (bucle de redirección).
 - Sin olas de noviembre encontradas: Zuban Córdoba, Synopsis, Opina Argentina, Poliarquía, CB, Proyección, Trespuntozero, Isasi/Burdman, Pulso Research y Zentrix.
 - Confianza en instituciones: sin mediciones nuevas.
+
+## Corte del 04/12/2026
+- **Management & Fit nov-2026 entra al promedio:** [Noticias (01/12)](https://noticias.perfil.com/noticias/politica/encuesta-solo-el-182-por-ciento-dice-que-la-situacion-del-pais-es-positiva.phtml) confirma 37,6 % de aprobación y 58,1 % de desaprobación (Ns/Nc 4,3) y la ficha (12 al 17/11, 2.600 casos, mixta, ±2,1).
+- **Delfos nov-2026 (`delfos-2026-11`, fuera del promedio):** campo 21 al 25/11, 4.719 casos, online, ±1,5; aprueba 36 % y desaprueba 62 % (en octubre, 28 y 70). Una sola fuente: [Perfil Córdoba (30/11)](https://www.perfil.com/cordoba/nueva-encuesta-la-imagen-de-milei-rebota-en-noviembre-y-los-datos-inquietan-a-llaryora-aW2cR5a0qtfV). Entra si aparece una segunda.
+- **Noviembre pasa a 5 encuestadoras:** 33,8 % de aprobación y 59,1 % de desaprobación (AtlasIntel, ESPOP-UdeSA, Equipo Mide, Analogías y M&F). Antes: 32,9 / 59,3 con cuatro.
+- **Índice UTDT de diciembre:** no publicado al 04/12. Sin olas de diciembre con ficha técnica.
+
+### No cargadas
+- Giacobbe (Noticias, 24/11): solo imagen, campo 28/10 al 02/11 (ya relevada). Zentrix y D'Alessio: últimas olas halladas de octubre.
+
+### Pendientes
+- Segunda fuente para Delfos. Sin olas de noviembre o diciembre encontradas: Zuban Córdoba, Synopsis, Opina Argentina, Poliarquía, CB, Proyección, Trespuntozero, Isasi/Burdman, Pulso Research, Tendencias, Circuitos, Escenarios y Reale Dalla Torre.
+- Confianza en instituciones: sin mediciones nuevas (la última hallada es de junio de 2026).

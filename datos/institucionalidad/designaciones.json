@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Designaciones: Corte Suprema, pliegos judiciales y organismos de control",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-04",
   "relacion": "Los conteos de vacantes, pliegos y Corte salen de datos/justicia/estado.json (corte 13/11/2026). Este archivo agrega la cronología de las designaciones por decreto y los organismos de control."
  },
  "kpis": {

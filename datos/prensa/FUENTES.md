@@ -50,3 +50,9 @@ Consulta: 25/10/2026 (última revisión: 20/11/2026). Archivo: `agresiones.json`
 
 ### Pendientes
 - Comunicados de FOPEA y ADEPA del 21 al 27/11; total de agresiones de 2026 y conteo mensual.
+
+## Corte del 04/12/2026
+- **Sin datos nuevos.** No se encontraron comunicados de FOPEA ni de ADEPA publicados entre el 21/11 y el 04/12 (el último hallado es el repudio conjunto a las sanciones de la AFA a Radio Ancasti, 13/11). `fopea.org` y `adepa.org.ar` no abrieron. Solo cambió `meta.actualizado`.
+
+### Pendientes
+- Revisar a mano los sitios de FOPEA y ADEPA; total de agresiones de 2026 y conteo mensual.
