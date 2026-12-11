@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Votaciones clave en el Congreso desde el 10/12/2023",
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-11",
   "convenciones": {
    "afirmativos/negativos/abstenciones/ausentes": "Tal como los publican las fuentes; null = no publicado o no encontrado.",
    "DNU": "En los ítems con dnu=true los números siguen el sentido de la validez del decreto: afirmativos = a favor del decreto, negativos = por el rechazo. Muchas fuentes los informan al revés, como votos por el rechazo; cada caso lo aclara en 'nota'.",
@@ -901,7 +901,7 @@
    "id": "presupuesto-2027",
    "nombre": "Presupuesto 2027",
    "impulsor": "gobierno",
-   "estado": "Media sanción en Diputados (sesión del 26/11/2026, votación en general en la madrugada del 27/11): 137-111-3. El oficialismo perdió el capítulo de universidades: se rechazó su texto ($7,35 billones) y se aprobó el de la oposición ($11 billones); también cayó el capítulo de INTA, INTI, SENASA y CONICET. Pasa al Senado: está en el temario de extraordinarias (Decreto 1433/2026, BO 30/11); la Comisión de Presupuesto lo convocó para el 03/12 (sin dato de dictamen) y la sesión está prevista para el 17/12 (Parlamentario, 01/12). Milei no descartó vetar el aumento universitario (Perfil, 01/12).",
+   "estado": "Media sanción en Diputados (sesión del 26/11/2026, votación en general en la madrugada del 27/11): 137-111-3. El oficialismo perdió el capítulo de universidades: se rechazó su texto ($7,35 billones) y se aprobó el de la oposición ($11 billones); también cayó el capítulo de INTA, INTI, SENASA y CONICET. En el Senado, la Comisión de Presupuesto pasó a cuarto intermedio el 03/12 sin dictamen y firmó dictamen el 10/12 con 10 firmas (disidencias de Espínola, Vischi y Fama), tras un preacuerdo del gobierno con las universidades por $9,3 billones (unos $9,7 billones con la prórroga de aportes patronales según el CIN). Sesión prevista para el 17/12; si el Senado cambia el texto, vuelve a Diputados (iProfesional).",
    "votaciones": [
     {
      "camara": "Diputados",
@@ -958,6 +958,26 @@
     {
      "medio": "Perfil (01/12/2026)",
      "url": "https://perfil.com/politica/pese-a-la-aprobacion-en-diputados-milei-no-descarto-vetar-el-financiamiento-universitario-en-el-presupuesto-2027-aHG3W5Y1farM"
+    },
+    {
+     "medio": "Parlamentario (03/12/2026)",
+     "url": "https://www.parlamentario.com/2026/12/03/por-las-negociaciones-en-torno-a-las-partidas-para-universidades-se-postergo-el-dictamen-del-presupuesto/"
+    },
+    {
+     "medio": "Letra P (10/12/2026)",
+     "url": "https://www.letrap.com.ar/congreso/presupuesto-2027-patricia-bullrich-anuncio-un-acuerdo-las-universidades-respaldo-los-aliados-n5428894"
+    },
+    {
+     "medio": "Diario Panorama (10/12/2026)",
+     "url": "https://www.diariopanorama.com/noticia/575805/gobierno-alcanzo-principio-acuerdo-universidades-dictamino-presupuesto-2027-senado"
+    },
+    {
+     "medio": "iProfesional (10/12/2026)",
+     "url": "https://www.iprofesional.com/politica/471729-el-presupuesto-logro-dictamen-con-un-preacuerdo-gobierno-universidades-cuando-se-vota"
+    },
+    {
+     "medio": "Perfil (10/12/2026)",
+     "url": "https://www.perfil.com/politica/los-rectores-del-consejo-interuniversitario-nacional-confirmaron-que-el-acuerdo-con-el-gobierno-es-por-97-billones-aQS6e1R8TL4f"
     }
    ],
    "nota": "Dictamen de mayoría del 17/11/2026: las 27 firmas coinciden en Parlamentario, El Sol y Mundo Empresarial (El Sol las cuenta sobre 49 integrantes de la comisión; los otros dos, sobre 48 presentes). Los detalles de la votación del 26-27/11 están en la nota de la votación.",
@@ -978,7 +998,7 @@
    "id": "eliminacion-paso-2027",
    "nombre": "Eliminación/suspensión de las PASO 2027 (reforma electoral)",
    "impulsor": "gobierno",
-   "estado": "Media sanción en el Senado (26/11/2026): 43-29-0, con 72 presentes (hacían falta 37). Suspende las PASO solo para 2027, incorpora Ficha Limpia (condena por delito doloso confirmada en segunda instancia), deroga la veda, deja el debate presidencial obligatorio solo para el balotaje, baja la publicidad audiovisual gratuita y elige el Parlasur en forma indirecta; las provincias tienen 90 días para adherir a la simultaneidad. Quedaron afuera las colectoras. Pasa a Diputados: está en el temario de extraordinarias (Decreto 1433/2026) y la sesión se prevé para el 15 o 16/12 (Parlamentario, 01/12).",
+   "estado": "Media sanción en el Senado (26/11/2026): 43-29-0, con 72 presentes (hacían falta 37). Suspende las PASO solo para 2027, incorpora Ficha Limpia (condena por delito doloso confirmada en segunda instancia), deroga la veda, deja el debate presidencial obligatorio solo para el balotaje, baja la publicidad audiovisual gratuita y elige el Parlasur en forma indirecta; las provincias tienen 90 días para adherir a la simultaneidad. Quedaron afuera las colectoras. Pasa a Diputados: está en el temario de extraordinarias (Decreto 1433/2026). El plenario de Asuntos Constitucionales y Justicia firmó dictamen con 39 firmas (el peronismo firmó uno de rechazo con 24; Letra P, 02/12) y LLA pidió una sesión especial para el miércoles 16/12 a las 12 (El Ancasti, 09/12).",
    "votaciones": [
     {
      "camara": "Senado",
@@ -1059,6 +1079,14 @@
     {
      "medio": "Parlamentario (01/12/2026)",
      "url": "https://www.parlamentario.com/2026/12/01/diputados-preve-ir-dos-veces-al-recinto-este-mes-con-la-reforma-electoral-y-la-ley-malvinas-como-prioridades/"
+    },
+    {
+     "medio": "Letra P (02/12/2026)",
+     "url": "https://www.letrap.com.ar/congreso/reforma-politica-el-gobierno-avanzo-la-suspension-las-paso-y-busca-sancionarla-dos-semanas-n5428709"
+    },
+    {
+     "medio": "El Ancasti (09/12/2026)",
+     "url": "https://www.elancasti.com.ar/politica-y-economia/diputados-abrira-las-extraordinarias-la-suspension-las-paso-n627673"
     }
    ],
    "nota": "Hace falta mayoría absoluta: 37 senadores y 129 diputados. Según Parlamentario, LLA tiene 20 senadores hasta que asuma el reemplazo de Pagotto, que falleció. Parlamentario (18/11) nombra 8 firmas sin disidencia y dice que faltaban firmas para llegar a las necesarias; Noticias NQN suma 11 con las 3 disidencias.",
@@ -1077,9 +1105,9 @@
   },
   {
    "id": "carta-organica-bcra-2026",
-   "nombre": "Reforma de la Carta Orgánica del Banco Central",
+   "nombre": "Reforma de la Carta Orgánica del Banco Central (Ley 27.833)",
    "impulsor": "gobierno",
-   "estado": "Sancionada (26/11/2026): Diputados aceptó los cambios del Senado con 141 afirmativos y 99 abstenciones. Entre los cambios, la remoción de autoridades del BCRA requiere 37 votos en el Senado. Al 30/11/2026 la ley no figuraba publicada en el Boletín Oficial (Base Infoleg act. 02/12/2026).",
+   "estado": "Sancionada (26/11/2026): Diputados aceptó los cambios del Senado con 141 afirmativos y 99 abstenciones. Entre los cambios, la remoción de autoridades del BCRA requiere 37 votos en el Senado. Promulgada como Ley 27.833 por el Decreto 1446/2026, publicado en el Boletín Oficial el 09/12/2026 (iProfesional y Tiempo Argentino, 09/12).",
    "votaciones": [
     {
      "camara": "Senado",
@@ -1146,6 +1174,16 @@
       0,
       99
      ]
+    }
+   ],
+   "fuentes_estado": [
+    {
+     "medio": "iProfesional (09/12/2026)",
+     "url": "https://www.iprofesional.com/economia/471470-milei-promulgo-la-reforma-del-bcra-que-prohibe-financiar-al-estado"
+    },
+    {
+     "medio": "Tiempo Argentino (09/12/2026)",
+     "url": "https://www.tiempoar.com.ar/ta_article/el-gobierno-promulgo-la-reforma-de-la-carta-organica-del-bcra/amp/"
     }
    ]
   },

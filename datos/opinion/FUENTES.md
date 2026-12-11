@@ -132,3 +132,16 @@ Actualizado: 2026-11-20. Cubre `encuestas.json`. Cada encuesta lleva al lado su 
 ### Pendientes
 - Segunda fuente para Delfos. Sin olas de noviembre o diciembre encontradas: Zuban Córdoba, Synopsis, Opina Argentina, Poliarquía, CB, Proyección, Trespuntozero, Isasi/Burdman, Pulso Research, Tendencias, Circuitos, Escenarios y Reale Dalla Torre.
 - Confianza en instituciones: sin mediciones nuevas (la última hallada es de junio de 2026).
+
+## Corte del 11/12/2026
+- **AtlasIntel nov-2026 (`atlas-2026-11`, entra al promedio):** campo 23 al 27/11, 4.063 casos, online (Atlas RDR), ±1; aprueba 40,4 % y desaprueba 57,2 %. Coinciden [Perfil (02/12)](https://perfil.com/politica/encuesta-leve-mejora-en-noviembre-para-milei-en-su-aprobacion-y-la-evaluacion-de-gestion-aUPTi8k7mlZs) y [Buenos Aires Times (02/12)](https://batimes.com.ar/news/argentina/mileis-approval-rating-tops-40-for-first-time-since-february.phtml). Es la segunda ola de AtlasIntel con fin de campo en noviembre: las dos cuentan.
+- **Noviembre pasa a 6 encuestas de 5 encuestadoras:** 34,9 % de aprobación y 58,8 % de desaprobación. Antes: 33,8 / 59,1.
+- **Pulso Research nov-2026 (`pulso-2026-11`, fuera del promedio):** campo 7 al 16/11, 1.552 casos, online por cuotas, ±2,5; gestión 34,0 / 59,6. Una sola fuente: [Perfil (01/12)](https://www.perfil.com/noticias/amp/politica/encuesta-como-quedaron-cristina-kirchner-y-victoria-villarruel-en-el-ranking-de-imagen-de-12-dirigentes-politicos-aqJBR1c4ddcI.phtml).
+- **Proyección nov-2026 (`proyeccion-2026-11`, fuera del promedio):** solo imagen de Milei (38,9 / 56,1), campo 1 al 9/11, 1.461 casos, CAWI, ±2,66 ([Perfil, 02/12](https://perfil.com/politica/encuesta-los-numeros-del-cara-a-cara-entre-milei-y-kicillof-y-el-mapa-de-imagen-de-los-dirigentes-aVTQ04G61xZI)).
+- **No cargadas:** Zuban Córdoba (campo 1 al 5/12, 2.000 casos; Letra P, 09/12) solo informa intención de voto (LLA 37,6 %) e identificación con Milei (23,9 %); Analogías (Perfil, 08/12) es la ola de noviembre ya cargada; Opina Argentina (Perfil, 06/12) sin ficha.
+- **Índice UTDT de diciembre:** no publicado al 11/12 (el de diciembre de 2025 salió el 29/12).
+
+### Pendientes
+- Segunda fuente para Delfos y Pulso Research de noviembre. Sin olas de diciembre con aprobación y ficha.
+- Sin olas recientes halladas: Poliarquía, Synopsis, Trespuntozero, Isasi/Burdman, Giacobbe, Circuitos, Reale Dalla Torre, D'Alessio, Equipo Mide y ESPOP de diciembre.
+- Confianza en instituciones: sin mediciones nuevas.

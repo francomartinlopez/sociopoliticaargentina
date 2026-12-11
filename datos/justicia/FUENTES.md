@@ -83,3 +83,10 @@ Consulta: 25/10/2026. Archivo: `estado.json`.
 
 ### Pendientes
 - Total oficial de pliegos aprobados el 26/11; decretos de designación.
+
+## Corte del 11/12/2026
+- **Pliegos:** la Comisión de Acuerdos convocó una audiencia pública para el 18/12 a las 10 con 25 candidatos, de 29 pliegos ingresados el 19/11, sin candidatos a la Corte ni a la Procuración ([Parlamentario, 03/12](https://www.parlamentario.com/2026/12/03/en-la-previa-de-la-navidad-una-veintena-de-candidatos-al-poder-judicial-se-presentaran-en-el-senado/)). Se cargó en `pliegos.audiencias_programadas.extraordinarias_2026_12`.
+- **Corte Suprema y Procurador:** sin novedades halladas.
+
+### Pendientes
+- Total oficial de pliegos aprobados el 26/11; decretos de designación.

@@ -366,3 +366,19 @@ Actualizado: 2026-10-25. Esta sección completa los campos `tna` e `indicadores.
 ### Pendientes
 - Confirmar en prensa el ATN a Santa Cruz (noviembre) y los devengados de fines de noviembre.
 - Actualizar el acumulado de TNA 2026.
+
+## Corte del 11/12/2026 — senadores
+- **Sin votaciones nominales nuevas** (no hubo sesiones en el recinto entre el 05 y el 11/12).
+
+## Corte del 11/12/2026 — gobernadores
+- **Sin cambios de categoría** (6 afines, 13 neutrales y 5 opositoras).
+- **Hechos cargados:** Kicillof, críticas a la política económica en La Plata (09/12, Letra P); Pullaro, Llaryora, Jalil, Zdero y Poggi, acto RIGI con Santilli y Caputo en San Isidro (02/12, Perfil, que lo vincula con la búsqueda de votos para el Presupuesto y las PASO).
+- **Sin hechos fechados en la semana** para el resto. iProfesional (07/12) informa «preocupación entre gobernadores» por el cambio en el financiamiento de ARCA, sin nombres.
+
+## Corte del 11/12/2026 — transferencias
+- **ATN:** Presupuesto Abierto (ejercicio 2026 actualizado el 08/12/2026; consulta del 11/12 con el mismo endpoint y filtro) sigue dando 199.500 millones pagados y 212.500 devengados: sin giros pagados en diciembre al 08/12. Sin cambios en la ventana ni en los indicadores; se agregó `meta.control_2026_12_11`.
+
+### Pendientes
+- Confirmar en prensa el ATN a Santa Cruz (noviembre) y los 13.000 millones devengados sin pagar.
+- Actualizar el acumulado de TNA 2026.
+- Alta de Claudia López en la nómina; listas nominales de Propiedad Privada (19/11), Salud Mental (29/10) y Carta Orgánica del BCRA (24/09).

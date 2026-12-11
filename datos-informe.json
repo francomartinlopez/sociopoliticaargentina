@@ -1,12 +1,12 @@
 {
  "web": "Monitor Sociopolítico",
  "version": "1.3",
- "generado": "2026-12-04T20:08:33-03:00",
+ "generado": "2026-12-11T20:00:03-03:00",
  "indicadores": [
   {
    "id": "conflictividad-mes-nacional",
    "nombre": "Conflictos relevados en el mes · total del país",
-   "valor": 44,
+   "valor": 48,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
@@ -34,7 +34,7 @@
     },
     {
      "fecha": "2026-01-31",
-     "valor": 3
+     "valor": 4
     },
     {
      "fecha": "2026-02-28",
@@ -74,11 +74,11 @@
     },
     {
      "fecha": "2026-11-30",
-     "valor": 44
+     "valor": 48
     }
    ],
    "variacion": {
-    "valor": 6,
+    "valor": 10,
     "unidad": "hechos",
     "contra": "mes anterior"
    }
@@ -86,7 +86,7 @@
   {
    "id": "conflictividad-mes-buenos-aires",
    "nombre": "Conflictos relevados en el mes · Buenos Aires",
-   "valor": 2,
+   "valor": 4,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
@@ -154,11 +154,11 @@
     },
     {
      "fecha": "2026-11-30",
-     "valor": 2
+     "valor": 4
     }
    ],
    "variacion": {
-    "valor": -4,
+    "valor": -2,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -974,7 +974,7 @@
     },
     {
      "fecha": "2026-01-31",
-     "valor": 0
+     "valor": 1
     },
     {
      "fecha": "2026-02-28",
@@ -1978,7 +1978,7 @@
   {
    "id": "conflictividad-mes-tierra-del-fuego",
    "nombre": "Conflictos relevados en el mes · Tierra del Fuego",
-   "valor": 2,
+   "valor": 3,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
@@ -2046,11 +2046,11 @@
     },
     {
      "fecha": "2026-11-30",
-     "valor": 2
+     "valor": 3
     }
    ],
    "variacion": {
-    "valor": 2,
+    "valor": 3,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -2064,7 +2064,7 @@
   {
    "id": "conflictividad-mes-tucuman",
    "nombre": "Conflictos relevados en el mes · Tucumán",
-   "valor": 1,
+   "valor": 2,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
@@ -2132,11 +2132,11 @@
     },
     {
      "fecha": "2026-11-30",
-     "valor": 1
+     "valor": 2
     }
    ],
    "variacion": {
-    "valor": -1,
+    "valor": 0,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -2150,7 +2150,7 @@
   {
    "id": "conflictividad-mes-rubro-industria",
    "nombre": "Conflictos relevados en el mes · Industria",
-   "valor": 3,
+   "valor": 5,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
@@ -2220,11 +2220,11 @@
     },
     {
      "fecha": "2026-11-30",
-     "valor": 3
+     "valor": 5
     }
    ],
    "variacion": {
-    "valor": 1,
+    "valor": 3,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -2590,7 +2590,7 @@
   {
    "id": "conflictividad-mes-rubro-comercio-y-servicios",
    "nombre": "Conflictos relevados en el mes · Comercio y servicios",
-   "valor": 3,
+   "valor": 4,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
@@ -2660,11 +2660,11 @@
     },
     {
      "fecha": "2026-11-30",
-     "valor": 3
+     "valor": 4
     }
    ],
    "variacion": {
-    "valor": 1,
+    "valor": 2,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -2677,6 +2677,26 @@
   }
  ],
  "novedades": [
+  {
+   "id": "2026-12-04-famailla-quite-de-colaboracion-en-la-textil-santista-d66045",
+   "fecha_dato": "2026-12-04",
+   "titulo": "Paro · Industria · Famaillá (Tucumán)",
+   "resumen": "Los trabajadores de la textil Santista, con la Asociación Obrera Textil, hicieron un quite de colaboración de menos de dos horas porque la empresa no completó el pago de la quincena.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Tucumán",
+    "localidad": "Famaillá",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.contextotucuman.com/nota/430453/santista-no-completo-el-pago-de-la-quincena-y-los-trabajadores-esperan-una-respuesta-hasta-el-miercoles.html"
+  },
   {
    "id": "2026-12-03-andalgala-corte-del-acceso-oeste-camino-a-belen-para-exigir-trabajo-en-los-proyectos-mineros-6f3bad",
    "fecha_dato": "2026-12-03",
@@ -2756,6 +2776,66 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://www.baenegocios.com/negocios/paro-en-banco-santander-por-despidos-y-cierres-de-50-sucursales/"
+  },
+  {
+   "id": "2026-12-01-san-miguel-de-tucuman-alrededores-transportistas-tercerizados-frente-a-la-planta-de-coca-cola-salta-refrescos-18e061",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Movilización · Comercio y servicios · San Miguel de Tucumán (Tucumán)",
+   "resumen": "Choferes de transportistas tercerizadas, con Camioneros Tucumán, se concentraron frente a la embotelladora de Coca-Cola (Salta Refrescos) por el despido de unos 75 transportistas. Un cordón policial les advirtió que no podían cortar la ruta y se quedaron sobre la banquina.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Tucumán",
+    "localidad": "San Miguel de Tucumán",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Comercio y servicios"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.elancasti.com.ar/despidieron-75-transportistas-una-embotelladora-coca-cola-y-temen-mas-despidos-n627183"
+  },
+  {
+   "id": "2026-11-27-avellaneda-ocupacion-de-grafica-sudeste-en-wilde-tras-el-cierre-34391c",
+   "fecha_dato": "2026-11-27",
+   "titulo": "Toma de empresa · Industria · Avellaneda (Buenos Aires)",
+   "resumen": "Los trabajadores de Gráfica Sudeste ocuparon la planta de Wilde al encontrar un aviso de cierre «por fuerza mayor», en reclamo de salarios adeudados (aguinaldo 2025 y quincena de noviembre) y contra el despido de 30 operarios.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Buenos Aires",
+    "localidad": "Avellaneda",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://prensamercosur.org/2026/12/01/cronica-del-desamparo-laboral-una-fabrica-cierra-sus-puertas-y-arroja-a-operarios-historicos-a-la-calle/"
+  },
+  {
+   "id": "2026-11-27-pilar-paro-en-la-planta-de-cerealera-3-arroyos-better-food-parque-industrial-4622b8",
+   "fecha_dato": "2026-11-27",
+   "titulo": "Paro · Industria · Pilar (Buenos Aires)",
+   "resumen": "Los trabajadores de la planta de alimentos de Cerealera 3 Arroyos, en quiebra y bajo administración de Better Food, pararon la producción en asamblea con el STIA por el incumplimiento del plan de pagos de la quincena; la planta quedó sin actividad productiva.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Buenos Aires",
+    "localidad": "Pilar",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.iprofesional.com/negocios/470457-quiebra-de-3-arroyos-trabajadores-paran-la-planta-en-pilar-por-deudas"
   },
   {
    "id": "2026-11-26-caba-marcha-de-la-cgt-a-la-superintendencia-de-servicios-de-salud-f66282",
@@ -2934,6 +3014,26 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://www.lmneuquen.com/neuquen/se-paro-la-obra-un-tanque-petroleo-vaca-muerta-una-contratista-tiro-la-toalla-un-viejo-conflicto-n1262777"
+  },
+  {
+   "id": "2026-11-05-ushuaia-movilizacion-y-cortes-en-el-puerto-intervenido-50c4fd",
+   "fecha_dato": "2026-11-05",
+   "titulo": "Movilización · Comercio y servicios · Ushuaia (Tierra del Fuego)",
+   "resumen": "Trabajadores excluidos por la intervención federal del puerto de Ushuaia y un grupo de vecinos se movilizaron e hicieron cortes en la zona portuaria con la consigna «La intervención federal debe terminar». Cinco entidades del comercio, el turismo y la hotelería cuestionaron los cortes.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Tierra del Fuego",
+    "localidad": "Ushuaia",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Comercio y servicios"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.cronista.com/transport-cargo/fuerte-movilizacion-en-el-puerto-de-ushuaia/"
   },
   {
    "id": "2026-11-04-la-banda-planta-de-pauny-d717df",
@@ -3170,26 +3270,6 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://www.diarioinclusion.com/tartagal/corte-de-ruta-y-un-detenido-crece-la-tension-por-los-reclamos-de-trabajo-y-obras-en-tartagal/"
-  },
-  {
-   "id": "2026-09-05-san-vicente-tractorazo-de-yerbateros-665c45",
-   "fecha_dato": "2026-09-05",
-   "titulo": "Movilización · Agro · San Vicente (Misiones)",
-   "resumen": "Durante la visita del presidente Milei a Misiones, productores yerbateros hicieron un tractorazo y entregaron un petitorio que pedía precios mínimos, trazabilidad y crédito.",
-   "tipo": "conflicto",
-   "eje": "Política nacional",
-   "alcance": {
-    "nivel": "localidad",
-    "provincia": "Misiones",
-    "localidad": "San Vicente",
-    "pais": "Argentina"
-   },
-   "rubros": [
-    "Agro"
-   ],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://elintransigente.com/2026/09/la-otra-cara-de-la-visita-de-javier-milei-a-misiones-tractorazo-de-yerbateros-y-fuerte-reclamo-del-sector/"
   }
  ],
  "agenda": [],

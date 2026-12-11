@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Causas judiciales que involucran a funcionarios del gobierno actual",
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-11",
   "etapas": [
    "denuncia",
    "imputación",
@@ -46,8 +46,8 @@
    "estado": "sobreseimiento",
    "juzgado_fiscalia": "Juzgado Criminal y Correccional Federal N° 8 (Marcelo Martínez de Giorgi; antes María Servini; subrogado por Daniel Rafecas durante la licencia del titular a comienzos de noviembre de 2026) · Fiscalía de Eduardo Taiano · PIA (Sergio Rodríguez) desde el 29-30/10/2026",
    "ultima_novedad": {
-    "fecha": "2026-11-24",
-    "hecho": "Los jueces de la Sala II de Casación Ángela Ledesma y Guillermo Yacobucci rechazaron apartarse de la causa ante las recusaciones (la de Ledesma, pedida por la defensa de Novelli; la de Yacobucci, por los damnificados). La decisión final sobre las recusaciones la toma un tribunal ampliado: según Examedia (26/11), por sorteo se integró con Petrone y Hornos junto a Slokar (una sola fuente). Sigue pendiente si los damnificados vuelven como querellantes. No se encontró resolución de Martínez de Giorgi sobre la reapertura pedida por la PIA. El sobreseimiento sigue sin estar firme."
+    "fecha": "2026-12-03",
+    "hecho": "El tribunal ampliado de la Sala II de Casación (Hornos, Petrone y Slokar) apartó por mayoría a la jueza Ángela Ledesma (votaron Hornos y Petrone; Slokar, en disidencia, calificó la recusación de «tardía y oportunista») y rechazó por unanimidad la recusación de Yacobucci. La sala que debe resolver la queja de los damnificados por su exclusión como querellantes queda con Slokar, Yacobucci y un tercer juez por sorteo; según iProUP, la audiencia sería en 2027. No se encontró resolución de Martínez de Giorgi sobre la reapertura pedida por la PIA. El sobreseimiento sigue sin estar firme."
    },
    "otros_hitos": [
     {
@@ -77,6 +77,10 @@
     {
      "fecha": "2026-11-24",
      "hecho": "Ledesma y Yacobucci rechazaron las recusaciones; el titular de Ámbito («Casación confirmó a los jueces») no refleja que la decisión final la toma un tribunal ampliado (Voces Críticas, 25/11)."
+    },
+    {
+     "fecha": "2026-12-03",
+     "hecho": "Casación apartó a Ledesma (mayoría Hornos-Petrone) y rechazó la recusación de Yacobucci (Perfil, 03/12; iProUP, 04/12)."
     }
    ],
    "respuesta_oficial": "Milei dijo que no estaba al tanto de los detalles del proyecto y borró la publicación (paráfrasis).",
@@ -101,7 +105,9 @@
     "https://www.ambito.com/politica/casacion-confirmo-los-jueces-la-causa-libra-y-rechazo-los-cuestionamientos-n6348962",
     "https://elargentinodiario.com.ar/politica/24/11/2026/libra-yacobucci-y-ledesma-rechazaron-las-recusaciones-y-siguen-en-la-causa/",
     "https://vocescriticas.com/noticias/2026/11/25/227895-caso-libra-los-jueces-recusados-se-aferran-al-expediente",
-    "https://examedia.com.ar/portada/post/88312800"
+    "https://examedia.com.ar/portada/post/88312800",
+    "https://www.perfil.com/politica/causa-libra-casacion-desplazo-a-la-jueza-angela-ledesma-al6Di2A0XrXx",
+    "https://www.iproup.com/economia-digital/73698-caso-libra-casacion-aparto-jueza-ledesma-novelli-inversores-diciembre-2026"
    ],
    "firme": false,
    "estado_nota": "Sobreseimiento de primera instancia del 23/10/2026, no firme: lo apelaron las querellas apartadas (27/10) y la PIA pidió reabrir la causa y apeló en subsidio (29-30/10). El 04/11 Casación (Sala II) concedió el recurso de los damnificados contra su apartamiento, sin resolver el fondo; el 16/11 se conocieron recusaciones contra dos de sus tres jueces. El 12/11 trascendió que Taiano se opuso a la reapertura; al 20/11 falta la decisión del juez.",
@@ -192,7 +198,7 @@
    "juzgado_fiscalia": "Juzgado Criminal y Correccional Federal N° 4 (Ariel Lijo) · Fiscalía de Gerardo Pollicita",
    "ultima_novedad": {
     "fecha": "2026-11-06",
-    "hecho": "El fiscal Pollicita dictaminó que no hay 'elementos suficientes' para sostener la imputación por enriquecimiento ilícito, porque no se pudo acreditar que el aumento patrimonial ocurriera durante la función pública. No pidió el archivo: planteó la incompetencia y pidió remitir el expediente a la Justicia Nacional en lo Penal Económico para investigar una posible evasión tributaria. Lo decide el juez Lijo. Al 13/11 Lijo no resolvió. Según MDZ y Perfil, con fuentes cercanas al juez (trascendido, no resolución), Lijo evalúa pedir más pruebas sobre las billeteras de bitcoin antes de decidir sobre la incompetencia. Entre el 14/11 y el 20/11 no se encontró resolución de Lijo."
+    "hecho": "El fiscal Pollicita dictaminó que no hay 'elementos suficientes' para sostener la imputación por enriquecimiento ilícito, porque no se pudo acreditar que el aumento patrimonial ocurriera durante la función pública. No pidió el archivo: planteó la incompetencia y pidió remitir el expediente a la Justicia Nacional en lo Penal Económico para investigar una posible evasión tributaria. Lo decide el juez Lijo. Al 13/11 Lijo no resolvió. Según MDZ y Perfil, con fuentes cercanas al juez (trascendido, no resolución), Lijo evalúa pedir más pruebas sobre las billeteras de bitcoin antes de decidir sobre la incompetencia. Entre el 14/11 y el 20/11 no se encontró resolución de Lijo. El juez Lijo autorizó a la PIA a consultar el expediente (BAE Negocios, 02/12/2026); al 11/12 no se encontró resolución sobre la incompetencia."
    },
    "respuesta_oficial": "Adorni: no hay 'enriquecimiento apreciable alguno que no admita explicación'; atribuye su patrimonio a bitcoin comprado en 2017 y vendido en 2018, y a ahorros previos a diciembre de 2023.",
    "fuentes": [
@@ -206,7 +212,8 @@
     "https://www.lacapital.com.ar/politica/segun-el-fiscal-pollicita-no-hay-elementos-suficientes-sostener-que-adorni-se-enriquecio-ilicitamente-n10290858.html",
     "https://www.lapoliticaonline.com/politica/pollicita-salva-a-adorni-de-la-causa-por-enriquecimiento-ilicito-y-pide-que-lo-investiguen-por-evasion/",
     "https://noticias.perfil.com/noticias/politica/caso-adorni-el-juez-lijo-toma-distancia-del-fiscal-y-analiza-pedir-mas-pruebas.phtml",
-    "https://www.mdzol.com/politica/2026/11/12/ariel-lijo-toma-distancia-del-fiscal-y-evalua-pedir-mas-pruebas-en-la-causa-de-manuel-adorni-1994902.html"
+    "https://www.mdzol.com/politica/2026/11/12/ariel-lijo-toma-distancia-del-fiscal-y-evalua-pedir-mas-pruebas-en-la-causa-de-manuel-adorni-1994902.html",
+    "https://www.baenegocios.com/politica/la-pia-obtuvo-acceso-a-la-causa-contra-adorni-y-podria-impulsar-nuevas-medidas/"
    ],
    "estado_nota": "Sigue en trámite: el dictamen fiscal del 06/11/2026 no es un sobreseimiento ni una desestimación.",
    "otros_hitos": [
@@ -335,9 +342,9 @@
   }
  ],
  "faltantes": [
-  "$LIBRA: decisión de Martínez de Giorgi sobre la reapertura pedida por la PIA (Taiano se opuso el 12/11) y, si la rechaza, de la Cámara Federal; resolución de las recusaciones contra Ledesma y Yacobucci y luego del fondo en Casación (esperado para 2027). Al 04/12 sin novedades del juzgado. El 27/11 se sortearon Petrone y Hornos para integrar con Slokar el tribunal que resolverá las recusaciones (Perfil, 27/11, y Examedia); sin decisión al 04/12.",
+  "$LIBRA: decisión de Martínez de Giorgi sobre la reapertura pedida por la PIA (Taiano se opuso el 12/11) y, si la rechaza, de la Cámara Federal; resolución de la queja de los damnificados en Casación (sala con Slokar, Yacobucci y un tercer juez por sorteo tras el apartamiento de Ledesma el 03/12; audiencia esperada para 2027 según iProUP). Al 11/12 sin novedades del juzgado.",
   "ANDIS: decisión de Lijo sobre el pedido de sobreseimiento y nulidad de Spagnuolo (19/11); si cita a Spagnuolo por el tramo Suizo Argentina; resultado de las indagatorias del 23 al 26/11 (solo se confirmó la de Atchabahian, 24/11).",
-  "Espert: sin novedades entre el 14/11 y el 04/12; falta la resolución de la Cámara Federal de San Martín sobre el procesamiento.",
+  "Espert: sin novedades entre el 14/11 y el 11/12; falta la resolución de la Cámara Federal de San Martín sobre el procesamiento.",
   "Adorni: decisión de Lijo sobre la incompetencia pedida por Pollicita (06/11/2026); al 04/12 no se encontró resolución (el 13/11 Noticias informó que Lijo evaluaba pedir más pruebas antes de decidir).",
   "Reidel/Nucleoeléctrica: no se encontró actividad posterior al 08/05/2026.",
   "Secretaría de Energía (Harbour): si hay requerimiento de instrucción o imputación formal; respuesta de la Secretaría de Energía.",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-04"
+  "actualizado": "2026-12-11"
  },
  "vacantes": {
   "ultimo": {
@@ -254,7 +254,13 @@
      "fuente": "https://www.parlamentario.com/2026/11/27/comision-de-acuerdos-se-cerraron-las-audiencias-publicas-del-periodo-ordinario/"
     }
    ],
-   "nota_20_11": "Perfil (15/11) habla de 63 candidatos para el 17 y el 18/11, sobre todo del fuero del Trabajo, Civil y Comercial Federal, Contencioso Administrativo Federal, Seguridad Social y defensorías. Queda la audiencia del 27/11. No se informó fecha de sesión para votar estos pliegos."
+   "nota_20_11": "Perfil (15/11) habla de 63 candidatos para el 17 y el 18/11, sobre todo del fuero del Trabajo, Civil y Comercial Federal, Contencioso Administrativo Federal, Seguridad Social y defensorías. Queda la audiencia del 27/11. No se informó fecha de sesión para votar estos pliegos.",
+   "extraordinarias_2026_12": {
+    "fecha_anuncio": "2026-12-03",
+    "postulantes": 25,
+    "detalle": "Audiencia pública de la Comisión de Acuerdos (preside Enzo Fullone, LLA) el viernes 18/12 a las 10 para 25 candidatos, de los 29 pliegos ingresados el 19/11. No hay candidatos a la Corte Suprema ni a la Procuración.",
+    "fuente": "https://www.parlamentario.com/2026/12/03/en-la-previa-de-la-navidad-una-veintena-de-candidatos-al-poder-judicial-se-presentaran-en-el-senado/"
+   }
   }
  }
 }

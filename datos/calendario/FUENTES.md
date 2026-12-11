@@ -75,3 +75,11 @@ Consulta: 25/10/2026; corte semanal del 30/10/2026. Archivo: `2027.json`.
 - **PASO nacionales:** la suspensión está en el temario de extraordinarias (Decreto 1433/2026, BO 30/11); Diputados la trataría el 15 o 16/12 (Parlamentario, 01/12).
 - **Salta:** Canal26 (29/11) da el 16/05/2027; un titular de Contexto Tucumán da el 17/05, que cae lunes (probable error). Sin cambio en el archivo.
 - **Pendientes:** número del decreto de Santa Fe y de Tucumán; fecha de Río Negro, Chaco (apunta a la segunda quincena de septiembre, sin fecha formal), Córdoba, Buenos Aires, Corrientes, Tierra del Fuego, Jujuy, Mendoza y Santa Cruz; cronograma de la CNE.
+
+## Corte del 11/12/2026
+- **PASO nacionales:** dictamen en Diputados con 39 firmas (el peronismo firmó uno de rechazo con 24; Letra P, 02/12) y pedido de sesión especial para el 16/12 a las 12 (El Ancasti, 09/12).
+- **Tucumán:** La Gaceta (28/07/2026) da el número del decreto de convocatoria: 1.688/14. Una sola fuente, sin verificar en el Boletín Oficial.
+- **Río Negro:** Weretilneck repitió que las provinciales serían «entre mayo y junio de 2027» y descartó marzo y abril (Noticias NQN, 07/12). Sin día ni decreto.
+- **Salta:** cronograma del Tribunal Electoral (cierre de listas 17/03, campaña desde el 16/04, veda desde el 14/05; Letra P, 24/11).
+- **Sin cambios** en Neuquén (14/02, Decreto 1860/2026), Chubut (21/03, Decreto 1872), Santa Fe (18/04 y 13/06) y Catamarca (con la nacional).
+- **Pendientes:** número del decreto de Santa Fe; fecha de Río Negro, Chaco, Córdoba, Buenos Aires, Corrientes, Tierra del Fuego, Jujuy, Mendoza, Misiones y Santa Cruz; cronograma de la CNE (solo se halló la habilitación del padrón provisorio).

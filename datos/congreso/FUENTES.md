@@ -166,3 +166,17 @@ La Capital, Los Andes, El Economista, Ámbito, Chequeado, Noticias NQN, Diario d
 - Acta oficial del Senado del 26/11; listas nominales de Propiedad Privada (19/11) y Salud Mental (29/10).
 - Promulgación y número de las leyes de discapacidad, ludopatía y Carta Orgánica del BCRA (BO de diciembre).
 - Decretos firmados el 28-30/11 que salgan en el BO de diciembre (próxima versión de Infoleg).
+
+## Corte del 11/12/2026
+- **Sin votaciones en el recinto entre el 05 y el 11/12.** Una nota de Parlamentario con URL del 10/12 sobre la sanción de la ley de apuestas en línea corresponde a la sesión del 26/11 (otros medios la fechan ese día).
+- **Sesión preparatoria de Diputados (02/12):** Martín Menem fue ratificado como presidente; vicepresidencias para Cecilia Moreau, Luis Petri y Guillermo Agüero (UCR); UxP, la Coalición Cívica y el FIT se abstuvieron ([Tiempo Argentino, 02/12](https://www.tiempoar.com.ar/ta_article/con-apoyo-de-aliados-menem-fue-reelecto-como-presidente-en-la-camara-de-diputados/); [El Sol, 02/12](https://www.elsol.com.ar/el-pais/martin-menem-fue-reelegido-en-diputados-y-luis-petri-seguira-como-vicepresidente/)). Sin cifras de votos.
+- **Presupuesto 2027 en el Senado:** sin dictamen el 03/12; dictamen con 10 firmas el 10/12 tras un preacuerdo con las universidades por $9,3 billones (unos $9,7 billones según el CIN); sesión prevista para el 17/12 y, si cambia el texto, vuelve a Diputados (Parlamentario, Letra P, Diario Panorama, iProfesional y Perfil). Se actualizó el estado en `votaciones.json`.
+- **Reforma electoral / PASO:** dictamen en Diputados con 39 firmas (Letra P, 02/12) y pedido de sesión especial para el 16/12 a las 12 (El Ancasti, 09/12). Ley Malvinas, con dictamen, iría el mismo día. Biocombustibles (61 firmas) y cabotaje (65) tienen dictamen en Diputados (Agrofy, 03/12).
+- **Carta Orgánica del BCRA:** promulgada como Ley 27.833 por el Decreto 1446/2026, BO 09/12 (iProfesional y Tiempo Argentino, 09/12). Se actualizó el ítem.
+- **DNU firmados:** la Base Infoleg no tuvo versión nueva (sigue la del 02/12/2026; API de datos.jus.gob.ar consultada el 11/12). La prensa del 01 al 11/12 no informó DNU nuevos; el Decreto 1432/2026 (bono previsional) se dictó por el art. 99 inc. 1 y no es DNU.
+- **Vetos e insistencias:** no se encontró ninguno. Milei no descartó vetar artículos del Presupuesto (Perfil, 02/12); el preacuerdo del 10/12 apunta a resolverlo en el Senado.
+
+### Pendientes
+- Promulgación y número de las leyes de discapacidad y ludopatía.
+- Decretos firmados el 28-30/11 y en diciembre (próxima versión de Infoleg, esperada a comienzos de enero).
+- Lista nominal y ausentes del Presupuesto en Diputados; acta oficial del Senado del 26/11; listas nominales de Propiedad Privada (19/11) y Salud Mental (29/10).

@@ -159,3 +159,16 @@ Búsqueda del 28/11 al 04/12/2026.
 ### Pendientes
 - $LIBRA: decisión sobre las recusaciones y la reapertura. ANDIS: decisión de Lijo sobre el pedido de Spagnuolo. Espert: Cámara de San Martín. Adorni: incompetencia.
 - Promulgación de la ley de discapacidad; fallo de la Sala III sobre la Ley 27.795.
+
+## Corte del 11/12/2026
+Búsqueda del 05 al 11/12/2026 (más lo que faltaba del 02 al 04/12).
+- **$LIBRA (imputación; sobreseimiento no firme):** el 03/12 el tribunal ampliado de la Sala II de Casación apartó a Ledesma por mayoría (Hornos y Petrone; Slokar en disidencia) y rechazó por unanimidad la recusación de Yacobucci ([Perfil, 03/12](https://www.perfil.com/politica/causa-libra-casacion-desplazo-a-la-jueza-angela-ledesma-al6Di2A0XrXx); [iProUP, 04/12](https://www.iproup.com/economia-digital/73698-caso-libra-casacion-aparto-jueza-ledesma-novelli-inversores-diciembre-2026)). La queja de los damnificados se resolvería en 2027 según iProUP.
+- **Adorni:** Lijo autorizó a la PIA a consultar el expediente (BAE Negocios, 02/12); sin resolución sobre la incompetencia.
+- **ANDIS, Espert, Reidel, Banco Nación, Francisco Adorni, Harbour/Energía y oro del BCRA:** sin novedades halladas.
+- **Designaciones:** audiencia de la Comisión de Acuerdos el 18/12 para 25 candidatos (Parlamentario, 03/12). Corte, Procurador, AGN, SIGEN y Defensoría: sin novedades.
+- **Incumplimientos:** no se halló el fallo de la Sala III sobre la Ley 27.795 ni la promulgación de la ley de discapacidad.
+- **Transparencia:** sin novedades halladas.
+
+### Pendientes
+- $LIBRA: decisión sobre la reapertura. ANDIS: decisión de Lijo sobre el pedido de Spagnuolo. Espert: Cámara de San Martín. Adorni: incompetencia.
+- Promulgación de la ley de discapacidad; fallo de la Sala III sobre la Ley 27.795.

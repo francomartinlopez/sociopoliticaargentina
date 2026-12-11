@@ -56,3 +56,11 @@ Consulta: 25/10/2026 (última revisión: 20/11/2026). Archivo: `agresiones.json`
 
 ### Pendientes
 - Revisar a mano los sitios de FOPEA y ADEPA; total de agresiones de 2026 y conteo mensual.
+
+## Corte del 11/12/2026
+- **03/12: FOPEA y ADEPA** (junto con la Academia Nacional de Periodismo) repudiaron el video hecho con IA que difundió Milei, en el que aparece golpeando a Nelson Castro, Luis Novaresio y Jorge Rial; FOPEA lo informará al Relator Especial de la ONU ([Perfil, 03/12](https://perfil.com/politica/fopea-adepa-y-la-academia-nacional-de-periodismo-repudiaron-el-video-de-milei-contra-periodistas-a0MTI1x5z6LL); [Hoy Día, 03/12](https://hoydia.com.ar/?p=427475)). Se agregó a `parcial_2026.hechos_destacados`.
+- **13/11:** FOPEA y ADEPA respaldaron a La Nación ante la negativa de la AFA a acreditarla; solo se vio el titular (la nota no abrió). No se cargó.
+- **Conteo 2026:** FOPEA sigue sin publicar el total.
+
+### Pendientes
+- Revisar a mano los sitios de FOPEA y ADEPA; total de agresiones de 2026 y conteo mensual.

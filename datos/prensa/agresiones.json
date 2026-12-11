@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-11",
   "fuente": "FOPEA, Monitoreo de Libertad de Expresión (informes anuales). ADEPA no publica conteos en las notas consultadas.",
   "granularidad": "anual",
   "mensual_disponible": false,
@@ -175,6 +175,14 @@
    {
     "fecha": "2026-11-18",
     "hecho": "FOPEA cuestionó la cesantía del periodista Abel Carrari, asesor de prensa del legislador fueguino Federico Greve, tras comentarios críticos de una colega en la radio (el despido fue en julio)."
+   },
+   {
+    "fecha": "2026-12-03",
+    "hecho": "FOPEA y ADEPA (junto con la Academia Nacional de Periodismo) repudiaron que Milei difundiera un video hecho con IA por la Juventud de LLA, para promocionar su congreso del 05/12 en Rosario, en el que aparece golpeando con un escudo a Nelson Castro, Luis Novaresio y Jorge Rial. FOPEA dijo que «legitima la agresión como respuesta al trabajo periodístico» y que lo informará al Relator Especial de la ONU.",
+    "fuentes": [
+     "https://perfil.com/politica/fopea-adepa-y-la-academia-nacional-de-periodismo-repudiaron-el-video-de-milei-contra-periodistas-a0MTI1x5z6LL",
+     "https://hoydia.com.ar/?p=427475"
+    ]
    }
   ],
   "fuentes": [

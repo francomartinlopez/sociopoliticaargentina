@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Designaciones: Corte Suprema, pliegos judiciales y organismos de control",
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-11",
   "relacion": "Los conteos de vacantes, pliegos y Corte salen de datos/justicia/estado.json (corte 13/11/2026). Este archivo agrega la cronología de las designaciones por decreto y los organismos de control."
  },
  "kpis": {
@@ -186,6 +186,13 @@
      "https://revistaquorum.com.ar/2026/11/26/el-senado-aprobo-los-pliegos-de-jueces-conjueces-fiscales-y-defensores-publicos/"
     ],
     "fuente_local": "datos/justicia/estado.json"
+   },
+   {
+    "fecha": "2026-12-03",
+    "hecho": "La Comisión de Acuerdos del Senado convocó una audiencia pública para el 18/12 con 25 candidatos a jueces, fiscales y defensores (de 29 pliegos ingresados el 19/11). Sin candidatos a la Corte ni a la Procuración.",
+    "fuentes": [
+     "https://www.parlamentario.com/2026/12/03/en-la-previa-de-la-navidad-una-veintena-de-candidatos-al-poder-judicial-se-presentaran-en-el-senado/"
+    ]
    }
   ]
  },

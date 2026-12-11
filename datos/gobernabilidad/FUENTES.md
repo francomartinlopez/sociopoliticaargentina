@@ -142,3 +142,14 @@ Búsqueda del 28/11 al 04/12/2026. Sin entradas nuevas en el timeline; se actual
 - Revisión completa del Boletín Oficial del 21/11 al 04/12 (renuncias y designaciones): solo se halló la Resolución 2028/2026 de Economía sobre la firma de la Coordinación de Energía y Minería tras la salida de Daniel González (Ámbito, 27/11, una sola fuente).
 - Rumores sobre la continuidad de Luis Caputo (Ámbito, 29/11): interpretación del medio, no se cargó.
 - Hechos de la semana de la vicepresidenta: no se encontraron.
+
+## Corte del 11/12/2026
+Búsqueda del 05 al 11/12/2026. Sin entradas nuevas en el timeline; se actualizaron un estado y cuatro relaciones.
+- **Presupuesto (26/11):** sigue abierta: sin dictamen en el Senado el 03/12; dictamen el 10/12 con 10 firmas tras un preacuerdo con las universidades por $9,3 billones, con disidencias de Espínola, Vischi y Fama. Sesión prevista el 17/12.
+- **Relaciones actualizadas:** UCR (disidencias en el dictamen, Letra P 10/12), gobernadores opositores (Kicillof, Letra P 09/12), gobernadores que negocian (acto RIGI del 02/12, Perfil; reclamo por ARCA, iProfesional 07/12) y CGT (críticas de Aceiteros al paro de 4 horas, Contexto Tucumán 08/12).
+- **10/12, tercer aniversario de gestión:** sin cadena nacional ni balance oficial; acto partidario de LLA en Pilar presentado como inicio de la campaña por la reelección, y cruce de Milei con la UCA (Perfil, 10/12). No se cargó como fractura.
+- **Gabinete y vicepresidenta:** no se encontraron renuncias ni hechos en la semana.
+- **Fracturas abiertas:** 14, igual que el corte anterior.
+
+### Pendientes
+- Revisión completa del Boletín Oficial del 21/11 al 11/12 (renuncias y designaciones).

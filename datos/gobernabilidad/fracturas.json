@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Gobernabilidad: fracturas y tensiones en la coalición de gobierno",
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-11",
   "periodo": "desde el 10/12/2023",
   "aviso": "Los hechos llevan fuente. 'estado', 'gravedad_sugerida' y 'estado_sugerido' son lectura propia y se indican como tal.",
   "criterio_gravedad": {
@@ -641,14 +641,17 @@
    ],
    "tipo": "aliados",
    "que_paso": "En la sesión que dio media sanción al Presupuesto 2027 (137-111-3, en la madrugada del 27/11), el oficialismo perdió dos capítulos con votos de aliados: se rechazó su texto para universidades ($7,35 billones) por 121-130 y se aprobó el texto opositor de $11 billones (138-109-4 según elDiarioAR, Perfil y Tiempo Argentino; 138-109 sin abstenciones en Infobae, Diagonales y Ámbito; 136-111 tras dos rectificaciones solo según La Nación); también cayó el capítulo de INTA, INTI, SENASA y CONICET. Según El Cronista, votaron el texto opositor Argentina Federal, los diputados de Pullaro y Llaryora, Convicción Federal y los bloques de Jaldo, Jalil y Sáenz. A pedido de los aliados se retiró el artículo que eliminaba la actualización de la AUH (Infobae). El gobierno busca restituir la cifra en el Senado y evitar un veto.",
-   "estado": "abierta",
+   "estado": "abierta (en el Senado no hubo dictamen el 03/12 por la disputa de los fondos universitarios; el 10/12 la Comisión de Presupuesto dictaminó con 10 firmas tras un preacuerdo del gobierno con las universidades por $9,3 billones, con disidencias de Espínola y de los radicales Vischi y Fama; la sesión está prevista para el 17/12 y, si cambia el texto, vuelve a Diputados)",
    "gravedad_sugerida": 2,
    "criterio": "Aliados y bloques de gobernadores que dieron quórum votan contra el oficialismo en un capítulo clave de una ley prioritaria, con impacto legislativo concreto, sin ruptura formal.",
    "fuentes": [
     "https://www.infobae.com/politica/2026/11/27/el-gobierno-logro-aprobar-el-presupuesto-en-diputados-pero-tuvo-que-aumentar-los-fondos-para-las-universidades/",
     "https://www.eldiarioar.com/politica/presupuesto-2027-tuvo-media-sancion-diputados-oposicion-logro-mayor-aumento-universidades-conicet-inti-inta-senasa_1_13697975.html",
     "https://www.perfil.com/politica/el-oficialismo-consiguio-aprobar-el-presupuesto-2027-en-diputados-pero-perdio-un-articulo-clave-vinculado-a-las-universidades-aMsXP9X6HTdR",
-    "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/"
+    "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/",
+    "https://www.parlamentario.com/2026/12/03/por-las-negociaciones-en-torno-a-las-partidas-para-universidades-se-postergo-el-dictamen-del-presupuesto/",
+    "https://www.letrap.com.ar/congreso/presupuesto-2027-patricia-bullrich-anuncio-un-acuerdo-las-universidades-respaldo-los-aliados-n5428894",
+    "https://www.iprofesional.com/politica/471729-el-presupuesto-logro-dictamen-con-un-preacuerdo-gobierno-universidades-cuando-se-vota"
    ],
    "nota": "La lista de quiénes votaron el texto opositor sale de una sola fuente (El Cronista, 27/11). No se encontró la votación nominal: la de La Nación abrió sin la tabla."
   }
@@ -713,9 +716,9 @@
    "estado_sugerido": "tensión",
    "lectura": "Lectura propia: los gobernadores radicales acompañan 'con matices'; un sector del partido busca candidato propio para 2027. El 17/11 la diputada Verasay firmó sin disidencias el dictamen del Presupuesto 2027, aunque universidades quedó en $7,3 billones (los rectores pedían $11 billones). En el Senado, Vischi y Suárez firmaron el dictamen de suspensión de las PASO tras el retiro de las colectoras; Fama firmó en disidencia parcial y Abad y Kroneberger seguían en contra según la prensa.",
    "ultimo_hecho": {
-    "fecha": "2026-11-30",
-    "hecho": "Según Letra P, la bancada radical del Senado y Patricia Bullrich rechazaron el pedido de la Casa Rosada de modificar el capítulo universitario del Presupuesto 2027 aprobado en Diputados; Eduardo Vischi dijo que acompañarán el texto sin cambios. En el partido, el titular Chiarella pidió a los diputados que devuelvan el sello partidario y Pamela Verasay le respondió (una sola fuente).",
-    "fuente": "https://www.letrap.com.ar/congreso/presupuesto-2027-patricia-bullrich-y-la-ucr-avalan-el-aumento-universidades-y-javier-milei-prepara-un-veto-n5428640"
+    "fecha": "2026-12-10",
+    "hecho": "En el dictamen del Presupuesto 2027 en el Senado, firmado tras un preacuerdo del gobierno con las universidades por $9,3 billones (menos que los $11 billones de Diputados), los radicales Vischi y Fama firmaron en disidencia; la UCR y Andrada (Convicción Federal) piden reponer el artículo sobre el financiamiento de ARCA. El PRO (Andrea Cristina) adhirió sin disidencias (Letra P).",
+    "fuente": "https://www.letrap.com.ar/congreso/presupuesto-2027-patricia-bullrich-anuncio-un-acuerdo-las-universidades-respaldo-los-aliados-n5428894"
    }
   },
   {
@@ -723,14 +726,12 @@
    "estado_sugerido": "alineado",
    "lectura": "Lectura propia: negocian el Presupuesto 2027 y la suspensión de las PASO; el apoyo es transaccional (fondos, deudas, obras y regímenes como biocombustibles) y no es parejo. El 17/11 firmaron el dictamen del Presupuesto, con disidencias, los bloques de Catamarca, Tucumán (Independencia) y el MID, y sin disidencias el de San Juan; Provincias Unidas (Llaryora, Pullaro y otros) no firmó y el 18/11 dejó sin quórum una sesión del oficialismo. En el Senado, la suspensión de las PASO tuvo dictamen el 18/11, pero los 37 votos siguen sin asegurar; Jaldo sigue en contra. La postura de cada gobernador está en la sección Afinidades.",
    "ultimo_hecho": {
-    "fecha": "2026-11-26",
-    "hecho": "Los bloques de Provincias Unidas, Catamarca, Tucumán y San Juan dieron quórum para el Presupuesto 2027 (La Posta Diario), pero varios votaron el texto opositor de universidades (El Cronista). El mismo día Caputo anunció créditos de Fonplata con garantía nacional por US$347 millones para Catamarca, Chaco, Jujuy y Río Negro (El Economista, El Argentino Diario).",
-    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
+    "fecha": "2026-12-02",
+    "hecho": "Pullaro, Llaryora, Jalil, Zdero y Poggi estuvieron con Santilli y Caputo en el acto de lanzamiento de proyectos RIGI en el Hipódromo de San Isidro; Perfil lo vincula con la búsqueda de votos para el Presupuesto y la suspensión de las PASO («los aliados provinciales acompañan en general, pero cobran en particular»). El 07/12, iProfesional informó «preocupación entre gobernadores» porque eliminar el tope de 1,9 % al financiamiento de ARCA costaría unos $600.000 millones a las provincias.",
+    "fuente": "https://www.perfil.com/politica/santilli-y-caputo-se-mostraron-con-gobernadores-en-busca-de-apoyo-para-el-presupuesto-y-la-suspension-de-las-paso-awsx81I1c7LS",
     "fuentes": [
-     "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
-     "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/",
-     "https://eleconomista.com.ar/economia/caputo-anuncio-una-lluvia-dolares-cuales-son-cuatro-provincias-beneficiadas-cuanto-recibira-cada-una-n99942",
-     "https://elargentinodiario.com.ar/politica/26/11/2026/caputo-anuncio-cuatro-creditos-de-fonplata-por-us347-millones-para-provincias/"
+     "https://www.perfil.com/politica/santilli-y-caputo-se-mostraron-con-gobernadores-en-busca-de-apoyo-para-el-presupuesto-y-la-suspension-de-las-paso-awsx81I1c7LS",
+     "https://www.iprofesional.com/economia/471362-cambian-el-financiamiento-de-arca-y-las-provincias-perderan-600000-millones-pesos"
     ]
    }
   },
@@ -739,19 +740,18 @@
    "estado_sugerido": "ruptura",
    "lectura": "Lectura propia, sobre todo por el eje con Kicillof: varias demandas ante la Corte Suprema. El grupo es heterogéneo.",
    "ultimo_hecho": {
-    "fecha": "2026-11-26",
-    "hecho": "Los senadores del interbloque justicialista, el Frente Cívico por Santiago y Convicción Federal votaron contra la suspensión de las PASO; en su informe del 25/11 Santilli criticó a Kicillof por el reclamo de coparticipación.",
-    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
+    "fecha": "2026-12-09",
+    "hecho": "En La Plata, Kicillof criticó la política económica: «Está pasando un tren para la Argentina, pero Milei ni se enteró» y «Hay que hacer exactamente lo contrario» (Letra P). El 02/12, en Reconquista, había dicho «Estamos viviendo una pesadilla» (Perfil).",
+    "fuente": "https://www.letrap.com.ar/politica/con-traje-economista-kicillof-le-pego-milei-ahora-pide-rodillas-china-que-renueve-el-swap-n5428858",
     "fuentes": [
-     "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
-     "https://www.rionegro.com.ar/politica/en-vivo-diego-santilli-da-su-primer-informe-en-el-senado-en-una-semana-clave-para-el-gobierno-en-el-congreso-4813146/"
+     "https://www.letrap.com.ar/politica/con-traje-economista-kicillof-le-pego-milei-ahora-pide-rodillas-china-que-renueve-el-swap-n5428858"
     ]
    }
   },
   {
    "actor": "CGT y sindicatos",
    "estado_sugerido": "ruptura",
-   "lectura": "Lectura propia: cuatro paros generales y diálogo congelado desde mayo de 2026; en octubre la CGT bajó la intensidad (archivó el quinto paro). Tras la visita de León XIV retomó el plan de protesta: marchó el 26/11 a la Superintendencia de Servicios de Salud por la crisis de las obras sociales y el 03/12 su Consejo Directivo fijó un cese de actividades de 4 horas para el lunes 21/12, con asambleas en los lugares de trabajo y sin paralizar toda la jornada; la UTA anunció que no se suma. Las CTA y los gremios docentes y universitarios siguen con paros.",
+   "lectura": "Lectura propia: cuatro paros generales y diálogo congelado desde mayo de 2026; en octubre la CGT bajó la intensidad (archivó el quinto paro). Tras la visita de León XIV retomó el plan de protesta: marchó el 26/11 a la Superintendencia de Servicios de Salud por la crisis de las obras sociales y el 03/12 su Consejo Directivo fijó un cese de actividades de 4 horas para el lunes 21/12, con asambleas en los lugares de trabajo y sin paralizar toda la jornada; la UTA anunció que no se suma. Las CTA y los gremios docentes y universitarios siguen con paros. Dentro del movimiento obrero hubo críticas al formato: Daniel Yofra (Aceiteros) llamó al paro de 4 horas «una burla para la clase trabajadora» y pidió una huelga por tiempo indeterminado (Contexto Tucumán, 08/12).",
    "ultimo_hecho": {
     "fecha": "2026-12-03",
     "hecho": "El Consejo Directivo de la CGT resolvió un cese de actividades de 4 horas para el lunes 21/12, sin franja horaria informada (Guau Formosa y Uno Santa Fe, 03/12). La UTA anunció que no adhiere (Ámbito e iProfesional, 04/12).",
