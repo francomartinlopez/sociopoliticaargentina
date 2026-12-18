@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-11"
+  "actualizado": "2026-12-18"
  },
  "vacantes": {
   "ultimo": {
@@ -219,6 +219,13 @@
      "https://www.palabrasdelderecho.com.ar/articulo/7125/Cuales-son-los-nuevos-pliegos-judiciales-que-el-Senado-aprobo-por-unanimidad",
      "https://www.lacapital.com.ar/politica/el-senado-aprobo-cinco-jueces-federales-santa-fe-n10294485.html"
     ]
+   },
+   {
+    "fecha": "2026-12-17",
+    "aprobados": 4,
+    "rechazados": 0,
+    "detalle": "Cuatro pliegos (Gassull, Cascone, Vallejos y Belloqui) aprobados por 66-1 en la sesión del Presupuesto 2027. C5N y A24 (17/12) tienen redacción parecida y podrían venir de la misma fuente.",
+    "fuente": "https://www.c5n.com/politica/senado-debate-presupuesto-2027-17-diciembre-2026"
    }
   ],
   "nota_inconsistencia": "Sesiones encontradas en 2026: 04/06 (74), 16/07 (29 a 36) y 27/08 (67), que suman entre 170 y 177, en línea con las 'unas 170 designaciones' que menciona Parlamentario (06 y 12/11/2026). La cifra de 129 aprobados al 27/08 que publicó la prensa no coincide con esa suma: puede deberse a cómo se cuentan conjueces y nuevos acuerdos. No hubo sesiones con pliegos judiciales aprobados entre el 28/08 y el 25/11/2026 (el 19/11 solo se votó el ascenso del jefe de la Casa Militar, 59-3-1). El 26/11 se aprobó otra tanda por 67-0-0, sin total oficial (más de 50 pliegos entre judiciales, del Ministerio Público y diplomáticos). A confirmar en senado.gob.ar.",
@@ -258,8 +265,11 @@
    "extraordinarias_2026_12": {
     "fecha_anuncio": "2026-12-03",
     "postulantes": 25,
-    "detalle": "Audiencia pública de la Comisión de Acuerdos (preside Enzo Fullone, LLA) el viernes 18/12 a las 10 para 25 candidatos, de los 29 pliegos ingresados el 19/11. No hay candidatos a la Corte Suprema ni a la Procuración.",
-    "fuente": "https://www.parlamentario.com/2026/12/03/en-la-previa-de-la-navidad-una-veintena-de-candidatos-al-poder-judicial-se-presentaran-en-el-senado/"
+    "detalle": "Audiencia pública de la Comisión de Acuerdos (preside Enzo Fullone, LLA) el viernes 18/12 a las 10 para 25 candidatos, de los 29 pliegos ingresados el 19/11. No hay candidatos a la Corte Suprema ni a la Procuración. Parlamentario (14-15/12) confirmó la audiencia del 18/12 en el Salón Azul y nombra, entre otros, a Germán Moldes (Cámara Federal de San Martín), Gabriel Rey, María Gabriela Alcolumbre, Matías Latino, Carlos Cociancich, Valeria Pereyra, Rafael Caputo y Ariel Di Giura Kaltenegger; Daniel Rafecas (propuesto para Casación Criminal y Correccional) no se presenta. No se encontró la crónica de la audiencia al cierre del corte.",
+    "fuente": "https://www.parlamentario.com/2026/12/03/en-la-previa-de-la-navidad-una-veintena-de-candidatos-al-poder-judicial-se-presentaran-en-el-senado/",
+    "fuentes_extra": [
+     "https://www.parlamentario.com/2026/12/14/acuerdos-cierra-el-ano-con-una-audiencia-en-la-que-expondran-una-veintena-de-candidatos-al-poder-judicial/"
+    ]
    }
   }
  }

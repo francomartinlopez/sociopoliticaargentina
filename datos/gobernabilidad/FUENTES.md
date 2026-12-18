@@ -153,3 +153,13 @@ Búsqueda del 05 al 11/12/2026. Sin entradas nuevas en el timeline; se actualiza
 
 ### Pendientes
 - Revisión completa del Boletín Oficial del 21/11 al 11/12 (renuncias y designaciones).
+
+## Corte del 18/12/2026
+Búsqueda del 12 al 18/12/2026.
+- **Timeline:** se agregó la división de Provincias Unidas en la votación de las PASO (16/12; Minutouno y C5N; gravedad 1). Se cerró la entrada del 18/11 (sesión caída por falta de quórum): el 16/12 la ley Malvinas obtuvo media sanción y se sancionó biocombustibles (lectura propia). Se actualizó la del Presupuesto (aprobado con cambios en el Senado el 17/12; vuelve a Diputados).
+- **Fracturas abiertas:** 13 (antes 14).
+- **Relaciones actualizadas:** Vicepresidenta (Instagram del 15/12: «quienes deciden son los 2 hermanos»; Noticias/Perfil), interna de LLA (Infobae 18/12, una sola fuente), PRO y UCR (votos del 16 y 17/12), gobernadores que negocian (cambios del Presupuesto en el Senado; La Gaceta 18/12), Gabinete (Decretos 1444 y 1445/2026 en la Vocería y Salud, 09/12; Análisis Digital) y CGT (cese de 4 horas del 21/12 sin movilización; ATE paro de 24 horas).
+- **No cargado:** renuncia de Juan Antonio Lázara al directorio del Fondo Nacional de las Artes (La Nación, 18/12): no es del gabinete. La movilización de la CGT «del 18/12» fue en 2025.
+
+### Pendientes
+- Revisión completa del Boletín Oficial del 21/11 al 18/12 (renuncias y designaciones).

@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Incumplimientos legales: leyes no ejecutadas, fallos y plazos",
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-18",
   "estados_posibles": [
    "vigente sin cumplir",
    "suspendida",
@@ -17,12 +17,12 @@
    "que_establece": "Declara la emergencia en discapacidad hasta 2027. Entre otras cosas, ordena compensar el atraso de los aranceles de los prestadores frente a la inflación 2023-2024 (art. 13) y actualizar las pensiones.",
    "que_hizo_el_gobierno": "El Decreto 681/2025 (BO 22/09/2025) la promulgó, pero su art. 2 la declaró 'suspendida en su ejecución' hasta que el Congreso determine su financiamiento. El 12/12/2025 el Juzgado Federal de Campana declaró inválido ese artículo y ordenó aplicar la ley en todo el país. El 04/02/2026 el gobierno la reglamentó por Decreto 84/2026, al límite del plazo judicial. El decreto crea una nueva pensión no contributiva, ordena auditorías y pasa la Secretaría de Discapacidad a Salud, y aclara que no implica 'reconocer hechos ni derechos'. En febrero de 2026, el Foro Permanente de Discapacidad sostuvo que la compensación del art. 13 no se aplicó y que hay pagos atrasados en Incluir Salud.",
    "estado": "en litigio",
-   "estado_nota": "Lectura propia: hay reglamentación tras un fallo, pero los prestadores denuncian incumplimientos en aranceles. No se encontró si el fallo de Campana quedó firme. La nueva ley sancionada el 19/11/2026 reemplaza la emergencia por un régimen permanente; el estado se revisará cuando se promulgue y se vea si el Ejecutivo cumple los plazos de pago a prestadores.",
+   "estado_nota": "Lectura propia: hay reglamentación tras un fallo, pero los prestadores denuncian incumplimientos en aranceles. No se encontró si el fallo de Campana quedó firme. La nueva ley sancionada el 19/11/2026 reemplaza la emergencia por un régimen permanente; el estado se revisará cuando se promulgue y se vea si el Ejecutivo cumple los plazos de pago a prestadores. Al 18/12/2026 la nueva ley (27.829) está promulgada según Microjuris; queda por ver el cumplimiento de los pagos a prestadores.",
    "fecha": "2025-09-22",
    "ultima_novedad": {
-    "fecha": "2026-11-19",
-    "hecho": "El Senado sancionó por unanimidad (71 votos; ausente con licencia Anabel Fernández Sagasti) la ley de Fortalecimiento, Sostenibilidad y Eficiencia Permanente del Sistema de Discapacidad, que ya tenía media sanción de Diputados (237-9-4, según Chequeado). Reemplaza el carácter transitorio de la emergencia de la Ley 27.793 (vence el 31/12/2026) por un régimen permanente: mantiene el nomenclador único con actualización automática de aranceles atada a la movilidad jubilatoria y obliga al Ejecutivo a presentar en 30 días un cronograma de pago de las deudas con prestadores, con un máximo de 90 días para regularizarlas (Minuto Uno). Alejandra Vigo objetó que no repara el atraso real de los aranceles, que estimó en casi 30 %. Falta la promulgación. Al 27/11/2026 no se encontró la promulgación ni el número de la nueva ley.",
-    "fuente": "https://www.ambito.com/politica/sesion-senado-aprobar-discapacidad-patentes-y-la-ley-tierras-n6346844"
+    "fecha": "2026-12-15",
+    "hecho": "La nueva ley de discapacidad quedó promulgada de hecho el 15/12/2026 como Ley 27.829: declara superada la emergencia, deroga los artículos 7, 8 y 16 de la Ley 27.793, endurece los requisitos de las pensiones no contributivas (CUD, ingresos menores a 2 salarios mínimos y evaluación socioeconómica; monto del 70 % del haber mínimo) y habilita auditorías con suspensión preventiva. Una sola fuente (Microjuris, 16/12); no se verificó en el Boletín Oficial.",
+    "fuente": "https://aldiaargentina.microjuris.com/2026/12/16/legislacion-publican-la-ley-27-829-que-fortalece-de-forma-permanente-las-prestaciones-por-discapacidad-y-modifica-el-regimen-de-pensiones-no-contributivas/amp/"
    },
    "posicion_gobierno": "Aplicarla sin financiamiento pondría en riesgo la estabilidad fiscal; la ley no especifica fuentes de recursos (art. 38, Ley 24.156).",
    "fuentes": [
@@ -138,8 +138,8 @@
   "No se encontraron otros fallos firmes incumplidos por el Ejecutivo con fuente verificable.",
   "Resolución del amparo colectivo del Garrahan sobre la Ley 27.796 (la emergencia ya venció el 21/10/2026): no se encontró al 20/11.",
   "Ley 27.795: la Cámara (Sala III) todavía no resolvió la apelación de la sentencia de Cormick que declaró inconstitucional el Decreto 759/2025; el fiscal de Cámara Rodrigo Cuesta dictaminó el 24/11 confirmarla (Palabras del Derecho, 24/11; dictamen no vinculante). Según Perfil (27/11), el gobierno espera el fallo antes de fin de año.",
-  "Nueva ley de discapacidad (sancionada el 19/11/2026): al 30/11 no figuraba promulgada en el Boletín Oficial (Base Infoleg act. 02/12/2026, sin leyes publicadas en noviembre); falta el número de ley, si deroga expresamente la Ley 27.793 y el cumplimiento de los plazos de pago a prestadores.",
   "Informe de Santilli en el Senado previsto para el 25/11/2026: se actualizará el conteo del art. 101 si ocurre.",
-  "Promulgación de la nueva ley de discapacidad (diciembre); fallo de la Sala III sobre la Ley 27.795."
+  "Ley 27.829 (discapacidad): verificar la promulgación en el Boletín Oficial (solo Microjuris, 16/12) y el cumplimiento de los plazos de pago a prestadores.",
+  "Fallo de la Sala III sobre la Ley 27.795: no se encontró al 18/12."
  ]
 }

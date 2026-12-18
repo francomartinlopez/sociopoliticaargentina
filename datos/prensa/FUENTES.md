@@ -64,3 +64,11 @@ Consulta: 25/10/2026 (última revisión: 20/11/2026). Archivo: `agresiones.json`
 
 ### Pendientes
 - Revisar a mano los sitios de FOPEA y ADEPA; total de agresiones de 2026 y conteo mensual.
+
+## Corte del 18/12/2026
+- **11/12:** FOPEA repudió la agresión a los periodistas de TiempoSur Juan Cataneo y Ulises Romano en Río Gallegos ([Ahora Calafate, 16/12](https://ahoracalafate.com.ar/contenido/68512/fopea-repudio-la-agresion-a-dos-periodistas-de-tiemposur-en-rio-gallegos); una sola fuente). Se agregó a `parcial_2026.hechos_destacados`.
+- **16/12:** en la cena anual de ADEPA, Daniel Dessein criticó la «virulencia discursiva» sin nombrar al gobierno (Ámbito, 16/12). No se cargó: no es una agresión.
+- **Conteo 2026:** FOPEA sigue sin publicar el total; su comunicado a la ONU del 26/10 dice que el récord de 2025 (278 casos) ya fue superado y atribuye 175 casos de 2026 a Milei.
+
+### Pendientes
+- Total de agresiones de 2026 y conteo mensual.

@@ -90,3 +90,11 @@ Consulta: 25/10/2026. Archivo: `estado.json`.
 
 ### Pendientes
 - Total oficial de pliegos aprobados el 26/11; decretos de designación.
+
+## Corte del 18/12/2026
+- **Pliegos:** el 17/12 el Senado aprobó 4 pliegos (Gassull, Cascone, Vallejos y Belloqui) por 66-1 (C5N y A24, redacción parecida). Parlamentario (14-15/12) confirmó la audiencia de Acuerdos del 18/12 con 25 postulantes; Rafecas no se presenta. No se encontró la crónica de la audiencia.
+- **Corte Suprema:** La Nación (17-18/12) menciona a Mariano Borinsky entre los nombres que evalúa el gobierno; no hay pliego ni anuncio oficial: no se cargó.
+- **Procurador:** el procurador interino Casal dictaminó el 15/12 contra una nueva reelección de Insfrán (ver gobernadores).
+
+### Pendientes
+- Crónica de la audiencia del 18/12; total oficial de pliegos aprobados el 26/11; decretos de designación.

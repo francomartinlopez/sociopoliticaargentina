@@ -83,3 +83,13 @@ Consulta: 25/10/2026; corte semanal del 30/10/2026. Archivo: `2027.json`.
 - **Salta:** cronograma del Tribunal Electoral (cierre de listas 17/03, campaña desde el 16/04, veda desde el 14/05; Letra P, 24/11).
 - **Sin cambios** en Neuquén (14/02, Decreto 1860/2026), Chubut (21/03, Decreto 1872), Santa Fe (18/04 y 13/06) y Catamarca (con la nacional).
 - **Pendientes:** número del decreto de Santa Fe; fecha de Río Negro, Chaco, Córdoba, Buenos Aires, Corrientes, Tierra del Fuego, Jujuy, Mendoza, Misiones y Santa Cruz; cronograma de la CNE (solo se halló la habilitación del padrón provisorio).
+
+## Corte del 18/12/2026
+- **PASO nacionales:** el 16/12 Diputados sancionó la suspensión de las PASO 2027: 139-113-1 en general y 133-118 el capítulo de las PASO (El Ancasti, Forbes Argentina y C5N, 16/12). Falta la promulgación y el número de ley: hasta entonces se mantiene la fecha legal del 08/08/2027 con el aviso.
+- **Cronograma nacional:** la CNE no publicó el cronograma oficial; C5N y BAE Negocios (17/12) dan fechas previstas (convocatoria 16/7, alianzas 5/8, listas 15/8, campaña 25/8, generales 24/10, balotaje 21/11). Se anotaron en el texto, no como fechas fijadas.
+- **Misiones:** elección provincial el 04/04/2027, por decreto de Passalacqua (Parlamentario y Diario El Norte, 18/12). Sin número de decreto.
+- **Santa Fe:** número del decreto DEC-2026-00002759, según Perfil (01/12; una sola fuente).
+
+### Pendientes
+- Promulgación y número de la ley de suspensión de las PASO; número del decreto de Misiones.
+- Fecha de Río Negro, Chaco, Córdoba, Buenos Aires, Corrientes, Tierra del Fuego, Jujuy, Mendoza y Santa Cruz (Santa Cruz: la Legislatura aprobó un Código Electoral con PASO y Vidal evaluaba vetarlo; Letra P, 27/11).

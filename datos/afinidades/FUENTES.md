@@ -382,3 +382,29 @@ Actualizado: 2026-10-25. Esta sección completa los campos `tna` e `indicadores.
 - Confirmar en prensa el ATN a Santa Cruz (noviembre) y los 13.000 millones devengados sin pagar.
 - Actualizar el acumulado de TNA 2026.
 - Alta de Claudia López en la nómina; listas nominales de Propiedad Privada (19/11), Salud Mental (29/10) y Carta Orgánica del BCRA (24/09).
+
+## Corte del 18/12/2026 — senadores
+- **Votación nueva computada: Presupuesto 2027, revisión del Senado con cambios** (17/12/2026, en general, 44-27-1-0, `presupuesto-2027-senado`, disputada). Listas nominales de Noticias Argentinas (18/12, reproducida por El Día) y Minutouno (17/12), que coinciden nombre por nombre. Totales también en Página/12, A24 y C5N; La Nación informa 44-25-1 (discrepancia anotada). Sin acta oficial. Se cargó con el mismo recálculo manual que la de las PASO; antes se comprobó que los porcentajes guardados coinciden con los recalculados.
+- **Abstención:** Alejandra Vigo (Córdoba). **Claudia López** votó a favor pero sigue sin alta en la nómina: su voto no se computa.
+- **Ninguna provincia cambia de categoría:** 15 afines, 8 neutrales y 1 opositora (índice general); 13, 7 y 4 en el de solo disputadas.
+- **Otras votaciones del 17/12 no computadas:** Súper RIGI (42-28-0, vuelve a Diputados), Ley Hojarasca (sancionada, 40-27-1) y 4 pliegos judiciales (66-1): sin lista nominal encontrada.
+
+### Pendientes
+- Alta de Claudia López en la nómina (fecha de jura); listas nominales de Propiedad Privada (19/11), Salud Mental (29/10) y Carta Orgánica del BCRA (24/09): no se pudieron buscar por el cupo de búsquedas web del turno.
+
+## Corte del 18/12/2026 — gobernadores
+- **Sin cambios de categoría** (6 afines, 13 neutrales y 5 opositoras).
+- **Hechos cargados:** en las 24 jurisdicciones, cómo votaron sus senadores el Presupuesto 2027 (Noticias Argentinas y Minutouno). Además: voto de los diputados de Jalil (en contra), Jaldo y Orrego (a favor) y Passalacqua (en contra del capítulo PASO) en la reforma electoral del 16/12 (El Ancasti, Minutouno, C5N); dictamen del procurador Casal contra una nueva reelección de Insfrán (15/12; El Ancasti y Palabras del Derecho); decreto de Passalacqua con elecciones el 04/04/2027 (Parlamentario y El Norte, 18/12); Neuquén, según Infobae (18/12), sin candidato propio de LLA y con apoyo de Figueroa a la reelección de Milei (una sola fuente; se anotó en `casos_dudosos`); adenda de Santiago del Estero por la autovía de la RN 9 y convenio de La Pampa con la ANSES por $53.000 millones (Cholila Online, 04/12, una sola fuente cada uno).
+
+### Pendientes
+- Declaraciones propias de la semana de Valdés, Melella, Poggi, Quintela y Sáenz: no se encontraron.
+- Segunda fuente para lo de Neuquén (Infobae) y para los hechos de Formosa del 17/10 y 04/11.
+- La búsqueda quedó incompleta por el cupo de búsquedas web del turno.
+
+## Corte del 18/12/2026 — transferencias
+- **ATN:** Presupuesto Abierto (ejercicio 2026 actualizado el 16/12/2026; consulta del 18/12 con el mismo endpoint y filtro) da 212.500 millones pagados en 2026, igual al devengado. Se pagaron los 13.000 millones devengados el 30/11: Corrientes 2.000, Jujuy 2.000, Misiones 5.000 y Santa Fe 4.000. Coincide con [Eduardo German, 16/12](https://www.eduardogerman.com.ar/2026/12/16/atn-nacion-reparto-13000-millones-cuatro-provincias-la-rioja-sigue-en-cero-2026/) (datos de Nadin Argañaraz/IARAF), que ubica los pagos en la semana del 07 al 11/12. Se cargaron `atn.dic_2026_parcial_millones` y `atn.acumulado_2026_al_16_12_millones` en cada provincia y `totales_nacionales.atn_2026_dic_parcial_millones`. Diciembre no cerró: la ventana (dic-2025–nov-2026) y los indicadores no cambian.
+- **Santa Cruz, noviembre (2.000 millones):** confirmado en prensa por Politikon Chaco ([Chaco Día por Día, 04/12](https://chacodiapordia.com/las-transferencias-no-automaticas-a-provincias-cayeron-en-noviembre-424-interanual/); [BAE Negocios, 07/12](https://www.baenegocios.com/economia/santilli-distribuyo-200-000-millones-de-atn-en-2026-pero-dejo-930-000-millones-sin-repartir/)). Según Politikon, las TNA cayeron 42,4 % real interanual en noviembre (no se cargó el monto nacional: no se leyó la cifra en pesos).
+
+### Pendientes
+- Al cierre de diciembre: pasar el mes a `por_mes_millones["2026-12"]`, mover la ventana a ene-2026–dic-2026 y recalcular los indicadores `atn_*`.
+- Actualizar el acumulado de TNA 2026 (sigue al 18/11) y cargar el TNA nacional de noviembre.

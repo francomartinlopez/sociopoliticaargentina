@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Afinidad de cada gobernador con el gobierno nacional (Javier Milei)",
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-18",
   "unidad": "Gobernador o jefe de Gobierno en funciones al 27/11/2026.",
   "regla": "Lectura propia. afin: el gobernador fue aliado electoral de La Libertad Avanza en 2025 (listas conjuntas o acuerdo explícito) o respalda en público la agenda del gobierno sin oponerse a sus leyes clave. neutral: acompaña algunas iniciativas y se opone a otras (gobernadores dialoguistas, miembros de Provincias Unidas, peronistas que negocian votos con el gobierno). opositora: confronta abiertamente con el gobierno (conducción de Fuerza Patria o kirchnerista, o gobernadores que encabezan la oposición), o sus legisladores votan en contra de todas las leyes clave.",
   "evidencia": "Hechos de 2024-2026: Pacto de Mayo (09/07/2024), alianzas de las legislativas del 26/10/2025, votos de los senadores del espacio del gobernador en el Presupuesto 2026, la reforma laboral y Propiedad Privada (de datos/afinidades/senadores.json), reuniones y acuerdos con la Jefatura de Gabinete, viajes con el Presidente, la sesión opositora contra el DNU 70/23 del 15/10/2026, declaraciones y conflictos judiciales.",
@@ -14,7 +14,7 @@
   "casos_dudosos": {
    "SAN JUAN": "Afín por apoyo explícito a la agenda; no fue aliado electoral en 2025 (compitió con lista propia). Podría leerse neutral.",
    "SALTA": "Muy cercano en el Congreso (reforma laboral), pero compitió contra LLA y su senadora votó contra Propiedad Privada; podría leerse afín.",
-   "NEUQUEN": "Clave para el gobierno (energía, quórum) y a favor de eliminar las PASO, pero compitió contra LLA en 2025, se desmarca políticamente y adelantó la elección provincial al 14/02/2027 con LLA anunciando candidato propio; podría leerse afín por sus votos, no por su relación electoral.",
+   "NEUQUEN": "Clave para el gobierno (energía, quórum) y a favor de eliminar las PASO, pero compitió contra LLA en 2025, se desmarca políticamente y adelantó la elección provincial al 14/02/2027 con LLA anunciando candidato propio; podría leerse afín por sus votos, no por su relación electoral. Según Infobae (18/12/2026), LLA no llevaría candidato propio y Figueroa apoyaría la reelección de Milei; una sola fuente: sigue neutral hasta que se confirme.",
    "CHUBUT": "Provincias Unidas según la regla, pero hoy acompaña y negocia apoyar la reelección de Milei; podría pasar a afín.",
    "JUJUY": "Provincias Unidas; colabora en el Congreso y apoya suspender las PASO; podría pasar a afín.",
    "CORRIENTES": "Provincias Unidas; sus tres senadores votaron a favor de todas las leyes clave; podría pasar a afín.",
@@ -97,6 +97,14 @@
      "fuentes": [
       "https://www.letrap.com.ar/politica/con-traje-economista-kicillof-le-pego-milei-ahora-pide-rodillas-china-que-renueve-el-swap-n5428858"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Juliana Di Tullio en contra; Eduardo De Pedro en contra; Maximiliano Abad a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Fuerza Patria (peronismo unificado), en competencia con La Libertad Avanza, que ganó por estrecho margen.",
@@ -105,9 +113,9 @@
     "https://www.elancasti.com.ar/edicion-impresa/quintela-pidio-la-renuncia-todos-n598387"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Abad; en contra Di Tullio, De Pedro.",
-    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Juliana Di Tullio en contra; Eduardo De Pedro en contra; Maximiliano Abad a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "CATAMARCA": {
@@ -197,6 +205,22 @@
      "fuentes": [
       "https://www.perfil.com/politica/santilli-y-caputo-se-mostraron-con-gobernadores-en-busca-de-apoyo-para-el-presupuesto-y-la-suspension-de-las-paso-awsx81I1c7LS"
      ]
+    },
+    {
+     "fecha": "2026-12-16",
+     "hecho": "Los tres diputados de Elijo Catamarca (Ávila, Monguillot y Nóblega), del espacio de Jalil, votaron en contra de la reforma electoral que suspende las PASO; Jalil pidió apoyo a la ley de biocombustibles.",
+     "fuentes": [
+      "https://www.elancasti.com.ar/politica-y-economia/suspension-las-paso-como-votaron-los-diputados-nacionales-catamarca-n628124",
+      "https://www.c5n.com/politica/el-gobierno-convirtio-ley-la-reforma-electoral-no-habra-paso-2027-n257263"
+     ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Guillermo Andrada a favor; Lucía Corpacci en contra; Flavio Fama a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Fuerza Patria (lista del PJ provincial), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -205,9 +229,9 @@
     "https://www.elancasti.com.ar/edicion-impresa/quintela-pidio-la-renuncia-todos-n598387"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "Sus tres diputados de Elijo Catamarca dieron quórum para la sesión del Presupuesto 2027 (La Posta Diario) y, según El Cronista, votaron el texto opositor de $11 billones para universidades; Letra P informa que votaron en contra del Presupuesto en general (una sola fuente para cada voto). El mismo día Caputo anunció un crédito de Fonplata con garantía nacional por US$92 millones para Catamarca.",
-    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Guillermo Andrada a favor; Lucía Corpacci en contra; Flavio Fama a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "CHACO": {
@@ -275,6 +299,14 @@
      "fuentes": [
       "https://www.perfil.com/politica/santilli-y-caputo-se-mostraron-con-gobernadores-en-busca-de-apoyo-para-el-presupuesto-y-la-suspension-de-las-paso-awsx81I1c7LS"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Jorge Capitanich en contra; Juan Godoy a favor; Silvana Schneider a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Con La Libertad Avanza (frente conjunto con la UCR provincial), ganador en mayo y en octubre.",
@@ -283,9 +315,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "Caputo anunció un crédito de Fonplata con garantía nacional por US$90 millones para Chaco (nuevo acceso a Resistencia y cloacas en Sáenz Peña).",
-    "fuente": "https://eleconomista.com.ar/economia/caputo-anuncio-una-lluvia-dolares-cuales-son-cuatro-provincias-beneficiadas-cuanto-recibira-cada-una-n99942"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Jorge Capitanich en contra; Juan Godoy a favor; Silvana Schneider a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "CHUBUT": {
@@ -357,6 +389,14 @@
       "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
       "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Edith Terenzi a favor; Andrea Cristina a favor; Carlos Linares en contra.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Despierta Chubut (Provincias Unidas), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -365,9 +405,9 @@
     "https://www.ambito.com/a-un-ano-su-lanzamiento-que-queda-provincias-unidas-el-frente-los-gobernadores-que-desafio-javier-milei-n6305005/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Terenzi, Cristina; en contra Linares.",
-    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Edith Terenzi a favor; Andrea Cristina a favor; Carlos Linares en contra.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "CIUDAD AUTONOMA DE BUENOS AIRES": {
@@ -439,6 +479,14 @@
      "fuentes": [
       "https://www.infobae.com/politica/2026/11/26/negociaciones-contrarreloj-el-gobierno-cede-con-los-aliados-para-conseguir-el-quorum-en-ambas-camaras/"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Mariano Recalde en contra; Patricia Bullrich a favor; Agustín Monteverde a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Con La Libertad Avanza (lista conjunta LLA–PRO), ganadora en la Ciudad.",
@@ -447,9 +495,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "Según Infobae, el acuerdo del PRO con el gobierno para el Presupuesto 2027 incluye regularizar la deuda de coparticipación con la Ciudad (no figura en el texto del proyecto).",
-    "fuente": "https://www.infobae.com/politica/2026/11/26/negociaciones-contrarreloj-el-gobierno-cede-con-los-aliados-para-conseguir-el-quorum-en-ambas-camaras/"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Mariano Recalde en contra; Patricia Bullrich a favor; Agustín Monteverde a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "CORDOBA": {
@@ -538,6 +586,14 @@
      "fuentes": [
       "https://www.perfil.com/politica/santilli-y-caputo-se-mostraron-con-gobernadores-en-busca-de-apoyo-para-el-presupuesto-y-la-suspension-de-las-paso-awsx81I1c7LS"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Luis Juez a favor; Carmen Alvarez Rivero a favor; Alejandra Vigo abstención.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Provincias Unidas, en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -546,9 +602,9 @@
     "https://www.ambito.com/a-un-ano-su-lanzamiento-que-queda-provincias-unidas-el-frente-los-gobernadores-que-desafio-javier-milei-n6305005/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-28",
-    "hecho": "Biocombustibles entró al temario de extraordinarias; según Tiempo Argentino, por presión de Córdoba y Santa Fe (una sola fuente para el motivo).",
-    "fuente": "https://tiempoar.com.ar/ta_article/presupuesto-el-gobierno-busca-reducir-lo-destinado-a-universidades-en-el-senado"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Luis Juez a favor; Carmen Alvarez Rivero a favor; Alejandra Vigo abstención.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "CORRIENTES": {
@@ -612,6 +668,14 @@
       "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
       "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Carlos Espínola a favor; Eduardo Vischi a favor; Mercedes Valenzuela a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Vamos Corrientes (Provincias Unidas), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -620,9 +684,9 @@
     "https://www.ambito.com/gustavo-valdes-a5127194"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Espínola, Vischi, Valenzuela; ninguno en contra.",
-    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Carlos Espínola a favor; Eduardo Vischi a favor; Mercedes Valenzuela a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "ENTRE RIOS": {
@@ -679,6 +743,14 @@
       "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
       "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Adán Bahl en contra; Joaquín Benegas Lynch a favor; Romina Almeida a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Con La Libertad Avanza («Alianza La Libertad Avanza»), ganadora en la provincia.",
@@ -687,9 +759,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Benegas Lynch, Almeida; en contra Bahl.",
-    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Adán Bahl en contra; Joaquín Benegas Lynch a favor; Romina Almeida a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "FORMOSA": {
@@ -750,6 +822,22 @@
       "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
       "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
      ]
+    },
+    {
+     "fecha": "2026-12-15",
+     "hecho": "El procurador interino Eduardo Casal dictaminó ante la Corte Suprema que una nueva reelección de Insfrán sería inconstitucional; decide la Corte. Las fuentes no registran una reacción del gobernador.",
+     "fuentes": [
+      "https://www.elancasti.com.ar/politica-y-economia/la-procuracion-dictamino-que-gildo-insfran-no-puede-competir-un-noveno-mandato-formosa-n628053",
+      "https://www.palabrasdelderecho.com.ar/articulo/7165/La-Procuracion-dictamino-que-Insfran-no-podria-volver-a-presentarse-como-candidato-a-gobernador"
+     ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: José Mayans en contra; María González en contra; Francisco Paoltroni a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Frente de la Victoria (PJ), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -758,9 +846,9 @@
     "https://www.elancasti.com.ar/edicion-impresa/quintela-pidio-la-renuncia-todos-n598387"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Paoltroni; en contra Mayans, María Teresa González.",
-    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: José Mayans en contra; María González en contra; Francisco Paoltroni a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "JUJUY": {
@@ -823,6 +911,14 @@
       "https://eleconomista.com.ar/economia/caputo-anuncio-una-lluvia-dolares-cuales-son-cuatro-provincias-beneficiadas-cuanto-recibira-cada-una-n99942",
       "https://elargentinodiario.com.ar/politica/26/11/2026/caputo-anuncio-cuatro-creditos-de-fonplata-por-us347-millones-para-provincias/"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: María Moises a favor; Ezequiel Atauche a favor; Vilma Bedia a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Frente Jujuy Crece (Provincias Unidas), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -831,9 +927,9 @@
     "https://www.ambito.com/a-un-ano-su-lanzamiento-que-queda-provincias-unidas-el-frente-los-gobernadores-que-desafio-javier-milei-n6305005/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "Sus diputados de Provincias Unidas dieron quórum para el Presupuesto 2027 (La Posta Diario) y Caputo anunció un crédito de Fonplata con garantía nacional por US$105 millones para Jujuy.",
-    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: María Moises a favor; Ezequiel Atauche a favor; Vilma Bedia a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "LA PAMPA": {
@@ -887,6 +983,21 @@
       "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
       "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
      ]
+    },
+    {
+     "fecha": "2026-12-04",
+     "hecho": "Firmó con la ANSES un convenio por $53.000 millones para la caja previsional, como anticipo del ejercicio 2026 a devolver en 10 cuotas en 2027.",
+     "fuentes": [
+      "https://cholilaonline.ar/2026/12/presupuesto-2027-diego-santilli-acuerdos-suarez-ziliotto-votos-senado.html"
+     ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: María Huala a favor; Daniel Bensusán en contra; Daniel Kroneberger a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Frente Defendemos La Pampa (PJ), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -895,9 +1006,9 @@
     "https://www.elancasti.com.ar/edicion-impresa/quintela-pidio-la-renuncia-todos-n598387"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Huala, Kroneberger; en contra Bensusán.",
-    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: María Huala a favor; Daniel Bensusán en contra; Daniel Kroneberger a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "LA RIOJA": {
@@ -951,6 +1062,14 @@
       "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
       "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: María López en contra; Jesús Rejal en contra; Claudia López (reemplazante de Pagotto) a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Federales Defendamos La Rioja (PJ), en competencia con La Libertad Avanza; ganó por 782 votos en el escrutinio definitivo.",
@@ -959,9 +1078,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Claudia López (LLA, en la banca de Pagotto); en contra Florencia López, Rejal.",
-    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: María López en contra; Jesús Rejal en contra; Claudia López (reemplazante de Pagotto) a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "MENDOZA": {
@@ -1024,6 +1143,14 @@
       "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
       "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Anabel Fernández Sagasti en contra; Mariana Juri a favor; Rodolfo Suárez a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Con La Libertad Avanza (frente La Libertad Avanza–Cambia Mendoza), ganador en la provincia.",
@@ -1032,9 +1159,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Juri, Rodolfo Suárez; en contra Fernández Sagasti.",
-    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Anabel Fernández Sagasti en contra; Mariana Juri a favor; Rodolfo Suárez a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "MISIONES": {
@@ -1091,6 +1218,30 @@
       "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
       "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
      ]
+    },
+    {
+     "fecha": "2026-12-16",
+     "hecho": "Los tres diputados misioneros de Argentina Federal (Arrúa, Herrera Ahuad y Ruiz) votaron en contra del capítulo que suspende las PASO; C5N los ubica a favor en la votación en general.",
+     "fuentes": [
+      "https://www.minutouno.com/politica/uno-uno-como-voto-cada-diputado-la-reforma-electoral-que-elimina-las-paso-n6356687",
+      "https://www.c5n.com/politica/el-gobierno-convirtio-ley-la-reforma-electoral-no-habra-paso-2027-n257263"
+     ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Enrique Goerling Lara a favor; Carlos Arce a favor; Sonia Rojas Decut a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
+    },
+    {
+     "fecha": "2026-12-18",
+     "hecho": "Passalacqua firmó el decreto que convoca a elecciones provinciales el 04/04/2027, separadas de la nacional.",
+     "fuentes": [
+      "https://www.parlamentario.com/2026/12/18/misiones-desdobla-y-confirma-la-fecha-de-la-eleccion-provincial/",
+      "https://diarioelnorte.com.ar/misiones-desdobla-elecciones-y-votara-el-4-de-abril-de-2027/"
+     ]
     }
    ],
    "alianza_2025": "Lista propia del Frente Renovador (Renovador de la Concordia NEO), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -1099,9 +1250,9 @@
     "https://www.mdzol.com/politica/misiones-el-oficialismo-provincial-cada-vez-mas-alejando-del-gobierno-javier-milei-n1338532"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Goerling Lara, Arce, Rojas Decut; ninguno en contra.",
-    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+    "fecha": "2026-12-18",
+    "hecho": "Passalacqua firmó el decreto que convoca a elecciones provinciales el 04/04/2027, separadas de la nacional.",
+    "fuente": "https://www.parlamentario.com/2026/12/18/misiones-desdobla-y-confirma-la-fecha-de-la-eleccion-provincial/"
    }
   },
   "NEUQUEN": {
@@ -1173,6 +1324,21 @@
       "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
       "https://examedia.com.ar/portada/post/88315030"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Nadia Márquez a favor; Mario Cervi a favor; Julieta Corroza a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
+    },
+    {
+     "fecha": "2026-12-18",
+     "hecho": "Según Infobae, LLA no llevará candidato a gobernador en Neuquén, Figueroa prometió apoyar la reelección de Milei y eligió a la senadora Julieta Corroza como compañera de fórmula. Una sola fuente; antes, Nadia Márquez (LLA) había anticipado candidato propio.",
+     "fuentes": [
+      "https://www.infobae.com/politica/2026/12/18/el-plan-de-los-milei-para-2027-de-pintar-el-pais-a-ponerle-apenas-un-poco-de-violeta-a-las-provincias/"
+     ]
     }
    ],
    "alianza_2025": "La Neuquinidad (lista provincial propia), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -1181,9 +1347,9 @@
     "https://www.ambito.com/c6335016"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "La diputada Maureira dio quórum para el Presupuesto 2027 y votó a favor en general (La Posta Diario; Río Negro vía Examedia).",
-    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
+    "fecha": "2026-12-18",
+    "hecho": "Según Infobae, LLA no llevará candidato a gobernador en Neuquén, Figueroa prometió apoyar la reelección de Milei y eligió a la senadora Julieta Corroza como compañera de fórmula. Una sola fuente; antes, Nadia Márquez (LLA) había anticipado candidato propio.",
+    "fuente": "https://www.infobae.com/politica/2026/12/18/el-plan-de-los-milei-para-2027-de-pintar-el-pais-a-ponerle-apenas-un-poco-de-violeta-a-las-provincias/"
    }
   },
   "RIO NEGRO": {
@@ -1247,6 +1413,14 @@
       "https://eleconomista.com.ar/economia/caputo-anuncio-una-lluvia-dolares-cuales-son-cuatro-provincias-beneficiadas-cuanto-recibira-cada-una-n99942",
       "https://elargentinodiario.com.ar/politica/26/11/2026/caputo-anuncio-cuatro-creditos-de-fonplata-por-us347-millones-para-provincias/"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Martin Soria en contra; Ana Marks en contra; Enzo Fullone a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Juntos Defendemos Río Negro (lista provincial propia), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -1254,9 +1428,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "El diputado Capozzi dio quórum para el Presupuesto 2027 (La Posta Diario) y Caputo anunció un crédito de Fonplata con garantía nacional por US$60 millones para Río Negro (rutas 22 y 151).",
-    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Martin Soria en contra; Ana Marks en contra; Enzo Fullone a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "SALTA": {
@@ -1320,6 +1494,14 @@
       "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
       "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Gonzalo Guzmán Coraita a favor; María Orozco a favor; Flavia Royon a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Primero los Salteños (lista provincial propia), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -1328,9 +1510,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Guzmán Coraita, Orozco, Royón; ninguno en contra.",
-    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Gonzalo Guzmán Coraita a favor; María Orozco a favor; Flavia Royon a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "SAN JUAN": {
@@ -1400,6 +1582,22 @@
       "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
       "https://www.lanacion.com.ar/politica/diputados-en-medio-de-intensas-negociaciones-el-gobierno-confia-en-obtener-la-media-sancion-del-nid26112026/"
      ]
+    },
+    {
+     "fecha": "2026-12-16",
+     "hecho": "Las dos diputadas de Producción y Trabajo, el espacio de Orrego, votaron a favor de la reforma electoral que suspende las PASO.",
+     "fuentes": [
+      "https://www.minutouno.com/politica/uno-uno-como-voto-cada-diputado-la-reforma-electoral-que-elimina-las-paso-n6356687",
+      "https://www.c5n.com/politica/el-gobierno-convirtio-ley-la-reforma-electoral-no-habra-paso-2027-n257263"
+     ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Sergio Uñac en contra; María Giménez Navarro en contra; Bruno Olivera Lucero a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Por San Juan (lista provincial propia), en competencia con La Libertad Avanza; cada uno obtuvo un diputado.",
@@ -1408,9 +1606,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "Sus dos diputados dieron quórum para el Presupuesto 2027; La Nación ubica a San Juan entre los gobernadores con acuerdo cerrado con LLA para la sesión.",
-    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Sergio Uñac en contra; María Giménez Navarro en contra; Bruno Olivera Lucero a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "SAN LUIS": {
@@ -1463,6 +1661,14 @@
      "fuentes": [
       "https://www.perfil.com/politica/santilli-y-caputo-se-mostraron-con-gobernadores-en-busca-de-apoyo-para-el-presupuesto-y-la-suspension-de-las-paso-awsx81I1c7LS"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Fernando Salino en contra; Bartolomé Abdala a favor; Ivanna Arrascaeta a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Sin lista propia: acuerdo con el gobierno y llamado a votar a La Libertad Avanza, que ganó la provincia.",
@@ -1471,9 +1677,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Abdala, Arrascaeta; en contra Salino.",
-    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Fernando Salino en contra; Bartolomé Abdala a favor; Ivanna Arrascaeta a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "SANTA CRUZ": {
@@ -1536,6 +1742,14 @@
       "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
       "https://examedia.com.ar/portada/post/88315030"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Alicia Kirchner en contra; José Carambia en contra; Natalia Gadano en contra.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Por Santa Cruz (Provincias Unidas), en competencia con La Libertad Avanza; quedó tercera.",
@@ -1544,9 +1758,9 @@
     "https://resultados.gob.ar/api/resultado/totalizado?a%C3%B1o=2025&recuento=Provisorio&idEleccion=2&idCargo=3"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "El diputado Garrido dio quórum y votó a favor del Presupuesto en general y en contra del texto opositor para universidades (Río Negro vía Examedia; La Posta Diario).",
-    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Alicia Kirchner en contra; José Carambia en contra; Natalia Gadano en contra.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "SANTA FE": {
@@ -1650,6 +1864,14 @@
      "fuentes": [
       "https://www.perfil.com/politica/santilli-y-caputo-se-mostraron-con-gobernadores-en-busca-de-apoyo-para-el-presupuesto-y-la-suspension-de-las-paso-awsx81I1c7LS"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Marcelo Lewandowski en contra; Eduardo Galaretto a favor; Carolina Losada a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Provincias Unidas, en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -1658,9 +1880,9 @@
     "https://www.ambito.com/a-un-ano-su-lanzamiento-que-queda-provincias-unidas-el-frente-los-gobernadores-que-desafio-javier-milei-n6305005/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-12-01",
-    "hecho": "Pullaro fijó por decreto PASO provinciales el 18/04/2027 y generales el 13/06/2027 (La Capital y Noticias NQN).",
-    "fuente": "https://www.lacapital.com.ar/c10295203"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Marcelo Lewandowski en contra; Eduardo Galaretto a favor; Carolina Losada a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "SANTIAGO DEL ESTERO": {
@@ -1701,6 +1923,21 @@
       "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
       "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
      ]
+    },
+    {
+     "fecha": "2026-12-04",
+     "hecho": "Elías Suárez firmó con Santilli y Caputo una adenda para una autovía en la RN 9, financiada en partes iguales por la Nación y la provincia.",
+     "fuentes": [
+      "https://cholilaonline.ar/2026/12/presupuesto-2027-diego-santilli-acuerdos-suarez-ziliotto-votos-senado.html"
+     ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Gerardo Zamora en contra; Elia Moreno en contra; José Neder en contra.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Frente Cívico por Santiago (lista provincial, con el peronismo), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -1709,9 +1946,9 @@
     "https://www.lanacion.com.ar/politica/quien-gano-las-elecciones-para-gobernador-en-santiago-del-estero-nid26102025/"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: ninguno a favor; en contra Zamora, Elia Moreno, Neder.",
-    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Gerardo Zamora en contra; Elia Moreno en contra; José Neder en contra.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   },
   "TIERRA DEL FUEGO": {
@@ -1775,6 +2012,14 @@
       "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775",
       "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
      ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Cándida López en contra; Agustín Coto a favor; María Monte De Oca a favor.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Defendamos Tierra del Fuego (lista provincial propia), en competencia con La Libertad Avanza, que ganó la provincia.",
@@ -1783,9 +2028,9 @@
     "https://www.elancasti.com.ar/edicion-impresa/quintela-pidio-la-renuncia-todos-n598387"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "En la votación del Senado que dio media sanción a la suspensión de las PASO 2027 (43-29), sus senadores votaron así: a favor Coto, Monte de Oca; en contra Cándida López.",
-    "fuente": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Cándida López en contra; Agustín Coto a favor; María Monte De Oca a favor.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    },
    "categoria_anterior": {
     "categoria": "opositora",
@@ -1864,6 +2109,22 @@
       "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/",
       "https://www.politicargentina.com/notas/202611/77345-paso-los-gobernadores-que-ayudaron-a-milei-a-lograr-la-media-sancion.html"
      ]
+    },
+    {
+     "fecha": "2026-12-16",
+     "hecho": "Los dos diputados de Independencia, el bloque de Jaldo, votaron a favor de la reforma electoral que suspende las PASO.",
+     "fuentes": [
+      "https://www.minutouno.com/politica/uno-uno-como-voto-cada-diputado-la-reforma-electoral-que-elimina-las-paso-n6356687",
+      "https://www.c5n.com/politica/el-gobierno-convirtio-ley-la-reforma-electoral-no-habra-paso-2027-n257263"
+     ]
+    },
+    {
+     "fecha": "2026-12-17",
+     "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Sandra Mendoza a favor; Beatriz Avila a favor; Juan Manzur en contra.",
+     "fuentes": [
+      "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+      "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+     ]
     }
    ],
    "alianza_2025": "Frente Tucumán Primero (PJ), en competencia con La Libertad Avanza; ganó la provincia.",
@@ -1872,9 +2133,9 @@
     "https://eleconomista.com.ar/politica/milei-aterriza-tucuman-modo-campana-jaldo-como-aliado-circunstancial-n93463/amp"
    ],
    "ultima_novedad": {
-    "fecha": "2026-11-26",
-    "hecho": "Los diputados de Jaldo dieron quórum para el Presupuesto 2027 (La Posta Diario) y, según El Cronista, votaron el texto opositor de $11 billones para universidades. La senadora Beatriz Ávila votó contra la suspensión de las PASO.",
-    "fuente": "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/"
+    "fecha": "2026-12-17",
+    "hecho": "Presupuesto 2027 en el Senado (aprobado 44-27-1 con cambios; vuelve a Diputados). Votos de los senadores de la provincia: Sandra Mendoza a favor; Beatriz Avila a favor; Juan Manzur en contra.",
+    "fuente": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    }
   }
  }

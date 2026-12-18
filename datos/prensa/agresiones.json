@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-18",
   "fuente": "FOPEA, Monitoreo de Libertad de Expresión (informes anuales). ADEPA no publica conteos en las notas consultadas.",
   "granularidad": "anual",
   "mensual_disponible": false,
@@ -182,6 +182,13 @@
     "fuentes": [
      "https://perfil.com/politica/fopea-adepa-y-la-academia-nacional-de-periodismo-repudiaron-el-video-de-milei-contra-periodistas-a0MTI1x5z6LL",
      "https://hoydia.com.ar/?p=427475"
+    ]
+   },
+   {
+    "fecha": "2026-12-11",
+    "hecho": "FOPEA repudió la agresión a Juan Cataneo y Ulises Romano, de TiempoSur, en la costanera de Río Gallegos: Cataneo fue derribado y sujetado y quedó con hematomas; a Romano lo amenazaron y dañaron el vehículo del medio. Una sola fuente (Ahora Calafate, 16/12).",
+    "fuentes": [
+     "https://ahoracalafate.com.ar/contenido/68512/fopea-repudio-la-agresion-a-dos-periodistas-de-tiemposur-en-rio-gallegos"
     ]
    }
   ],

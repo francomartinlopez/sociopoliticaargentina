@@ -145,3 +145,14 @@ Actualizado: 2026-11-20. Cubre `encuestas.json`. Cada encuesta lleva al lado su 
 - Segunda fuente para Delfos y Pulso Research de noviembre. Sin olas de diciembre con aprobación y ficha.
 - Sin olas recientes halladas: Poliarquía, Synopsis, Trespuntozero, Isasi/Burdman, Giacobbe, Circuitos, Reale Dalla Torre, D'Alessio, Equipo Mide y ESPOP de diciembre.
 - Confianza en instituciones: sin mediciones nuevas.
+
+## Corte del 18/12/2026
+- **Zuban Córdoba dic-2026 (`zuban-2026-12`, entra al promedio):** campo 1 al 5/12, 2.000 casos online, ±2,19; aprueba 35,1 % y desaprueba 63,8 % (iProfesional 10/12, Primera Edición 09/12, Conclusión y Excélsior 10/12). Corrige lo anotado en el corte anterior: la ola sí informa aprobación.
+- **Proyección dic-2026 (`proyeccion-2026-12`, entra al promedio):** campo 1 al 9/12, 1.210 casos CAWI, ±2,82; gestión buena/muy buena 37,4 y mala/muy mala 57,2 (Perfil y Letra P, 16/12).
+- **Diciembre (parcial):** 2 encuestas, 36,2 / 60,5, con alerta por tener menos de tres encuestadoras.
+- **Fuera del promedio:** Equipo Mide dic-2026 (campo 2 al 11/12, 2.143 casos; aprobación 34 %, sin desaprobación publicada); Giacobbe dic-2026 (imagen, 33,5/56,5); CB Global Data (imagen, 40,7/55,2, una sola fuente: MDZ).
+- **No cargadas:** QSocial (3-4/12, solo evaluación de la lucha contra la pobreza); Opina Argentina (sin ficha); M&F (la ola de noviembre, ya cargada).
+- **Índice UTDT de diciembre:** no publicado al 18/12.
+
+### Pendientes
+- Desaprobación de Equipo Mide de diciembre; olas de diciembre de Poliarquía, Synopsis, AtlasIntel, Analogías, D'Alessio, M&F y ESPOP. La búsqueda quedó incompleta por el cupo de búsquedas web del turno.

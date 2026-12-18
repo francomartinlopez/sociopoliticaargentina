@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Votaciones clave en el Congreso desde el 10/12/2023",
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-18",
   "convenciones": {
    "afirmativos/negativos/abstenciones/ausentes": "Tal como los publican las fuentes; null = no publicado o no encontrado.",
    "DNU": "En los ítems con dnu=true los números siguen el sentido de la validez del decreto: afirmativos = a favor del decreto, negativos = por el rechazo. Muchas fuentes los informan al revés, como votos por el rechazo; cada caso lo aclara en 'nota'.",
@@ -814,7 +814,7 @@
    "id": "ley-discapacidad-2026",
    "nombre": "Ley de Fortalecimiento, Sostenibilidad y Eficiencia Permanente del Sistema de Discapacidad",
    "impulsor": "gobierno",
-   "estado": "Sancionada (19/11/2026). Convierte en régimen permanente buena parte de la emergencia en discapacidad de 2025. Al 30/11/2026 no figuraba promulgada en el Boletín Oficial (Base Infoleg act. 02/12/2026); la promulgación de diciembre queda pendiente.",
+   "estado": "Sancionada (19/11/2026). Convierte en régimen permanente buena parte de la emergencia en discapacidad de 2025. Promulgada de hecho el 15/12/2026 como Ley 27.829, según Microjuris (16/12/2026). Una sola fuente; no se verificó en el Boletín Oficial.",
    "votaciones": [
     {
      "camara": "Diputados",
@@ -895,13 +895,19 @@
      ]
     }
    ],
-   "nota": "Dictamen oficialista impulsado por LLA en Diputados (Parlamentario, 22/10/2026); en el Senado, el miembro informante fue Monteverde (LLA) y Bullrich (jefa del bloque LLA) lo presentó como «un acuerdo social y un acuerdo político» (El Litoral). Reemplaza la prórroga de la emergencia en discapacidad, que Milei había vetado en 2025 y el Congreso impuso por insistencia (ver «Emergencia en discapacidad»)."
+   "nota": "Dictamen oficialista impulsado por LLA en Diputados (Parlamentario, 22/10/2026); en el Senado, el miembro informante fue Monteverde (LLA) y Bullrich (jefa del bloque LLA) lo presentó como «un acuerdo social y un acuerdo político» (El Litoral). Reemplaza la prórroga de la emergencia en discapacidad, que Milei había vetado en 2025 y el Congreso impuso por insistencia (ver «Emergencia en discapacidad»).",
+   "fuentes_estado": [
+    {
+     "medio": "Microjuris – Al Día Argentina (16/12/2026)",
+     "url": "https://aldiaargentina.microjuris.com/2026/12/16/legislacion-publican-la-ley-27-829-que-fortalece-de-forma-permanente-las-prestaciones-por-discapacidad-y-modifica-el-regimen-de-pensiones-no-contributivas/amp/"
+    }
+   ]
   },
   {
    "id": "presupuesto-2027",
    "nombre": "Presupuesto 2027",
    "impulsor": "gobierno",
-   "estado": "Media sanción en Diputados (sesión del 26/11/2026, votación en general en la madrugada del 27/11): 137-111-3. El oficialismo perdió el capítulo de universidades: se rechazó su texto ($7,35 billones) y se aprobó el de la oposición ($11 billones); también cayó el capítulo de INTA, INTI, SENASA y CONICET. En el Senado, la Comisión de Presupuesto pasó a cuarto intermedio el 03/12 sin dictamen y firmó dictamen el 10/12 con 10 firmas (disidencias de Espínola, Vischi y Fama), tras un preacuerdo del gobierno con las universidades por $9,3 billones (unos $9,7 billones con la prórroga de aportes patronales según el CIN). Sesión prevista para el 17/12; si el Senado cambia el texto, vuelve a Diputados (iProfesional).",
+   "estado": "Aprobado con cambios en el Senado (17/12/2026): 44-27-1 en general (abstención de Vigo). Vuelve a Diputados, que lo trataría el martes 22/12. Media sanción de Diputados del 26-27/11/2026: 137-111-3. El Senado fijó $9,3 billones para universidades ($7,4 billones del Ejecutivo más $1,9 billones de la jurisdicción 91; Diputados había votado $11 billones), prorrogó la reducción de aportes patronales y fijó el tope de gastos de ARCA en el 1,9 % de la recaudación (A24, La Gaceta).",
    "votaciones": [
     {
      "camara": "Diputados",
@@ -928,6 +934,45 @@
       }
      ],
      "nota": "La sesión empezó el jueves 26/11 (quórum a las 12:20 según La Nación, con 129 presentes según Infobae) y la votación en general fue en la madrugada del viernes 27/11. Ninguna fuente publica los ausentes (serían 6 por diferencia sobre 257, sin confirmar). En particular: el capítulo II del dictamen oficial (universidades, $7,35 billones) se rechazó 121-130 (elDiarioAR, Diagonales, Letra P); el texto alternativo ($11 billones) se aprobó 138-109-4 (elDiarioAR, Perfil y Tiempo Argentino; 138-109 sin abstenciones en Infobae, Diagonales, Forbes, El Ancasti y Ámbito); solo La Nación informa que dos diputados rectificaron y quedó 136-111. En el total en general también hay diferencias: 137-111-3 (Infobae, Perfil, Forbes, El Ancasti, Tiempo Argentino), 136-111-3 (Letra P) y 136-112-3 (Parlamentario, 01/12). En contra votaron UxP, la izquierda, los 3 diputados de Jalil y 3 cordobeses de Llaryora; se abstuvieron Gutiérrez, Schiaretti y Torres (solo Letra P). La lista nominal de La Nación abrió sin la tabla."
+    },
+    {
+     "camara": "Senado",
+     "fecha": "2026-12-17",
+     "etapa": "Revisión (con cambios)",
+     "tipo": "en general",
+     "afirmativos": 44,
+     "negativos": 27,
+     "abstenciones": 1,
+     "ausentes": 0,
+     "resultado": "Aprobado en general con modificaciones; vuelve a Diputados",
+     "fuentes": [
+      {
+       "medio": "Noticias Argentinas (18/12/2026, lista nominal)",
+       "url": "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
+      },
+      {
+       "medio": "Minutouno (17/12/2026, lista nominal)",
+       "url": "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229"
+      },
+      {
+       "medio": "El Día (18/12/2026)",
+       "url": "https://www.eldia.com/politica-y-economia/presupuesto-2027-de-nacion-uno-por-uno-como-voto-cada-legislador-politica-y-economia_1797592794"
+      },
+      {
+       "medio": "Página/12 (18/12/2026)",
+       "url": "https://www.pagina12.com.ar/2026/12/18/presupuesto-2027-uno-por-uno-asi-votaron-los-senadores-a-favor-y-en-contra/"
+      },
+      {
+       "medio": "A24 (17/12/2026)",
+       "url": "https://www.a24.com/politica/el-senado-aprobo-el-presupuesto-2027-que-debera-volver-diputados-los-cambios-n1627079"
+      },
+      {
+       "medio": "La Gaceta (18/12/2026)",
+       "url": "https://www.lagaceta.com.ar/nota/1167511/politica/senado-aprobo-cambios-presupuesto-2027-proyecto-volvera-diputados.html"
+      }
+     ],
+     "nota": "Sesión del 17/12 que siguió hasta la madrugada del 18/12. Las listas nominales de Noticias Argentinas (reproducida por El Día) y Minutouno coinciden nombre por nombre: 44+27+1 = 72, sin ausentes. A favor: LLA 21, UCR 10, PRO 3, Convicción Federal 3 y 7 de bloques provinciales; en contra, 22 peronistas, Frente Cívico por Santiago (2), Moveré Santa Cruz (2) y Salino. En particular se aprobaron todos los títulos sin cambios de la oposición (Infobae, C5N).",
+     "discrepancias": "La Nación (en vivo, 17-18/12) informa 44-25-1; Infobae informa 44-27 sin dato de abstenciones. Se usa 44-27-1, que coincide con las dos listas nominales."
     }
    ],
    "fuentes_estado": [
@@ -991,6 +1036,16 @@
       111,
       3
      ]
+    },
+    {
+     "camara": "Senado",
+     "fecha": "2026-12-17",
+     "etapa": "Revisión (con cambios)",
+     "v": [
+      44,
+      27,
+      1
+     ]
     }
    ]
   },
@@ -998,7 +1053,7 @@
    "id": "eliminacion-paso-2027",
    "nombre": "Eliminación/suspensión de las PASO 2027 (reforma electoral)",
    "impulsor": "gobierno",
-   "estado": "Media sanción en el Senado (26/11/2026): 43-29-0, con 72 presentes (hacían falta 37). Suspende las PASO solo para 2027, incorpora Ficha Limpia (condena por delito doloso confirmada en segunda instancia), deroga la veda, deja el debate presidencial obligatorio solo para el balotaje, baja la publicidad audiovisual gratuita y elige el Parlasur en forma indirecta; las provincias tienen 90 días para adherir a la simultaneidad. Quedaron afuera las colectoras. Pasa a Diputados: está en el temario de extraordinarias (Decreto 1433/2026). El plenario de Asuntos Constitucionales y Justicia firmó dictamen con 39 firmas (el peronismo firmó uno de rechazo con 24; Letra P, 02/12) y LLA pidió una sesión especial para el miércoles 16/12 a las 12 (El Ancasti, 09/12).",
+   "estado": "Sancionada (16/12/2026): Diputados la aprobó en general 139-113-1 (abstención de Outes, Salta) y el capítulo de las PASO salió 133-118; ya tenía media sanción del Senado (26/11/2026, 43-29-0). Suspende las PASO solo para 2027, incorpora Ficha Limpia (condena confirmada en segunda instancia) y deroga la veda. Al 18/12/2026 no se encontró la promulgación ni el número de ley.",
    "votaciones": [
     {
      "camara": "Senado",
@@ -1033,6 +1088,36 @@
       }
      ],
      "nota": "A favor: LLA (21), UCR (10), PRO (3), Provincias Unidas (Espínola y Vigo), Movimiento por Misiones (2), Moveré (Carambia y Gadano), Corroza, Terenzi y Royón. En contra: el interbloque justicialista (22), Convicción Federal (3), Frente Cívico por Santiago (2), Ávila y Salino. El art. 13 (Parlasur) salió 70-2. Lista nominal de El Día, Ámbito y Elonce, que coinciden. Sin acta oficial al 27/11."
+    },
+    {
+     "camara": "Diputados",
+     "fecha": "2026-12-16",
+     "etapa": "Sanción",
+     "tipo": "en general",
+     "afirmativos": 139,
+     "negativos": 113,
+     "abstenciones": 1,
+     "ausentes": null,
+     "resultado": "Aprobada en general: sanción definitiva",
+     "fuentes": [
+      {
+       "medio": "El Ancasti (16/12/2026)",
+       "url": "https://www.elancasti.com.ar/politica-y-economia/diputados-aprobo-la-suspension-las-paso-2027-n628117"
+      },
+      {
+       "medio": "Forbes Argentina (16/12/2026)",
+       "url": "https://www.forbesargentina.com/today/diputados-aprobo-suspension-paso-2027-cambia-cara-elecciones-presidenciales-n104739"
+      },
+      {
+       "medio": "C5N (16/12/2026)",
+       "url": "https://www.c5n.com/politica/el-gobierno-convirtio-ley-la-reforma-electoral-no-habra-paso-2027-n257263"
+      },
+      {
+       "medio": "Minutouno (16/12/2026)",
+       "url": "https://www.minutouno.com/politica/uno-uno-como-voto-cada-diputado-la-reforma-electoral-que-elimina-las-paso-n6356687"
+      }
+     ],
+     "nota": "Sesión especial que empezó el 16/12 al mediodía y terminó el 17/12 de madrugada. En particular, el capítulo de las PASO: 133-118 (El Ancasti; C5N: seis afirmativos menos que en general) o 133-118-1 (Minutouno). Por bloque según Minutouno: LLA 94, PRO 12 y UCR 6 a favor; Provincias Unidas 11 a favor, 6 en contra y 1 ausente; UxP 92, FIT 4 y CC 2 en contra; ausentes Ávila, Banfi, Gerardo González y Noguera. En el capítulo PASO votaron en contra Misiones, el MID y Álvaro González (PRO); Agustín Tita (UxP) votó en contra en general y a favor de suspender las PASO (C5N). En la misma sesión se rechazó tratar sobre tablas una comisión investigadora del PAMI (no alcanzó los 2/3)."
     }
    ],
    "fuentes_estado": [
@@ -1099,6 +1184,16 @@
       43,
       29,
       0
+     ]
+    },
+    {
+     "camara": "Diputados",
+     "fecha": "2026-12-16",
+     "etapa": "Sanción",
+     "v": [
+      139,
+      113,
+      1
      ]
     }
    ]
@@ -2225,7 +2320,7 @@
    "nombre": "Pliegos de jueces, fiscales y defensores (2026)",
    "impulsor": "pliego",
    "solo_senado": true,
-   "estado": "Hubo tres sesiones de acuerdos con 74, 29 y 67 pliegos. Según La Gaceta, al 27/08/2026 el Senado llevaba aprobados 177 pliegos judiciales en esta gestión. No hubo sesiones de pliegos en septiembre ni octubre de 2026. El 26/11/2026 el Senado aprobó otra tanda por 67-0-0 (más de 50 pliegos, sin total oficial).",
+   "estado": "Hubo tres sesiones de acuerdos con 74, 29 y 67 pliegos. Según La Gaceta, al 27/08/2026 el Senado llevaba aprobados 177 pliegos judiciales en esta gestión. No hubo sesiones de pliegos en septiembre ni octubre de 2026. El 26/11/2026 el Senado aprobó otra tanda por 67-0-0 (más de 50 pliegos, sin total oficial). El 17/12/2026 aprobó cuatro pliegos (Gassull, Cascone, Vallejos y Belloqui) por 66-1 (C5N y A24, 17/12).",
    "votaciones": [
     {
      "camara": "Senado",
@@ -2327,6 +2422,28 @@
       }
      ],
      "nota": "Ninguna fuente da el total de pliegos: los listados de Parlamentario y de Quórum no coinciden (conteos propios de nombres: unos 53 judiciales, 18 del Ministerio Público y 60 diplomáticos en Parlamentario; 71 entre jueces, conjueces, fiscales y defensores en Quórum). Incluye a Leonardo Toia (Contencioso Administrativo Federal 7, secretario de Rosatti) y a cinco jueces federales de garantías de Santa Fe. El pliego de Rafecas para Casación queda para 2027."
+    },
+    {
+     "camara": "Senado",
+     "fecha": "2026-12-17",
+     "etapa": "4 pliegos aprobados",
+     "tipo": "pliego",
+     "afirmativos": 66,
+     "negativos": 1,
+     "abstenciones": null,
+     "ausentes": null,
+     "resultado": "4 aprobados (Gassull, Cascone, Vallejos y Belloqui)",
+     "fuentes": [
+      {
+       "medio": "C5N (17/12/2026)",
+       "url": "https://www.c5n.com/politica/senado-debate-presupuesto-2027-17-diciembre-2026"
+      },
+      {
+       "medio": "A24 (17/12/2026)",
+       "url": "https://www.a24.com/politica/el-senado-aprobo-el-presupuesto-2027-que-debera-volver-diputados-los-cambios-n1627079"
+      }
+     ],
+     "nota": "Las dos notas tienen redacción parecida y podrían venir de la misma fuente. Sin abstenciones informadas."
     }
    ],
    "resumen_index": []

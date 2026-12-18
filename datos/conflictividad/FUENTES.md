@@ -1,6 +1,6 @@
 # Fuentes y faltantes · datos/conflictividad
 
-Actualizado: 2026-12-11 (corte semanal). Período: 11/12/2025 a 11/12/2026.
+Actualizado: 2026-12-18 (corte semanal). Período: 18/12/2025 a 18/12/2026.
 
 ## Archivos
 - `ev.jsonl`: un hecho verificado por línea. Es el archivo que se edita.
@@ -172,3 +172,23 @@ Segunda tanda (búsqueda provincia por provincia):
   - Páginas que no abrieron: MisionesOnline (tres notas), InfoGremiales y Mundo Gremial (portadas), Diario Jornada (UOCRA y petroleros de Chubut), Página/12 (Pampa Energía), Prensa Latina.
   - Siguen como en cortes anteriores: paro de las dos CTA de «fines de octubre», paro del SUTEF por Nancy Godoy (30/10), paro de SUTECO del 29/10, Docentes Autoconvocados de Formosa, marcha de Chilecito contra la minería (15/04) y marcha universitaria de San Luis.
 - **Cobertura:** La Rioja y Santiago del Estero siguen con 5 hechos; La Pampa, San Juan, San Luis, Río Negro, Formosa y Entre Ríos tienen 6; Tucumán sube a 10. CABA tiene 56 de 249 (22 %).
+
+## Corte del 18/12/2026
+- **Período móvil:** `python3 build_hechos.py 2026-12-18` (también es el default). Salen del mapa los hechos del 11 al 17/12/2025, que quedan en `ev.jsonl`. Ciudades nuevas: Río Tercero y Balsa Las Perlas (coordenadas aproximadas del centro urbano), proyectadas con el polinomio.
+- **12 hechos nuevos (258 en el período).** Ningún muerto ni herido informado.
+  - **Por rubro:** 6 del sector público, 4 sin rubro, 1 multisectorial y 1 de industria. En el período quedan: público 137, sin rubro 56, multisectorial 21, industria 16, comercio y servicios 10, minería 9, construcción 5, agro 3, energía 1.
+  - **Semana del 12 al 18/12:** marcha de jubilados del Congreso al PAMI (16/12; lavaca, FARCO e Indymedia, medios alternativos); olla popular de estatales en Plaza Belgrano, Jujuy (16/12, Todo Jujuy y El Monterizo); marcha de la Multisectorial jujeña con UATRE (17/12, fecha deducida de la convocatoria; NA y El Argentino); huelga en Petroquímica Río Tercero (16/12, La Izquierda Diario y El Destape).
+  - **Sector privado (búsqueda a propósito):** solo se cargó Petroquímica Río Tercero. La búsqueda quedó incompleta (ver pendientes).
+  - **Provincias con pocos hechos y semanas anteriores:** AJUFSA en Formosa (10/12); marcha de ATE y AMP por el Riojanazo y acampe de ex Potenciar Trabajo en La Rioja (10/12); protesta frente al local del diputado Visconti en La Rioja (03/12); SOYEM en el Concejo de Bariloche (01/12); vecinos de Balsa Las Perlas por agua (03/12); ATE frente a SerBa en San Luis (05/11); marcha del Garrahan a Plaza de Mayo (10/12, figuraba como convocatoria).
+- **Fuentes de parte o con advertencia:** varias crónicas tienen una sola fuente (La Rioja, Bariloche, San Luis, Garrahan); ATE nacional es parte; La Izquierda Diario, FARCO, lavaca e Indymedia son medios militantes o alternativos. Varias fechas son la de publicación o deducidas de la convocatoria: está en cada nota.
+- **Revisados y no cargados:**
+  - **CGT:** no hubo movilización el 18/12/2026 (la marcha a Plaza de Mayo del 18/12 fue en 2025). La CGT convocó un cese de 4 horas para el lunes 21/12, de 10 a 14, con asambleas y sin movilización (Diario Panorama, 03/12; iProfesional, 15/12); ATE convocó un paro nacional de 24 horas ese día (El Ancasti, 15/12).
+  - **ATE-ANAC en aeropuertos:** el paro se postergó (al 17/12 según Bloomberg Línea, sin crónica de vuelos afectados); según Infobae (18/12) el cronograma empieza el 22/12 y afectaría 101 vuelos en 9 aeropuertos.
+  - **Sesiones del Congreso del 16 y 17/12:** las crónicas leídas no mencionan protestas afuera.
+  - Fuga de 12 adolescentes de un instituto de Malvinas Argentinas (15/12): el gobierno bonaerense descartó el motín (Contexto Tucumán, 16/12).
+  - Solo convocatorias o sin crónica: AJUFSA 14 y 17/12, ATSA Jujuy 14/12, ATE Jujuy 02/12, ADIUNJU (diciembre, sin fechas), enfermeros de Entre Ríos 09/12, jubilados del IPS de Misiones 01/12, marcha por Ilda Goyochea en La Rioja (sin fecha).
+  - Sector privado sin protesta fechada en la semana: Coca-Cola Tucumán (la audiencia del 15/12 terminó sin acuerdo; movilización convocada para el 19/12), Santista, Cerealera 3 Arroyos, Gráfica Sudeste, Cerámica Fanelli (La Plata, despidos sin protesta fechada), Chimagro.
+- **Pendientes:**
+  - **Búsqueda incompleta por el cupo de búsquedas web del turno:** no se cubrieron UOCRA y obras, minería, agro, energía y petroleros, UTA, camioneros, bancarios, puertos, aeronáuticos privados, frigoríficos, aceiteros, SMATA y AOT; tampoco los barridos de La Pampa, Entre Ríos, San Luis y Misiones de diciembre, paros universitarios y motines de la semana. Repetir la búsqueda en el próximo corte.
+  - Próximos cortes: CGT y ATE del 21/12, ATE-ANAC del 22 al 31/12, actos por los 25 años del 19 y 20/12/2001, banderazo de las CTA del 22/12, audiencias del 21/12 (Multisectorial de Jujuy, SOYEM), Coca-Cola Tucumán 19/12, acampe ex Potenciar en La Rioja, fecha y participantes de la movilización de Petroquímica Río Tercero.
+- **Cobertura:** Santiago del Estero sigue con 5 hechos; La Pampa, San Juan y Entre Ríos tienen 6; La Rioja sube a 8. CABA tiene 56 de 258 (22 %).

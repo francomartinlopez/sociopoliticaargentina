@@ -172,3 +172,16 @@ Búsqueda del 05 al 11/12/2026 (más lo que faltaba del 02 al 04/12).
 ### Pendientes
 - $LIBRA: decisión sobre la reapertura. ANDIS: decisión de Lijo sobre el pedido de Spagnuolo. Espert: Cámara de San Martín. Adorni: incompetencia.
 - Promulgación de la ley de discapacidad; fallo de la Sala III sobre la Ley 27.795.
+
+## Corte del 18/12/2026
+Búsqueda del 12 al 18/12/2026.
+- **$LIBRA (imputación; sobreseimiento no firme):** el 11/12 la Sala II de Casación (Yacobucci y Hornos; Slokar en disidencia) declaró inadmisibles los recursos de los damnificados que buscaban ser querellantes ([Palabras del Derecho, 12/12](https://www.palabrasdelderecho.com.ar/articulo/7161/Casacion-declaro-inadmisibles-los-planteos-de-las-victimas-que-pretendian-ser-querellantes-en-la-causa-$LIBRA); [Tiempo Argentino, 11/12](https://tiempoar.com.ar/ta_article/casacion-confirmo-apartamiento-de-los-querellantes-y-dejo-la-causa-libra-al-borde-del-cierre)). Los damnificados evalúan ir a la Corte.
+- **ANDIS (procesamiento):** Lijo rechazó nulidades y el sobreseimiento de Spagnuolo (11/12); Casación rechazó las quejas de Spagnuolo y otros 9 (16/12); la defensa apeló a la Cámara (18/12). Una sola fuente ([Infobae, 18/12](https://www.infobae.com/judiciales/2026/12/18/causa-andis-spagnuolo-apelo-el-fallo-de-lijo-y-busca-invalidar-las-pruebas-que-sustentaron-su-procesamiento/)).
+- **Denuncias nuevas o cerradas (en `denuncias_sin_avance_relevado`):** PAMI Santa Cruz (denuncias de Pagano y de Rechanik, unificadas por Martínez de Giorgi el 18/12; etapa denuncia, sin imputaciones; Infobae); denuncia de Garín por las políticas de discapacidad, archivo firme (Sala IV de Casación, 11/12; Infobae).
+- **Adorni, Espert, Reidel, Banco Nación, Francisco Adorni, Harbour y oro del BCRA:** sin novedades halladas.
+- **Incumplimientos:** la nueva ley de discapacidad quedó promulgada de hecho el 15/12 como Ley 27.829 (Microjuris, 16/12; una sola fuente). No se halló el fallo de la Sala III sobre la Ley 27.795.
+- **Designaciones y transparencia:** sin novedades halladas (solo `meta.actualizado`).
+
+### Pendientes
+- $LIBRA: reapertura pedida por la PIA y eventual recurso ante la Corte. ANDIS: Cámara Federal; segunda fuente. Espert: Cámara de San Martín. Adorni: incompetencia.
+- Ley 27.829 en el Boletín Oficial; fallo de la Sala III sobre la Ley 27.795.

@@ -180,3 +180,22 @@ La Capital, Los Andes, El Economista, Ámbito, Chequeado, Noticias NQN, Diario d
 - Promulgación y número de las leyes de discapacidad y ludopatía.
 - Decretos firmados el 28-30/11 y en diciembre (próxima versión de Infoleg, esperada a comienzos de enero).
 - Lista nominal y ausentes del Presupuesto en Diputados; acta oficial del Senado del 26/11; listas nominales de Propiedad Privada (19/11) y Salud Mental (29/10).
+
+## Corte del 18/12/2026
+- **Diputados, sesión especial del 16/12 (terminó el 17/12 a las 3:38):**
+  - **Reforma electoral / suspensión de las PASO 2027: sancionada.** 139-113-1 en general (abstención de Outes); capítulo PASO 133-118 (El Ancasti) o 133-118-1 (Minutouno). Coinciden El Ancasti, Forbes, C5N y Minutouno. Se agregó la votación a `eliminacion-paso-2027`.
+  - **Ley Malvinas:** media sanción, 138-110-0 (Infobae y La Noticia 1); pasa al Senado. No se agregó como ítem nuevo.
+  - **Biocombustibles:** sancionada, 145-69-23 (Infobae y La Noticia 1; Corta confirma la sanción). No se agregó como ítem nuevo.
+  - Cabotaje y marina mercante: no figura tratado en las crónicas leídas.
+- **Senado, sesión del 17/12 (siguió hasta el 18/12):**
+  - **Presupuesto 2027:** aprobado con cambios, 44-27-1 (listas nominales de Noticias Argentinas/El Día y Minutouno; La Nación da 44-25-1). Vuelve a Diputados (sesión prevista el 22/12). Se agregó la votación a `presupuesto-2027`.
+  - **Súper RIGI** 42-28-0 (vuelve a Diputados) y **Ley Hojarasca** sancionada 40-27-1 (Infobae y La Nación); no se agregaron como ítems nuevos. Cinco tratados aprobados sin cifras.
+  - **Pliegos:** 4 aprobados por 66-1 (C5N y A24). Se agregaron a `pliegos-jueces-2026`.
+- **Ley de discapacidad:** promulgada de hecho el 15/12 como Ley 27.829 según Microjuris (16/12); una sola fuente, sin verificar en el BO. **Ley de ludopatía:** Conclusión (12/12) la identifica como Ley 27.834, sin decreto ni fecha de promulgación; no se cargó.
+- **DNU firmados:** la Base Infoleg no tuvo versión nueva (sigue la del 02/12/2026; API de datos.jus.gob.ar consultada el 18/12). La Bicameral de Trámite Legislativo postergó el 15/12 el dictamen sobre el DNU 867/2026 y otros (Parlamentario). No se pudo armar la lista de DNU del 01 al 18/12.
+- **Vetos e insistencias:** no se encontró ninguno. El Presupuesto 2027 todavía no es ley.
+
+### Pendientes
+- Promulgación y número de la ley de suspensión de las PASO, de biocombustibles y de Hojarasca; promulgación de la Ley 27.834.
+- DNU de diciembre (próxima versión de Infoleg, esperada a comienzos de enero).
+- Votación de Diputados del 22/12 sobre el Presupuesto; listas nominales pendientes de corte anteriores (el cupo de búsquedas web del turno se agotó).

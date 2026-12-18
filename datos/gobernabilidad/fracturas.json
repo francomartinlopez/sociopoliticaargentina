@@ -1,7 +1,7 @@
 {
  "meta": {
   "titulo": "Gobernabilidad: fracturas y tensiones en la coalición de gobierno",
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-18",
   "periodo": "desde el 10/12/2023",
   "aviso": "Los hechos llevan fuente. 'estado', 'gravedad_sugerida' y 'estado_sugerido' son lectura propia y se indican como tal.",
   "criterio_gravedad": {
@@ -616,7 +616,7 @@
    ],
    "tipo": "gobernadores",
    "que_paso": "Se cayó por falta de quórum la sesión especial de Diputados convocada por el oficialismo para tratar la ley Malvinas y la reforma de la Carta Orgánica del Banco Central: hubo 126 presentes y hacían falta 129. Los diputados de Provincias Unidas que responden a Llaryora y Pullaro entraron al recinto pero no se sentaron; tampoco dieron quórum el MID y, según Perfil, los diputados catamarqueños de Jalil. Provincias Unidas lo atribuyó a la disputa por la cuarta banca de Diputados en el Consejo de la Magistratura (reclama el lugar para Juan Brügge frente a un acuerdo LLA–PRO), al freno de la ley de biocombustibles y a reclamos no atendidos en el Presupuesto 2027. Scaglia: «No dimos quórum porque también marcamos límites al gobierno cuando tocan intereses de nuestras provincias».",
-   "estado": "abierta (el 26/11 Provincias Unidas, Catamarca, Tucumán y San Juan dieron quórum para el Presupuesto, según La Posta Diario; los reclamos por biocombustibles, cajas previsionales y el Consejo de la Magistratura siguen sin resolverse, y los diputados de Llaryora y Pullaro votaron contra el texto oficial de universidades)",
+   "estado": "cerrada (lectura propia: el 16/12 Diputados dio media sanción a la ley Malvinas, 138-110, y sancionó la de biocombustibles, 145-69-23, uno de los reclamos de Llaryora y Pullaro; el del Consejo de la Magistratura no se resolvió)",
    "gravedad_sugerida": 2,
    "criterio": "Bloques de gobernadores que suelen acompañar dejan sin quórum una sesión pedida por el oficialismo, con impacto legislativo concreto, sin ruptura formal.",
    "fuentes": [
@@ -625,7 +625,8 @@
     "https://perfil.com/politica/la-pelea-por-el-consejo-de-la-magistratura-biocombustibles-y-quejas-de-los-aliados-por-que-se-cayo-la-sesion-de-la-ley-malvinas-aEdaW8m56MUP",
     "https://www.ellitoral.com/politica/provinciasunidas-leydebiocombustibles-giselascaglia-quorum-santafe-biocombustibles_0_HTFjVxey0K.html",
     "https://lapostadiario.com/presupuesto-2027-gobernadores-y-bloque-provincias-unidas-destraban-el-quorum-en-diputados/",
-    "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/"
+    "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/",
+    "https://www.infobae.com/politica/2026/12/16/diputados-en-vivo-ultimas-noticias-sobre-la-suspension-de-las-paso-la-ley-malvinas-y-la-de-biocombustibles/"
    ],
    "nota": "La ausencia de los diputados de Catamarca sale solo de Perfil (18/11). La frase «Que sepan que no tienen el quórum sin nosotros» la atribuye Perfil Córdoba a un dirigente sin nombre y no se usa como cita."
   },
@@ -640,7 +641,7 @@
     "La Libertad Avanza (Martín Menem)"
    ],
    "tipo": "aliados",
-   "que_paso": "En la sesión que dio media sanción al Presupuesto 2027 (137-111-3, en la madrugada del 27/11), el oficialismo perdió dos capítulos con votos de aliados: se rechazó su texto para universidades ($7,35 billones) por 121-130 y se aprobó el texto opositor de $11 billones (138-109-4 según elDiarioAR, Perfil y Tiempo Argentino; 138-109 sin abstenciones en Infobae, Diagonales y Ámbito; 136-111 tras dos rectificaciones solo según La Nación); también cayó el capítulo de INTA, INTI, SENASA y CONICET. Según El Cronista, votaron el texto opositor Argentina Federal, los diputados de Pullaro y Llaryora, Convicción Federal y los bloques de Jaldo, Jalil y Sáenz. A pedido de los aliados se retiró el artículo que eliminaba la actualización de la AUH (Infobae). El gobierno busca restituir la cifra en el Senado y evitar un veto.",
+   "que_paso": "En la sesión que dio media sanción al Presupuesto 2027 (137-111-3, en la madrugada del 27/11), el oficialismo perdió dos capítulos con votos de aliados: se rechazó su texto para universidades ($7,35 billones) por 121-130 y se aprobó el texto opositor de $11 billones (138-109-4 según elDiarioAR, Perfil y Tiempo Argentino; 138-109 sin abstenciones en Infobae, Diagonales y Ámbito; 136-111 tras dos rectificaciones solo según La Nación); también cayó el capítulo de INTA, INTI, SENASA y CONICET. Según El Cronista, votaron el texto opositor Argentina Federal, los diputados de Pullaro y Llaryora, Convicción Federal y los bloques de Jaldo, Jalil y Sáenz. A pedido de los aliados se retiró el artículo que eliminaba la actualización de la AUH (Infobae). El gobierno busca restituir la cifra en el Senado y evitar un veto. El 17/12 el Senado lo aprobó con cambios (44-27-1): universidades en $9,3 billones, prórroga de la reducción de aportes patronales y tope del 1,9 % para ARCA; vuelve a Diputados, que lo trataría el 22/12.",
    "estado": "abierta (en el Senado no hubo dictamen el 03/12 por la disputa de los fondos universitarios; el 10/12 la Comisión de Presupuesto dictaminó con 10 firmas tras un preacuerdo del gobierno con las universidades por $9,3 billones, con disidencias de Espínola y de los radicales Vischi y Fama; la sesión está prevista para el 17/12 y, si cambia el texto, vuelve a Diputados)",
    "gravedad_sugerida": 2,
    "criterio": "Aliados y bloques de gobernadores que dieron quórum votan contra el oficialismo en un capítulo clave de una ley prioritaria, con impacto legislativo concreto, sin ruptura formal.",
@@ -651,9 +652,27 @@
     "https://www.cronista.com/economia-politica/el-gobierno-quiere-evitar-un-veto-y-los-aliados-ya-evaluan-una-alternativa-que-puede-complicar-a-milei/",
     "https://www.parlamentario.com/2026/12/03/por-las-negociaciones-en-torno-a-las-partidas-para-universidades-se-postergo-el-dictamen-del-presupuesto/",
     "https://www.letrap.com.ar/congreso/presupuesto-2027-patricia-bullrich-anuncio-un-acuerdo-las-universidades-respaldo-los-aliados-n5428894",
-    "https://www.iprofesional.com/politica/471729-el-presupuesto-logro-dictamen-con-un-preacuerdo-gobierno-universidades-cuando-se-vota"
+    "https://www.iprofesional.com/politica/471729-el-presupuesto-logro-dictamen-con-un-preacuerdo-gobierno-universidades-cuando-se-vota",
+    "https://www.lagaceta.com.ar/nota/1167511/politica/senado-aprobo-cambios-presupuesto-2027-proyecto-volvera-diputados.html",
+    "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca"
    ],
    "nota": "La lista de quiénes votaron el texto opositor sale de una sola fuente (El Cronista, 27/11). No se encontró la votación nominal: la de La Nación abrió sin la tabla."
+  },
+  {
+   "fecha": "2026-12-16",
+   "actores": [
+    "Gobierno nacional",
+    "Provincias Unidas"
+   ],
+   "tipo": "aliados",
+   "que_paso": "En la sanción de la reforma electoral que suspende las PASO (139-113-1), Provincias Unidas se dividió: 11 diputados a favor (entre ellos Schiaretti y Scaglia) y 6 en contra (entre ellos Lousteau, Juliano y Paulón).",
+   "estado": "cerrada (votación puntual)",
+   "gravedad_sugerida": 1,
+   "criterio": "División de un bloque aliado en una votación que el gobierno ganó.",
+   "fuentes": [
+    "https://www.minutouno.com/politica/uno-uno-como-voto-cada-diputado-la-reforma-electoral-que-elimina-las-paso-n6356687",
+    "https://www.c5n.com/politica/el-gobierno-convirtio-ley-la-reforma-electoral-no-habra-paso-2027-n257263"
+   ]
   }
  ],
  "relaciones": [
@@ -662,12 +681,10 @@
    "estado_sugerido": "ruptura",
    "lectura": "Lectura propia: el Presidente la definió como 'opositora' y la relación no tuvo recomposición desde 2025. En la recepción al papa León XIV (08/11/2026) coincidieron, pero Milei bajó del escenario sin saludarla y al día siguiente ella dijo que no recibió la acreditación para la misa (la Casa Rosada sostiene que la invitación se cursó el 04/11). El 25-26/11 cuestionó en público el viaje de Milei a Paraguay durante la sesión de las PASO.",
    "ultimo_hecho": {
-    "fecha": "2026-11-26",
-    "hecho": "El 25/11 Villarruel escribió en X que no presidiría la sesión del Senado por «el 48 viaje al exterior del presidente»; el 26/11 sostuvo que el viaje de Milei a Paraguay buscó que ella no tuviera que desempatar. Según Crónica, en la Casa Rosada desestimaron el planteo y admitieron falta de confianza en ella. La sesión la presidió Abdala.",
-    "fuente": "https://www.cronica.com.ar/politica/milei-se-reunioo-con-pedro-alliana-en-paraguay-y-victoria-villa/",
+    "fecha": "2026-12-15",
+    "hecho": "Villarruel respondió a un usuario en Instagram: «Yo no decido las políticas gubernamentales… quienes deciden son los 2 hermanos».",
     "fuentes": [
-     "https://www.eldestapeweb.com/politica/villarruel-pidio-apruebe-ley-ludopatia-cruzo-milei-viaje-48-2026112515470",
-     "https://www.cronica.com.ar/politica/milei-se-reunioo-con-pedro-alliana-en-paraguay-y-victoria-villa/"
+     "https://noticias.perfil.com/noticias/politica/victoria-villarruel-en-las-redes-quienes-deciden-son-los-dos-hermanos.phtml"
     ]
    }
   },
@@ -676,9 +693,9 @@
    "estado_sugerido": "tensión",
    "lectura": "Lectura propia: cuatro jefes de Gabinete en 31 meses; la última salida fue por una investigación judicial.",
    "ultimo_hecho": {
-    "fecha": "2026-10-30",
-    "hecho": "Se oficializó (Decreto 1304/2026) la renuncia de Daniel González, secretario de Coordinación de Energía y Minería, anunciada el 22/10; el cargo no se cubre.",
-    "fuente": "https://www.infobae.com/economia/2026/10/30/oficializaron-la-renuncia-de-daniel-gonzalez-como-secretario-de-coordinacion-de-energia-y-mineria/"
+    "fecha": "2026-12-09",
+    "hecho": "Los Decretos 1444 y 1445/2026 aceptaron la renuncia de Alexia Sagemuller en la Vocería y designaron a Emiliano Díaz López en su lugar y a Paula Egües Ferrari en Salud. No se encontraron renuncias de ministros entre el 12 y el 18/12.",
+    "fuente": "https://www.analisisdigital.com.ar/nacionales/2026/12/09/milei-designo-dos-nuevos-funcionarios"
    }
   },
   {
@@ -686,12 +703,10 @@
    "estado_sugerido": "tensión",
    "lectura": "Lectura propia: disputa Karina Milei–Santiago Caputo y fricción con Bullrich, sin rupturas formales de bloque en 2026. En noviembre la tensión con Bullrich se hizo pública (el mensaje de Milei sobre «hundir el barco», 11/11), pero el 17/11 volvió a la mesa política y el 18/11 firmó el dictamen de las PASO. La ley Malvinas, impulsada por Santiago Caputo, quedó sin tratar el 18/11 y Perfil recoge reproches entre diputados libertarios por la caída de la sesión.",
    "ultimo_hecho": {
-    "fecha": "2026-11-27",
-    "hecho": "Tras la mesa política del 24/11 convocada por Karina Milei (Crónica), Bullrich dijo en radio Mitre: «No me puede pedir que me baje de algo que yo nunca me subí» y «Nunca me gustó el verticalismo» (réplica de Examedia de una nota de TN; una sola fuente).",
-    "fuente": "https://examedia.com.ar/portada/post/88316763",
+    "fecha": "2026-12-18",
+    "hecho": "Según Infobae, sigue abierta la disputa entre Karina Milei y Santiago Caputo sobre cómo convivir con los gobernadores, y la intención de los hermanos Milei de reincorporar a Manuel Adorni generó una «fuerte disputa interna». Una sola fuente.",
     "fuentes": [
-     "https://www.cronica.com.ar/politica/la-mesa/",
-     "https://examedia.com.ar/portada/post/88316763"
+     "https://www.infobae.com/politica/2026/12/18/el-plan-de-los-milei-para-2027-de-pintar-el-pais-a-ponerle-apenas-un-poco-de-violeta-a-las-provincias/"
     ]
    },
    "nota": "Las notas de Perfil (16/11) y Diario Panorama (17/11) anticipan la reunión del 17/11 con la presencia de Bullrich confirmada; no se encontró una crónica posterior con lo resuelto."
@@ -701,13 +716,12 @@
    "estado_sugerido": "tensión",
    "lectura": "Lectura propia: vota con el gobierno las leyes clave, pero la relación política se rompió en julio y no hay acuerdo electoral para 2027 (el 02/11 postergó esa definición). En noviembre cerró el acuerdo por el Presupuesto 2027 (firmó el dictamen del 17/11 con disidencias parciales) y el 17/11 cambió de postura y resolvió acompañar la suspensión de las PASO, con la condición de aprobar Ficha Limpia. En Diputados disputa con Provincias Unidas la cuarta banca del Consejo de la Magistratura.",
    "ultimo_hecho": {
-    "fecha": "2026-11-26",
-    "hecho": "Sus senadores (Cristina, Goerling Lara y Huala) votaron la suspensión de las PASO y sus diputados acompañaron el Presupuesto 2027. Según Infobae, el acuerdo incluye regularizar la deuda de coparticipación con CABA (no figura en el texto), prorrogar el régimen autopartista hasta 2032 y más transparencia en las concesiones viales.",
-    "fuente": "https://www.infobae.com/politica/2026/11/26/negociaciones-contrarreloj-el-gobierno-cede-con-los-aliados-para-conseguir-el-quorum-en-ambas-camaras/",
+    "fecha": "2026-12-17",
+    "hecho": "Sus 12 diputados votaron a favor de la reforma electoral que suspende las PASO (16/12; Álvaro González votó contra el capítulo de las PASO) y sus 3 senadores, a favor del Presupuesto 2027 (17/12). Según Infobae (18/12), siguen las tensiones con Jorge Macri por las PASO porteñas.",
     "fuentes": [
-     "https://www.infobae.com/politica/2026/11/26/negociaciones-contrarreloj-el-gobierno-cede-con-los-aliados-para-conseguir-el-quorum-en-ambas-camaras/",
-     "https://www.lanacion.com.ar/politica/diputados-en-medio-de-intensas-negociaciones-el-gobierno-confia-en-obtener-la-media-sancion-del-nid26112026/",
-     "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-senadores-la-suspension-de-las-paso-politica-y-economia_1795736775"
+     "https://www.minutouno.com/politica/uno-uno-como-voto-cada-diputado-la-reforma-electoral-que-elimina-las-paso-n6356687",
+     "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+     "https://www.infobae.com/politica/2026/12/18/el-plan-de-los-milei-para-2027-de-pintar-el-pais-a-ponerle-apenas-un-poco-de-violeta-a-las-provincias/"
     ]
    }
   },
@@ -716,9 +730,9 @@
    "estado_sugerido": "tensión",
    "lectura": "Lectura propia: los gobernadores radicales acompañan 'con matices'; un sector del partido busca candidato propio para 2027. El 17/11 la diputada Verasay firmó sin disidencias el dictamen del Presupuesto 2027, aunque universidades quedó en $7,3 billones (los rectores pedían $11 billones). En el Senado, Vischi y Suárez firmaron el dictamen de suspensión de las PASO tras el retiro de las colectoras; Fama firmó en disidencia parcial y Abad y Kroneberger seguían en contra según la prensa.",
    "ultimo_hecho": {
-    "fecha": "2026-12-10",
-    "hecho": "En el dictamen del Presupuesto 2027 en el Senado, firmado tras un preacuerdo del gobierno con las universidades por $9,3 billones (menos que los $11 billones de Diputados), los radicales Vischi y Fama firmaron en disidencia; la UCR y Andrada (Convicción Federal) piden reponer el artículo sobre el financiamiento de ARCA. El PRO (Andrea Cristina) adhirió sin disidencias (Letra P).",
-    "fuente": "https://www.letrap.com.ar/congreso/presupuesto-2027-patricia-bullrich-anuncio-un-acuerdo-las-universidades-respaldo-los-aliados-n5428894"
+    "fecha": "2026-12-17",
+    "hecho": "Sus 6 diputados votaron a favor de la reforma electoral (16/12) y sus 10 senadores, a favor del Presupuesto 2027 en el Senado (17/12), incluidos Vischi y Fama, que habían firmado el dictamen con disidencias.",
+    "fuente": "https://www.minutouno.com/politica/uno-uno-como-voto-cada-diputado-la-reforma-electoral-que-elimina-las-paso-n6356687"
    }
   },
   {
@@ -726,12 +740,11 @@
    "estado_sugerido": "alineado",
    "lectura": "Lectura propia: negocian el Presupuesto 2027 y la suspensión de las PASO; el apoyo es transaccional (fondos, deudas, obras y regímenes como biocombustibles) y no es parejo. El 17/11 firmaron el dictamen del Presupuesto, con disidencias, los bloques de Catamarca, Tucumán (Independencia) y el MID, y sin disidencias el de San Juan; Provincias Unidas (Llaryora, Pullaro y otros) no firmó y el 18/11 dejó sin quórum una sesión del oficialismo. En el Senado, la suspensión de las PASO tuvo dictamen el 18/11, pero los 37 votos siguen sin asegurar; Jaldo sigue en contra. La postura de cada gobernador está en la sección Afinidades.",
    "ultimo_hecho": {
-    "fecha": "2026-12-02",
-    "hecho": "Pullaro, Llaryora, Jalil, Zdero y Poggi estuvieron con Santilli y Caputo en el acto de lanzamiento de proyectos RIGI en el Hipódromo de San Isidro; Perfil lo vincula con la búsqueda de votos para el Presupuesto y la suspensión de las PASO («los aliados provinciales acompañan en general, pero cobran en particular»). El 07/12, iProfesional informó «preocupación entre gobernadores» porque eliminar el tope de 1,9 % al financiamiento de ARCA costaría unos $600.000 millones a las provincias.",
-    "fuente": "https://www.perfil.com/politica/santilli-y-caputo-se-mostraron-con-gobernadores-en-busca-de-apoyo-para-el-presupuesto-y-la-suspension-de-las-paso-awsx81I1c7LS",
+    "fecha": "2026-12-17",
+    "hecho": "El Senado aprobó el Presupuesto 2027 con cambios pedidos por las provincias: piso del 1,9 % para el gasto de ARCA, fondos para el régimen autopartista, puentes internacionales, bosques nativos y el Belgrano Cargas en Salta (La Gaceta, 18/12). En Diputados, los bloques de Jaldo y Orrego votaron a favor de suspender las PASO y los de Jalil en contra (16/12).",
     "fuentes": [
-     "https://www.perfil.com/politica/santilli-y-caputo-se-mostraron-con-gobernadores-en-busca-de-apoyo-para-el-presupuesto-y-la-suspension-de-las-paso-awsx81I1c7LS",
-     "https://www.iprofesional.com/economia/471362-cambian-el-financiamiento-de-arca-y-las-provincias-perderan-600000-millones-pesos"
+     "https://www.lagaceta.com.ar/nota/1167511/politica/senado-aprobo-cambios-presupuesto-2027-proyecto-volvera-diputados.html",
+     "https://www.minutouno.com/politica/uno-uno-como-voto-cada-diputado-la-reforma-electoral-que-elimina-las-paso-n6356687"
     ]
    }
   },
@@ -753,14 +766,11 @@
    "estado_sugerido": "ruptura",
    "lectura": "Lectura propia: cuatro paros generales y diálogo congelado desde mayo de 2026; en octubre la CGT bajó la intensidad (archivó el quinto paro). Tras la visita de León XIV retomó el plan de protesta: marchó el 26/11 a la Superintendencia de Servicios de Salud por la crisis de las obras sociales y el 03/12 su Consejo Directivo fijó un cese de actividades de 4 horas para el lunes 21/12, con asambleas en los lugares de trabajo y sin paralizar toda la jornada; la UTA anunció que no se suma. Las CTA y los gremios docentes y universitarios siguen con paros. Dentro del movimiento obrero hubo críticas al formato: Daniel Yofra (Aceiteros) llamó al paro de 4 horas «una burla para la clase trabajadora» y pidió una huelga por tiempo indeterminado (Contexto Tucumán, 08/12).",
    "ultimo_hecho": {
-    "fecha": "2026-12-03",
-    "hecho": "El Consejo Directivo de la CGT resolvió un cese de actividades de 4 horas para el lunes 21/12, sin franja horaria informada (Guau Formosa y Uno Santa Fe, 03/12). La UTA anunció que no adhiere (Ámbito e iProfesional, 04/12).",
-    "fuente": "https://www.unosantafe.com.ar/el-pais/la-cgt-convoco-un-paro-cuatro-horas-el-21-diciembre-contra-el-gobierno-milei-n10295694.html",
+    "fecha": "2026-12-15",
+    "hecho": "La CGT ratificó para el lunes 21/12 un cese de actividades de 4 horas (10 a 14) con asambleas y sin movilización, y dijo no tener diálogo con el gobierno; ATE convocó un paro nacional de 24 horas el mismo día.",
     "fuentes": [
-     "https://www.guauformosa.com.ar/noticias/2026/12/03/43481-con-un-tibio-plan-de-lucha-la-cgt-definio-un-paro-de-cuatro-horas-para-el-21-de-diciembre",
-     "https://www.unosantafe.com.ar/el-pais/la-cgt-convoco-un-paro-cuatro-horas-el-21-diciembre-contra-el-gobierno-milei-n10295694.html",
-     "https://www.ambito.com/politica/baja-importante-el-paro-la-cgt-la-uta-critico-la-medida-y-no-se-sumara-n6352770",
-     "https://www.iprofesional.com/politica/471137-habra-colectivos-la-uta-no-se-suma-a-la-protesta-de-la-cgt-y-debilita-el-impacto-del-paro"
+     "https://diariopanorama.com/noticia/575063/cgt-anuncio-paro-para-lunes-21-diciembre-cuatro-horas-sin-movilizacion",
+     "https://elancasti.com.ar/politica-y-economia/ate-confirmo-un-paro-total-actividades-el-lunes-21-n628089"
     ]
    },
    "nota": "El cese de diciembre: 4 horas según Perfil (25/11) e Infobae (23/11), que habla además de un «agitado debate» interno con fuentes sin nombre. La franja horaria no está definida."
@@ -768,7 +778,7 @@
  ],
  "indicadores": {
   "fracturas_abiertas": {
-   "valor": 14,
+   "valor": 13,
    "nota": "Cálculo propio: entradas del timeline con estado 'abierta' (las cerradas en el gabinete con causa judicial abierta no se cuentan)."
   },
   "ministros_y_jefes_de_gabinete_que_dejaron_el_cargo": {

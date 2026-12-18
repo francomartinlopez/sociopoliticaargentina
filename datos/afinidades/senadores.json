@@ -2,7 +2,7 @@
  "meta": {
   "titulo": "Alineamiento de los senadores con el gobierno nacional",
   "periodo": "desde el 10/12/2025",
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-18",
   "regla": "Por senador: votos coincidentes con la postura del gobierno / votos emitidos (afirmativo, negativo o abstención). La abstención vale medio voto y las ausencias no cuentan. Por provincia: promedio simple de sus 3 senadores. Afín ≥ 2/3 (66,7 %), opositora ≤ 1/3 (33,3 %), neutral entre ambos.",
   "postura_gobierno": "En todas las votaciones incluidas el gobierno impulsaba el proyecto o el pliego, así que el voto alineado es siempre el afirmativo.",
   "indice_alternativo": "pct_alineado_solo_disputadas excluye las votaciones casi unánimes, en las que el lado ganador sumó 90 % o más de los votos emitidos (Mercosur–UE 69-3 y los dos bloques de pliegos judiciales 64-0). Esas votaciones suben el índice de todos por igual y no muestran alineamiento.",
@@ -12,9 +12,11 @@
    "Inocencia Fiscal (dic. 2025) e Inocencia Fiscal II (sep. 2026) no tienen lista nominal publicada; entran solo los votos individuales que se encontraron.",
    "El senador Juan Carlos Pagotto (LLA, La Rioja) murió el 29/09/2026; sus votos se mantienen y su reemplazante se suma desde que asuma.",
    "Votaciones del Senado sin lista nominal completa al 27/11/2026, que no se computan: Salud Mental (29/10/2026, 42-21-0) y Propiedad Privada, sanción con los cambios de Diputados (19/11/2026, 42-26-0). La ley de Discapacidad (19/11/2026, 71-0-0) fue unánime entre los presentes. Detalle en FUENTES.md.",
-   "Suspensión de las PASO 2027 (26/11/2026, 43-29-0-0): se computa con la lista de prensa de El Día, Ámbito y Elonce, que coinciden. El voto afirmativo de Claudia López (LLA, La Rioja), que ocupa la banca de Pagotto, no se computa porque su alta no está cargada en la nómina."
+   "Suspensión de las PASO 2027 (26/11/2026, 43-29-0-0): se computa con la lista de prensa de El Día, Ámbito y Elonce, que coinciden. El voto afirmativo de Claudia López (LLA, La Rioja), que ocupa la banca de Pagotto, no se computa porque su alta no está cargada en la nómina.",
+   "Presupuesto 2027, revisión del Senado (17/12/2026, 44-27-1): se computa con las listas nominales de Noticias Argentinas y Minutouno, que coinciden. El voto afirmativo de Claudia López tampoco se computa."
   ],
-  "control_2026_12_11": "Sin votaciones nominales nuevas: no hubo sesiones en el recinto del Senado entre el 05 y el 11/12/2026 (la de Presupuesto 2027 está prevista para el 17/12)."
+  "control_2026_12_11": "Sin votaciones nominales nuevas: no hubo sesiones en el recinto del Senado entre el 05 y el 11/12/2026 (la de Presupuesto 2027 está prevista para el 17/12).",
+  "control_2026_12_18": "Votación nueva computada: Presupuesto 2027 (17/12/2026). Antes de agregarla se comprobó que los porcentajes guardados coinciden con los recalculados."
  },
  "votaciones": [
   {
@@ -344,6 +346,28 @@
     "https://www.elonce.com/politica/suspension-de-las-paso-uno-por-uno-como-votaron-los-senadores-incluidos-los-entrerrianos.htm"
    ],
    "nota": "Lista nominal de El Día (26/11), Ámbito y Elonce (26/11), que coinciden; totales también en Parlamentario y La Nación. Sin acta oficial (el listado de senado.gob.ar no la muestra). Uno de los 43 afirmativos es Claudia López (LLA, La Rioja), que ocupa la banca de Juan Carlos Pagotto y no está en la nómina de este archivo: su voto no se computa hasta que se cargue su alta. Ámbito nombra por error a «Hugo Passalacqua» entre los afirmativos."
+  },
+  {
+   "id": "presupuesto-2027-senado",
+   "fecha": "2026-12-17",
+   "tema": "Presupuesto 2027 (revisión con cambios, en general)",
+   "tipo": "ley",
+   "posicion_gobierno": "afirmativo",
+   "acta_senado": null,
+   "totales": {
+    "afirmativos": 44,
+    "negativos": 27,
+    "abstenciones": 1,
+    "ausentes": 0
+   },
+   "disputada": true,
+   "nominal": "completa (prensa)",
+   "fuentes": [
+    "https://noticiasargentinas.com/politica/presupuesto-2027-en-el-senado--uno-por-uno--como-voto-cada-legislador-en-la-sesion-extraordinaria_a6b250ead4a5b9f0f0b8ecfca",
+    "https://www.minutouno.com/politica/uno-uno-quienes-son-los-senadores-que-votaron-favor-del-presupuesto-2027-n6357229",
+    "https://www.eldia.com/politica-y-economia/presupuesto-2027-de-nacion-uno-por-uno-como-voto-cada-legislador-politica-y-economia_1797592794"
+   ],
+   "nota": "Listas nominales de Noticias Argentinas (18/12, reproducida por El Día) y Minutouno (17/12), que coinciden nombre por nombre: 44-27-1, sin ausentes. Totales también en Página/12, A24 y C5N; La Nación informa 44-25-1. Sin acta oficial. Uno de los 44 afirmativos es Claudia López (LLA, La Rioja), que ocupa la banca de Pagotto y no está en la nómina de este archivo: su voto no se computa hasta cargar su alta."
   }
  ],
  "senadores": [
@@ -351,10 +375,10 @@
    "nombre": "MENDOZA, SANDRA MARIELA",
    "provincia": "TUCUMAN",
    "bloque": "CONVICCIÓN FEDERAL",
-   "pct_alineado": 64.3,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 54.5,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 66.7,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 58.3,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -371,17 +395,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
    "nombre": "MOISES, MARÍA CAROLINA",
    "provincia": "JUJUY",
    "bloque": "CONVICCIÓN FEDERAL",
-   "pct_alineado": 57.1,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 45.5,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 60.0,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 50.0,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -398,17 +423,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
    "nombre": "ANDRADA, GUILLERMO EDUARDO",
    "provincia": "CATAMARCA",
    "bloque": "CONVICCIÓN FEDERAL",
-   "pct_alineado": 57.1,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 45.5,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 60.0,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 50.0,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": "ausente",
@@ -425,17 +451,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
    "nombre": "TERENZI, EDITH ELIZABETH",
    "provincia": "CHUBUT",
    "bloque": "DESPIERTA CHUBUT",
-   "pct_alineado": 92.3,
-   "votos_computados": 13,
-   "pct_alineado_solo_disputadas": 90.0,
-   "votos_computados_disputadas": 10,
+   "pct_alineado": 92.9,
+   "votos_computados": 14,
+   "pct_alineado_solo_disputadas": 90.9,
+   "votos_computados_disputadas": 11,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -452,17 +479,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
    "nombre": "ZAMORA, GERARDO",
    "provincia": "SANTIAGO DEL ESTERO",
    "bloque": "FRENTE CÍVICO POR SANTIAGO",
-   "pct_alineado": 28.6,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 9.1,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 26.7,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 8.3,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -479,17 +507,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "MORENO, ELIA ESTHER DEL CARMEN",
    "provincia": "SANTIAGO DEL ESTERO",
    "bloque": "FRENTE CÍVICO POR SANTIAGO",
-   "pct_alineado": 28.6,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 9.1,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 26.7,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 8.3,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -506,7 +535,8 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
@@ -514,9 +544,9 @@
    "provincia": "MISIONES",
    "bloque": "FRENTE PRO",
    "pct_alineado": 100.0,
-   "votos_computados": 14,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -533,17 +563,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
    "nombre": "HUALA, MARÍA VICTORIA",
    "provincia": "LA PAMPA",
    "bloque": "FRENTE PRO",
-   "pct_alineado": 92.9,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 90.9,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 93.3,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 91.7,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -560,17 +591,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
    "nombre": "CRISTINA, ANDREA MARCELA",
    "provincia": "CHUBUT",
    "bloque": "FRENTE PRO",
-   "pct_alineado": 90.0,
-   "votos_computados": 10,
-   "pct_alineado_solo_disputadas": 88.9,
-   "votos_computados_disputadas": 9,
+   "pct_alineado": 90.9,
+   "votos_computados": 11,
+   "pct_alineado_solo_disputadas": 90.0,
+   "votos_computados_disputadas": 10,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -587,17 +619,18 @@
     "pliegos-judiciales-od43-89": "ausente",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
    "nombre": "AVILA, BEATRIZ LUISA",
    "provincia": "TUCUMAN",
    "bloque": "INDEPENDENCIA",
-   "pct_alineado": 84.6,
-   "votos_computados": 13,
-   "pct_alineado_solo_disputadas": 80.0,
-   "votos_computados_disputadas": 10,
+   "pct_alineado": 85.7,
+   "votos_computados": 14,
+   "pct_alineado_solo_disputadas": 81.8,
+   "votos_computados_disputadas": 11,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -614,17 +647,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
    "nombre": "SALINO, FERNANDO ALDO",
    "provincia": "SAN LUIS",
    "bloque": "JUSTICIA SOCIAL FEDERAL",
-   "pct_alineado": 28.6,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 9.1,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 26.7,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 8.3,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -641,17 +675,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "MANZUR, JUAN LUIS",
    "provincia": "TUCUMAN",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 28.6,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 9.1,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 26.7,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 8.3,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -668,17 +703,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "BAHL, ADÁN HUMBERTO",
    "provincia": "ENTRE RIOS",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 18.2,
-   "votos_computados": 11,
-   "pct_alineado_solo_disputadas": 10.0,
-   "votos_computados_disputadas": 10,
+   "pct_alineado": 16.7,
+   "votos_computados": 12,
+   "pct_alineado_solo_disputadas": 9.1,
+   "votos_computados_disputadas": 11,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -695,17 +731,18 @@
     "pliegos-judiciales-od43-89": "ausente",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "LEWANDOWSKI, MARCELO NÉSTOR",
    "provincia": "SANTA FE",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 18.2,
-   "votos_computados": 11,
-   "pct_alineado_solo_disputadas": 10.0,
-   "votos_computados_disputadas": 10,
+   "pct_alineado": 16.7,
+   "votos_computados": 12,
+   "pct_alineado_solo_disputadas": 9.1,
+   "votos_computados_disputadas": 11,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -722,17 +759,18 @@
     "pliegos-judiciales-od43-89": "ausente",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "RECALDE, MARIANO",
    "provincia": "CIUDAD AUTONOMA DE BUENOS AIRES",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 18.2,
-   "votos_computados": 11,
-   "pct_alineado_solo_disputadas": 10.0,
-   "votos_computados_disputadas": 10,
+   "pct_alineado": 16.7,
+   "votos_computados": 12,
+   "pct_alineado_solo_disputadas": 9.1,
+   "votos_computados_disputadas": 11,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -749,17 +787,18 @@
     "pliegos-judiciales-od43-89": "ausente",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "BENSUSÁN, DANIEL PABLO",
    "provincia": "LA PAMPA",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 28.6,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 9.1,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 26.7,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 8.3,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -776,66 +815,13 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "MAYANS, JOSÉ MIGUEL ÁNGEL",
    "provincia": "FORMOSA",
-   "bloque": "JUSTICIALISTA",
-   "pct_alineado": 21.4,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 0.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "negativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "negativo",
-    "pliego-iglesias": "negativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "negativo",
-    "penal-juvenil": "negativo",
-    "reforma-laboral-senado-2": "negativo",
-    "pliego-crexell": "negativo",
-    "pliego-mahiques": "negativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "negativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "negativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
-   }
-  },
-  {
-   "nombre": "GONZÁLEZ, MARÍA TERESA MARGARITA",
-   "provincia": "FORMOSA",
-   "bloque": "JUSTICIALISTA",
-   "pct_alineado": 28.6,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 9.1,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "negativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "negativo",
-    "pliego-iglesias": "negativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "negativo",
-    "penal-juvenil": "negativo",
-    "reforma-laboral-senado-2": "negativo",
-    "pliego-crexell": "negativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "negativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "negativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
-   }
-  },
-  {
-   "nombre": "CAPITANICH, JORGE MILTON",
-   "provincia": "CHACO",
    "bloque": "JUSTICIALISTA",
    "pct_alineado": 20.0,
    "votos_computados": 15,
@@ -856,18 +842,75 @@
     "pliego-sosa": "negativo",
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
+   }
+  },
+  {
+   "nombre": "GONZÁLEZ, MARÍA TERESA MARGARITA",
+   "provincia": "FORMOSA",
+   "bloque": "JUSTICIALISTA",
+   "pct_alineado": 26.7,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 8.3,
+   "votos_computados_disputadas": 12,
+   "votos": {
+    "presupuesto-2026": "negativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "negativo",
+    "pliego-iglesias": "negativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "negativo",
+    "penal-juvenil": "negativo",
+    "reforma-laboral-senado-2": "negativo",
+    "pliego-crexell": "negativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "negativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "negativo",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
+   }
+  },
+  {
+   "nombre": "CAPITANICH, JORGE MILTON",
+   "provincia": "CHACO",
+   "bloque": "JUSTICIALISTA",
+   "pct_alineado": 18.8,
+   "votos_computados": 16,
+   "pct_alineado_solo_disputadas": 0.0,
+   "votos_computados_disputadas": 13,
+   "votos": {
+    "presupuesto-2026": "negativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "negativo",
+    "pliego-iglesias": "negativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "negativo",
+    "penal-juvenil": "negativo",
+    "reforma-laboral-senado-2": "negativo",
+    "pliego-crexell": "negativo",
+    "pliego-mahiques": "negativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "negativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "negativo",
     "inocencia-fiscal-2": "negativo",
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "UÑAC, SERGIO MAURICIO",
    "provincia": "SAN JUAN",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 35.7,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 18.2,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 33.3,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 16.7,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": "ausente",
@@ -884,17 +927,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "GIMÉNEZ NAVARRO, MARÍA CELESTE",
    "provincia": "SAN JUAN",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 21.4,
-   "votos_computados": 14,
+   "pct_alineado": 20.0,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 0.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -911,17 +955,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "LÓPEZ, MARÍA FLORENCIA",
    "provincia": "LA RIOJA",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 9.1,
-   "votos_computados": 11,
+   "pct_alineado": 8.3,
+   "votos_computados": 12,
    "pct_alineado_solo_disputadas": 0.0,
-   "votos_computados_disputadas": 10,
+   "votos_computados_disputadas": 11,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -938,17 +983,18 @@
     "pliegos-judiciales-od43-89": "ausente",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "REJAL, JESÚS FERNANDO",
    "provincia": "LA RIOJA",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 28.6,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 9.1,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 26.7,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 8.3,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -965,7 +1011,8 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    },
    "bloque_nota": "Justicialista en el acta oficial de feb. 2026; Perfil y Elonce (agosto de 2026) lo listan en Justicia Social Federal."
   },
@@ -973,10 +1020,10 @@
    "nombre": "KIRCHNER, ALICIA MARGARITA ANTONIA",
    "provincia": "SANTA CRUZ",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 21.4,
-   "votos_computados": 14,
+   "pct_alineado": 20.0,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 0.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -993,17 +1040,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "LINARES, CARLOS ALBERTO",
    "provincia": "CHUBUT",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 28.6,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 9.1,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 26.7,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 8.3,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -1020,17 +1068,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "SORIA, MARTIN IGNACIO",
    "provincia": "RIO NEGRO",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 20.0,
-   "votos_computados": 15,
+   "pct_alineado": 18.8,
+   "votos_computados": 16,
    "pct_alineado_solo_disputadas": 0.0,
-   "votos_computados_disputadas": 12,
+   "votos_computados_disputadas": 13,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -1047,17 +1096,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": "negativo",
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "MARKS, ANA INÉS",
    "provincia": "RIO NEGRO",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 20.0,
-   "votos_computados": 15,
+   "pct_alineado": 18.8,
+   "votos_computados": 16,
    "pct_alineado_solo_disputadas": 0.0,
-   "votos_computados_disputadas": 12,
+   "votos_computados_disputadas": 13,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -1074,17 +1124,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": "negativo",
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "LÓPEZ, CÁNDIDA CRISTINA",
    "provincia": "TIERRA DEL FUEGO",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 28.6,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 18.2,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 26.7,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 16.7,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -1101,17 +1152,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "CORPACCI, LUCÍA BENIGNA",
    "provincia": "CATAMARCA",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 30.8,
-   "votos_computados": 13,
-   "pct_alineado_solo_disputadas": 10.0,
-   "votos_computados_disputadas": 10,
+   "pct_alineado": 28.6,
+   "votos_computados": 14,
+   "pct_alineado_solo_disputadas": 9.1,
+   "votos_computados_disputadas": 11,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -1128,17 +1180,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "DI TULLIO, JULIANA",
    "provincia": "BUENOS AIRES",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 14.3,
-   "votos_computados": 14,
+   "pct_alineado": 13.3,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 0.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -1155,17 +1208,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "DE PEDRO, EDUARDO ENRIQUE",
    "provincia": "BUENOS AIRES",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 14.3,
-   "votos_computados": 14,
+   "pct_alineado": 13.3,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 0.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -1182,17 +1236,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "NEDER, JOSÉ EMILIO",
    "provincia": "SANTIAGO DEL ESTERO",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 28.6,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 9.1,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 26.7,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 8.3,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -1209,17 +1264,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "FERNÁNDEZ SAGASTI, ANABEL",
    "provincia": "MENDOZA",
    "bloque": "JUSTICIALISTA",
-   "pct_alineado": 23.1,
-   "votos_computados": 13,
+   "pct_alineado": 21.4,
+   "votos_computados": 14,
    "pct_alineado_solo_disputadas": 0.0,
-   "votos_computados_disputadas": 10,
+   "votos_computados_disputadas": 11,
    "votos": {
     "presupuesto-2026": "negativo",
     "inocencia-fiscal": null,
@@ -1236,7 +1292,8 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "ausente",
     "inocencia-fiscal-2": null,
-    "paso-2027": "negativo"
+    "paso-2027": "negativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
@@ -1244,9 +1301,9 @@
    "provincia": "CORDOBA",
    "bloque": "LA LIBERTAD AVANZA",
    "pct_alineado": 100.0,
-   "votos_computados": 11,
+   "votos_computados": 12,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 10,
+   "votos_computados_disputadas": 11,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1263,283 +1320,14 @@
     "pliegos-judiciales-od43-89": "ausente",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    },
    "bloque_nota": "La Libertad Avanza en las actas oficiales; Elonce (08/2026) lo lista como PRO."
   },
   {
    "nombre": "ALVAREZ RIVERO, CARMEN",
    "provincia": "CORDOBA",
-   "bloque": "LA LIBERTAD AVANZA",
-   "pct_alineado": 100.0,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "afirmativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "ATAUCHE, EZEQUIEL",
-   "provincia": "JUJUY",
-   "bloque": "LA LIBERTAD AVANZA",
-   "pct_alineado": 100.0,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "afirmativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "BEDIA, VILMA FACUNDA",
-   "provincia": "JUJUY",
-   "bloque": "LA LIBERTAD AVANZA",
-   "pct_alineado": 100.0,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "afirmativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "BENEGAS LYNCH, JOAQUÍN ALBERTO",
-   "provincia": "ENTRE RIOS",
-   "bloque": "LA LIBERTAD AVANZA",
-   "pct_alineado": 100.0,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "afirmativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "ALMEIDA, ROMINA MARÍA",
-   "provincia": "ENTRE RIOS",
-   "bloque": "LA LIBERTAD AVANZA",
-   "pct_alineado": 100.0,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "afirmativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "BULLRICH, PATRICIA",
-   "provincia": "CIUDAD AUTONOMA DE BUENOS AIRES",
-   "bloque": "LA LIBERTAD AVANZA",
-   "pct_alineado": 100.0,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "afirmativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "MONTEVERDE, AGUSTÍN ANÍBAL",
-   "provincia": "CIUDAD AUTONOMA DE BUENOS AIRES",
-   "bloque": "LA LIBERTAD AVANZA",
-   "pct_alineado": 100.0,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "afirmativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "GUZMÁN CORAITA, GONZALO",
-   "provincia": "SALTA",
-   "bloque": "LA LIBERTAD AVANZA",
-   "pct_alineado": 100.0,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "afirmativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "OROZCO, MARÍA EMILIA",
-   "provincia": "SALTA",
-   "bloque": "LA LIBERTAD AVANZA",
-   "pct_alineado": 100.0,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "afirmativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "PAOLTRONI, FRANCISCO MANUEL",
-   "provincia": "FORMOSA",
-   "bloque": "LA LIBERTAD AVANZA",
-   "pct_alineado": 100.0,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "afirmativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "GODOY, JUAN CRUZ",
-   "provincia": "CHACO",
    "bloque": "LA LIBERTAD AVANZA",
    "pct_alineado": 100.0,
    "votos_computados": 15,
@@ -1560,18 +1348,19 @@
     "pliego-sosa": "afirmativo",
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": "afirmativo",
-    "paso-2027": "afirmativo"
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
-   "nombre": "OLIVERA LUCERO, BRUNO ANTONIO",
-   "provincia": "SAN JUAN",
+   "nombre": "ATAUCHE, EZEQUIEL",
+   "provincia": "JUJUY",
    "bloque": "LA LIBERTAD AVANZA",
    "pct_alineado": 100.0,
-   "votos_computados": 14,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1588,7 +1377,288 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
+  },
+  {
+   "nombre": "BEDIA, VILMA FACUNDA",
+   "provincia": "JUJUY",
+   "bloque": "LA LIBERTAD AVANZA",
+   "pct_alineado": 100.0,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 100.0,
+   "votos_computados_disputadas": 12,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "afirmativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "afirmativo",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
+  },
+  {
+   "nombre": "BENEGAS LYNCH, JOAQUÍN ALBERTO",
+   "provincia": "ENTRE RIOS",
+   "bloque": "LA LIBERTAD AVANZA",
+   "pct_alineado": 100.0,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 100.0,
+   "votos_computados_disputadas": 12,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "afirmativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "afirmativo",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
+  },
+  {
+   "nombre": "ALMEIDA, ROMINA MARÍA",
+   "provincia": "ENTRE RIOS",
+   "bloque": "LA LIBERTAD AVANZA",
+   "pct_alineado": 100.0,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 100.0,
+   "votos_computados_disputadas": 12,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "afirmativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "afirmativo",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
+  },
+  {
+   "nombre": "BULLRICH, PATRICIA",
+   "provincia": "CIUDAD AUTONOMA DE BUENOS AIRES",
+   "bloque": "LA LIBERTAD AVANZA",
+   "pct_alineado": 100.0,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 100.0,
+   "votos_computados_disputadas": 12,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "afirmativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "afirmativo",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
+  },
+  {
+   "nombre": "MONTEVERDE, AGUSTÍN ANÍBAL",
+   "provincia": "CIUDAD AUTONOMA DE BUENOS AIRES",
+   "bloque": "LA LIBERTAD AVANZA",
+   "pct_alineado": 100.0,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 100.0,
+   "votos_computados_disputadas": 12,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "afirmativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "afirmativo",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
+  },
+  {
+   "nombre": "GUZMÁN CORAITA, GONZALO",
+   "provincia": "SALTA",
+   "bloque": "LA LIBERTAD AVANZA",
+   "pct_alineado": 100.0,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 100.0,
+   "votos_computados_disputadas": 12,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "afirmativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "afirmativo",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
+  },
+  {
+   "nombre": "OROZCO, MARÍA EMILIA",
+   "provincia": "SALTA",
+   "bloque": "LA LIBERTAD AVANZA",
+   "pct_alineado": 100.0,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 100.0,
+   "votos_computados_disputadas": 12,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "afirmativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "afirmativo",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
+  },
+  {
+   "nombre": "PAOLTRONI, FRANCISCO MANUEL",
+   "provincia": "FORMOSA",
+   "bloque": "LA LIBERTAD AVANZA",
+   "pct_alineado": 100.0,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 100.0,
+   "votos_computados_disputadas": 12,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "afirmativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "afirmativo",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
+  },
+  {
+   "nombre": "GODOY, JUAN CRUZ",
+   "provincia": "CHACO",
+   "bloque": "LA LIBERTAD AVANZA",
+   "pct_alineado": 100.0,
+   "votos_computados": 16,
+   "pct_alineado_solo_disputadas": 100.0,
+   "votos_computados_disputadas": 13,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "afirmativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "afirmativo",
+    "inocencia-fiscal-2": "afirmativo",
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
+  },
+  {
+   "nombre": "OLIVERA LUCERO, BRUNO ANTONIO",
+   "provincia": "SAN JUAN",
+   "bloque": "LA LIBERTAD AVANZA",
+   "pct_alineado": 100.0,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 100.0,
+   "votos_computados_disputadas": 12,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "afirmativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "afirmativo",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
@@ -1615,7 +1685,8 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": null
+    "paso-2027": null,
+    "presupuesto-2027-senado": null
    },
    "fallecido": "2026-09-29",
    "nota": "Murió el 29/09/2026; sus votos anteriores se mantienen en el índice. Fuentes: Noticias NQN, iProfesional, A24."
@@ -1625,9 +1696,9 @@
    "provincia": "RIO NEGRO",
    "bloque": "LA LIBERTAD AVANZA",
    "pct_alineado": 100.0,
-   "votos_computados": 15,
+   "votos_computados": 16,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 12,
+   "votos_computados_disputadas": 13,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1644,7 +1715,8 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": "afirmativo",
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
@@ -1652,9 +1724,9 @@
    "provincia": "NEUQUEN",
    "bloque": "LA LIBERTAD AVANZA",
    "pct_alineado": 100.0,
-   "votos_computados": 15,
+   "votos_computados": 16,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 12,
+   "votos_computados_disputadas": 13,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1671,7 +1743,8 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": "afirmativo",
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
@@ -1679,9 +1752,9 @@
    "provincia": "NEUQUEN",
    "bloque": "LA LIBERTAD AVANZA",
    "pct_alineado": 100.0,
-   "votos_computados": 14,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1698,7 +1771,8 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": "afirmativo",
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
@@ -1706,9 +1780,9 @@
    "provincia": "TIERRA DEL FUEGO",
    "bloque": "LA LIBERTAD AVANZA",
    "pct_alineado": 100.0,
-   "votos_computados": 14,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1725,7 +1799,8 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
@@ -1733,9 +1808,9 @@
    "provincia": "TIERRA DEL FUEGO",
    "bloque": "LA LIBERTAD AVANZA",
    "pct_alineado": 100.0,
-   "votos_computados": 14,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1752,7 +1827,8 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
@@ -1760,9 +1836,9 @@
    "provincia": "SAN LUIS",
    "bloque": "LA LIBERTAD AVANZA",
    "pct_alineado": 100.0,
-   "votos_computados": 14,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1779,7 +1855,8 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
@@ -1787,9 +1864,9 @@
    "provincia": "SAN LUIS",
    "bloque": "LA LIBERTAD AVANZA",
    "pct_alineado": 100.0,
-   "votos_computados": 14,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1806,17 +1883,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
    "nombre": "CORROZA, JULIETA",
    "provincia": "NEUQUEN",
    "bloque": "LA NEUQUINIDAD",
-   "pct_alineado": 70.8,
-   "votos_computados": 12,
-   "pct_alineado_solo_disputadas": 68.2,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 73.1,
+   "votos_computados": 13,
+   "pct_alineado_solo_disputadas": 70.8,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1833,17 +1911,18 @@
     "pliegos-judiciales-od43-89": "ausente",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": "afirmativo",
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
    "nombre": "CARAMBIA, JOSÉ MARÍA",
    "provincia": "SANTA CRUZ",
    "bloque": "MOVERE SANTA CRUZ",
-   "pct_alineado": 60.7,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 50.0,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 56.7,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 45.8,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1860,17 +1939,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
    "nombre": "GADANO, NATALIA ELENA",
    "provincia": "SANTA CRUZ",
    "bloque": "MOVERE SANTA CRUZ",
-   "pct_alineado": 60.7,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 50.0,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 56.7,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 45.8,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1887,7 +1967,8 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "negativo"
    }
   },
   {
@@ -1895,9 +1976,9 @@
    "provincia": "MISIONES",
    "bloque": "MOVIMIENTO POR MISIONES",
    "pct_alineado": 100.0,
-   "votos_computados": 14,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1914,17 +1995,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
    "nombre": "ROJAS DECUT, SONIA ELIZABETH",
    "provincia": "MISIONES",
    "bloque": "MOVIMIENTO POR MISIONES",
-   "pct_alineado": 92.9,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 90.9,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 93.3,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 91.7,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1941,17 +2023,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
    "nombre": "ROYON, FLAVIA GABRIELA",
    "provincia": "SALTA",
    "bloque": "PRIMERO LOS SALTEÑOS",
-   "pct_alineado": 89.3,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 86.4,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 90.0,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 87.5,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -1968,17 +2051,18 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
    "nombre": "VIGO, ALEJANDRA MARÍA",
    "provincia": "CORDOBA",
    "bloque": "PROVINCIAS UNIDAS",
-   "pct_alineado": 70.0,
-   "votos_computados": 10,
-   "pct_alineado_solo_disputadas": 66.7,
-   "votos_computados_disputadas": 9,
+   "pct_alineado": 68.2,
+   "votos_computados": 11,
+   "pct_alineado_solo_disputadas": 65.0,
+   "votos_computados_disputadas": 10,
    "votos": {
     "presupuesto-2026": "abstencion",
     "inocencia-fiscal": "ausente",
@@ -1995,7 +2079,8 @@
     "pliegos-judiciales-od43-89": "ausente",
     "propiedad-privada": "negativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "abstencion"
    }
   },
   {
@@ -2003,9 +2088,9 @@
    "provincia": "CORRIENTES",
    "bloque": "PROVINCIAS UNIDAS",
    "pct_alineado": 100.0,
-   "votos_computados": 14,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -2022,147 +2107,13 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
    "nombre": "GALARETTO, EDUARDO HORACIO",
    "provincia": "SANTA FE",
-   "bloque": "UCR - UNIÓN CÍVICA RADICAL",
-   "pct_alineado": 100.0,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "afirmativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "LOSADA, CAROLINA",
-   "provincia": "SANTA FE",
-   "bloque": "UCR - UNIÓN CÍVICA RADICAL",
-   "pct_alineado": 100.0,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "afirmativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "VISCHI, EDUARDO ALEJANDRO",
-   "provincia": "CORRIENTES",
-   "bloque": "UCR - UNIÓN CÍVICA RADICAL",
-   "pct_alineado": 100.0,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "afirmativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "VALENZUELA, MERCEDES GABRIELA",
-   "provincia": "CORRIENTES",
-   "bloque": "UCR - UNIÓN CÍVICA RADICAL",
-   "pct_alineado": 100.0,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "afirmativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "KRONEBERGER, DANIEL RICARDO",
-   "provincia": "LA PAMPA",
-   "bloque": "UCR - UNIÓN CÍVICA RADICAL",
-   "pct_alineado": 92.9,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 90.9,
-   "votos_computados_disputadas": 11,
-   "votos": {
-    "presupuesto-2026": "afirmativo",
-    "inocencia-fiscal": null,
-    "reforma-laboral-senado-1": "afirmativo",
-    "pliego-iglesias": "afirmativo",
-    "mercosur-ue": "afirmativo",
-    "glaciares": "negativo",
-    "penal-juvenil": "afirmativo",
-    "reforma-laboral-senado-2": "afirmativo",
-    "pliego-crexell": "afirmativo",
-    "pliego-mahiques": "afirmativo",
-    "pliegos-judiciales-od29-41": "afirmativo",
-    "pliego-sosa": "afirmativo",
-    "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
-   }
-  },
-  {
-   "nombre": "SCHNEIDER, SILVANA LORENA",
-   "provincia": "CHACO",
    "bloque": "UCR - UNIÓN CÍVICA RADICAL",
    "pct_alineado": 100.0,
    "votos_computados": 15,
@@ -2183,19 +2134,19 @@
     "pliego-sosa": "afirmativo",
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
-    "inocencia-fiscal-2": "afirmativo",
-    "paso-2027": "afirmativo"
-   },
-   "bloque_nota": "UCR en las actas oficiales; Perfil (17/09/2026) la presenta como La Libertad Avanza."
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
   },
   {
-   "nombre": "FAMA, FLAVIO SERGIO",
-   "provincia": "CATAMARCA",
+   "nombre": "LOSADA, CAROLINA",
+   "provincia": "SANTA FE",
    "bloque": "UCR - UNIÓN CÍVICA RADICAL",
    "pct_alineado": 100.0,
-   "votos_computados": 13,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 10,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -2210,19 +2161,76 @@
     "pliegos-judiciales-od29-41": "afirmativo",
     "pliego-sosa": "afirmativo",
     "pliegos-judiciales-od43-89": "afirmativo",
-    "propiedad-privada": "ausente",
+    "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
-   "nombre": "ABAD, MAXIMILIANO",
-   "provincia": "BUENOS AIRES",
+   "nombre": "VISCHI, EDUARDO ALEJANDRO",
+   "provincia": "CORRIENTES",
    "bloque": "UCR - UNIÓN CÍVICA RADICAL",
-   "pct_alineado": 92.9,
-   "votos_computados": 14,
-   "pct_alineado_solo_disputadas": 90.9,
-   "votos_computados_disputadas": 11,
+   "pct_alineado": 100.0,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 100.0,
+   "votos_computados_disputadas": 12,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "afirmativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "afirmativo",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
+  },
+  {
+   "nombre": "VALENZUELA, MERCEDES GABRIELA",
+   "provincia": "CORRIENTES",
+   "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+   "pct_alineado": 100.0,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 100.0,
+   "votos_computados_disputadas": 12,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "afirmativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "afirmativo",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
+  },
+  {
+   "nombre": "KRONEBERGER, DANIEL RICARDO",
+   "provincia": "LA PAMPA",
+   "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+   "pct_alineado": 93.3,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 91.7,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -2239,7 +2247,93 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
+  },
+  {
+   "nombre": "SCHNEIDER, SILVANA LORENA",
+   "provincia": "CHACO",
+   "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+   "pct_alineado": 100.0,
+   "votos_computados": 16,
+   "pct_alineado_solo_disputadas": 100.0,
+   "votos_computados_disputadas": 13,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "afirmativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "afirmativo",
+    "inocencia-fiscal-2": "afirmativo",
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   },
+   "bloque_nota": "UCR en las actas oficiales; Perfil (17/09/2026) la presenta como La Libertad Avanza."
+  },
+  {
+   "nombre": "FAMA, FLAVIO SERGIO",
+   "provincia": "CATAMARCA",
+   "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+   "pct_alineado": 100.0,
+   "votos_computados": 14,
+   "pct_alineado_solo_disputadas": 100.0,
+   "votos_computados_disputadas": 11,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "afirmativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "ausente",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
+   }
+  },
+  {
+   "nombre": "ABAD, MAXIMILIANO",
+   "provincia": "BUENOS AIRES",
+   "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+   "pct_alineado": 93.3,
+   "votos_computados": 15,
+   "pct_alineado_solo_disputadas": 91.7,
+   "votos_computados_disputadas": 12,
+   "votos": {
+    "presupuesto-2026": "afirmativo",
+    "inocencia-fiscal": null,
+    "reforma-laboral-senado-1": "afirmativo",
+    "pliego-iglesias": "afirmativo",
+    "mercosur-ue": "afirmativo",
+    "glaciares": "negativo",
+    "penal-juvenil": "afirmativo",
+    "reforma-laboral-senado-2": "afirmativo",
+    "pliego-crexell": "afirmativo",
+    "pliego-mahiques": "afirmativo",
+    "pliegos-judiciales-od29-41": "afirmativo",
+    "pliego-sosa": "afirmativo",
+    "pliegos-judiciales-od43-89": "afirmativo",
+    "propiedad-privada": "afirmativo",
+    "inocencia-fiscal-2": null,
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
@@ -2247,9 +2341,9 @@
    "provincia": "MENDOZA",
    "bloque": "UCR - UNIÓN CÍVICA RADICAL",
    "pct_alineado": 100.0,
-   "votos_computados": 14,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -2266,7 +2360,8 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   },
   {
@@ -2274,9 +2369,9 @@
    "provincia": "MENDOZA",
    "bloque": "UCR - UNIÓN CÍVICA RADICAL",
    "pct_alineado": 100.0,
-   "votos_computados": 14,
+   "votos_computados": 15,
    "pct_alineado_solo_disputadas": 100.0,
-   "votos_computados_disputadas": 11,
+   "votos_computados_disputadas": 12,
    "votos": {
     "presupuesto-2026": "afirmativo",
     "inocencia-fiscal": null,
@@ -2293,7 +2388,8 @@
     "pliegos-judiciales-od43-89": "afirmativo",
     "propiedad-privada": "afirmativo",
     "inocencia-fiscal-2": null,
-    "paso-2027": "afirmativo"
+    "paso-2027": "afirmativo",
+    "presupuesto-2027-senado": "afirmativo"
    }
   }
  ],
@@ -2304,9 +2400,9 @@
     "DE PEDRO, EDUARDO ENRIQUE",
     "ABAD, MAXIMILIANO"
    ],
-   "promedio": 40.5,
+   "promedio": 40.0,
    "categoria": "neutral",
-   "promedio_solo_disputadas": 30.3,
+   "promedio_solo_disputadas": 30.6,
    "categoria_solo_disputadas": "opositora"
   },
   "CATAMARCA": {
@@ -2315,9 +2411,9 @@
     "CORPACCI, LUCÍA BENIGNA",
     "FAMA, FLAVIO SERGIO"
    ],
-   "promedio": 62.6,
+   "promedio": 62.9,
    "categoria": "neutral",
-   "promedio_solo_disputadas": 51.8,
+   "promedio_solo_disputadas": 53.0,
    "categoria_solo_disputadas": "neutral"
   },
   "CHACO": {
@@ -2326,7 +2422,7 @@
     "GODOY, JUAN CRUZ",
     "SCHNEIDER, SILVANA LORENA"
    ],
-   "promedio": 73.3,
+   "promedio": 72.9,
    "categoria": "afin",
    "promedio_solo_disputadas": 66.7,
    "categoria_solo_disputadas": "afin"
@@ -2337,9 +2433,9 @@
     "CRISTINA, ANDREA MARCELA",
     "LINARES, CARLOS ALBERTO"
    ],
-   "promedio": 70.3,
+   "promedio": 70.2,
    "categoria": "afin",
-   "promedio_solo_disputadas": 62.7,
+   "promedio_solo_disputadas": 63.1,
    "categoria_solo_disputadas": "neutral"
   },
   "CIUDAD AUTONOMA DE BUENOS AIRES": {
@@ -2348,9 +2444,9 @@
     "BULLRICH, PATRICIA",
     "MONTEVERDE, AGUSTÍN ANÍBAL"
    ],
-   "promedio": 72.7,
+   "promedio": 72.2,
    "categoria": "afin",
-   "promedio_solo_disputadas": 70.0,
+   "promedio_solo_disputadas": 69.7,
    "categoria_solo_disputadas": "afin"
   },
   "CORDOBA": {
@@ -2359,9 +2455,9 @@
     "ALVAREZ RIVERO, CARMEN",
     "VIGO, ALEJANDRA MARÍA"
    ],
-   "promedio": 90.0,
+   "promedio": 89.4,
    "categoria": "afin",
-   "promedio_solo_disputadas": 88.9,
+   "promedio_solo_disputadas": 88.3,
    "categoria_solo_disputadas": "afin"
   },
   "CORRIENTES": {
@@ -2381,9 +2477,9 @@
     "BENEGAS LYNCH, JOAQUÍN ALBERTO",
     "ALMEIDA, ROMINA MARÍA"
    ],
-   "promedio": 72.7,
+   "promedio": 72.2,
    "categoria": "afin",
-   "promedio_solo_disputadas": 70.0,
+   "promedio_solo_disputadas": 69.7,
    "categoria_solo_disputadas": "afin"
   },
   "FORMOSA": {
@@ -2392,9 +2488,9 @@
     "GONZÁLEZ, MARÍA TERESA MARGARITA",
     "PAOLTRONI, FRANCISCO MANUEL"
    ],
-   "promedio": 50.0,
+   "promedio": 48.9,
    "categoria": "neutral",
-   "promedio_solo_disputadas": 36.4,
+   "promedio_solo_disputadas": 36.1,
    "categoria_solo_disputadas": "neutral"
   },
   "JUJUY": {
@@ -2403,9 +2499,9 @@
     "ATAUCHE, EZEQUIEL",
     "BEDIA, VILMA FACUNDA"
    ],
-   "promedio": 85.7,
+   "promedio": 86.7,
    "categoria": "afin",
-   "promedio_solo_disputadas": 81.8,
+   "promedio_solo_disputadas": 83.3,
    "categoria_solo_disputadas": "afin"
   },
   "LA PAMPA": {
@@ -2414,9 +2510,9 @@
     "BENSUSÁN, DANIEL PABLO",
     "KRONEBERGER, DANIEL RICARDO"
    ],
-   "promedio": 71.5,
+   "promedio": 71.1,
    "categoria": "afin",
-   "promedio_solo_disputadas": 63.6,
+   "promedio_solo_disputadas": 63.9,
    "categoria_solo_disputadas": "neutral"
   },
   "LA RIOJA": {
@@ -2425,9 +2521,9 @@
     "REJAL, JESÚS FERNANDO",
     "PAGOTTO, JUAN CARLOS"
    ],
-   "promedio": 45.9,
+   "promedio": 45.0,
    "categoria": "neutral",
-   "promedio_solo_disputadas": 36.4,
+   "promedio_solo_disputadas": 36.1,
    "categoria_solo_disputadas": "neutral"
   },
   "MENDOZA": {
@@ -2436,7 +2532,7 @@
     "JURI, MARIANA",
     "SUÁREZ, RODOLFO ALEJANDRO"
    ],
-   "promedio": 74.4,
+   "promedio": 73.8,
    "categoria": "afin",
    "promedio_solo_disputadas": 66.7,
    "categoria_solo_disputadas": "afin"
@@ -2447,9 +2543,9 @@
     "ARCE, CARLOS OMAR",
     "ROJAS DECUT, SONIA ELIZABETH"
    ],
-   "promedio": 97.6,
+   "promedio": 97.8,
    "categoria": "afin",
-   "promedio_solo_disputadas": 97.0,
+   "promedio_solo_disputadas": 97.2,
    "categoria_solo_disputadas": "afin"
   },
   "NEUQUEN": {
@@ -2458,9 +2554,9 @@
     "CERVI, MARIO PABLO",
     "CORROZA, JULIETA"
    ],
-   "promedio": 90.3,
+   "promedio": 91.0,
    "categoria": "afin",
-   "promedio_solo_disputadas": 89.4,
+   "promedio_solo_disputadas": 90.3,
    "categoria_solo_disputadas": "afin"
   },
   "RIO NEGRO": {
@@ -2469,7 +2565,7 @@
     "MARKS, ANA INÉS",
     "FULLONE, ENZO PAOLO"
    ],
-   "promedio": 46.7,
+   "promedio": 45.9,
    "categoria": "neutral",
    "promedio_solo_disputadas": 33.3,
    "categoria_solo_disputadas": "opositora"
@@ -2480,9 +2576,9 @@
     "OROZCO, MARÍA EMILIA",
     "ROYON, FLAVIA GABRIELA"
    ],
-   "promedio": 96.4,
+   "promedio": 96.7,
    "categoria": "afin",
-   "promedio_solo_disputadas": 95.5,
+   "promedio_solo_disputadas": 95.8,
    "categoria_solo_disputadas": "afin"
   },
   "SAN JUAN": {
@@ -2491,9 +2587,9 @@
     "GIMÉNEZ NAVARRO, MARÍA CELESTE",
     "OLIVERA LUCERO, BRUNO ANTONIO"
    ],
-   "promedio": 52.4,
+   "promedio": 51.1,
    "categoria": "neutral",
-   "promedio_solo_disputadas": 39.4,
+   "promedio_solo_disputadas": 38.9,
    "categoria_solo_disputadas": "neutral"
   },
   "SAN LUIS": {
@@ -2502,9 +2598,9 @@
     "ABDALA, BARTOLOMÉ ESTEBAN",
     "ARRASCAETA, IVANNA MARCELA"
    ],
-   "promedio": 76.2,
+   "promedio": 75.6,
    "categoria": "afin",
-   "promedio_solo_disputadas": 69.7,
+   "promedio_solo_disputadas": 69.4,
    "categoria_solo_disputadas": "afin"
   },
   "SANTA CRUZ": {
@@ -2513,9 +2609,9 @@
     "CARAMBIA, JOSÉ MARÍA",
     "GADANO, NATALIA ELENA"
    ],
-   "promedio": 47.6,
+   "promedio": 44.5,
    "categoria": "neutral",
-   "promedio_solo_disputadas": 33.3,
+   "promedio_solo_disputadas": 30.5,
    "categoria_solo_disputadas": "opositora"
   },
   "SANTA FE": {
@@ -2524,9 +2620,9 @@
     "GALARETTO, EDUARDO HORACIO",
     "LOSADA, CAROLINA"
    ],
-   "promedio": 72.7,
+   "promedio": 72.2,
    "categoria": "afin",
-   "promedio_solo_disputadas": 70.0,
+   "promedio_solo_disputadas": 69.7,
    "categoria_solo_disputadas": "afin"
   },
   "SANTIAGO DEL ESTERO": {
@@ -2535,9 +2631,9 @@
     "MORENO, ELIA ESTHER DEL CARMEN",
     "NEDER, JOSÉ EMILIO"
    ],
-   "promedio": 28.6,
+   "promedio": 26.7,
    "categoria": "opositora",
-   "promedio_solo_disputadas": 9.1,
+   "promedio_solo_disputadas": 8.3,
    "categoria_solo_disputadas": "opositora"
   },
   "TIERRA DEL FUEGO": {
@@ -2546,9 +2642,9 @@
     "COTO, AGUSTÍN PEDRO",
     "MONTE DE OCA, MARÍA BELÉN"
    ],
-   "promedio": 76.2,
+   "promedio": 75.6,
    "categoria": "afin",
-   "promedio_solo_disputadas": 72.7,
+   "promedio_solo_disputadas": 72.2,
    "categoria_solo_disputadas": "afin"
   },
   "TUCUMAN": {
@@ -2557,9 +2653,9 @@
     "AVILA, BEATRIZ LUISA",
     "MANZUR, JUAN LUIS"
    ],
-   "promedio": 59.2,
+   "promedio": 59.7,
    "categoria": "neutral",
-   "promedio_solo_disputadas": 47.9,
+   "promedio_solo_disputadas": 49.5,
    "categoria_solo_disputadas": "neutral"
   }
  }

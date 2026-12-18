@@ -44,3 +44,6 @@ Por eso las cifras vienen de prensa que cita el SNIC y de la serie de datos.gob.
 
 ## Corte del 11/12/2026
 - **Sin cambios en las cifras.** No se buscó un informe SNIC nuevo en este corte. Se actualizó `meta.actualizado` y se agregó `meta.control_2026_12_11`.
+
+## Corte del 18/12/2026
+- **Sin cambios en las cifras.** No hay informe SNIC nuevo (el último es «Estadísticas Criminales 2025», 01/06/2026). Se agregó `meta.control_2026_12_18`.

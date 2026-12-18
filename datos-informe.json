@@ -1,12 +1,12 @@
 {
  "web": "Monitor Sociopolítico",
  "version": "1.3",
- "generado": "2026-12-11T20:00:03-03:00",
+ "generado": "2026-12-18T20:06:42-03:00",
  "indicadores": [
   {
    "id": "conflictividad-mes-nacional",
    "nombre": "Conflictos relevados en el mes · total del país",
-   "valor": 48,
+   "valor": 49,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
@@ -74,11 +74,11 @@
     },
     {
      "fecha": "2026-11-30",
-     "valor": 48
+     "valor": 49
     }
    ],
    "variacion": {
-    "valor": 10,
+    "valor": 11,
     "unidad": "hechos",
     "contra": "mes anterior"
    }
@@ -1634,7 +1634,7 @@
   {
    "id": "conflictividad-mes-san-luis",
    "nombre": "Conflictos relevados en el mes · San Luis",
-   "valor": 0,
+   "valor": 1,
    "unidad": "hechos relevados",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
@@ -1702,11 +1702,11 @@
     },
     {
      "fecha": "2026-11-30",
-     "valor": 0
+     "valor": 1
     }
    ],
    "variacion": {
-    "valor": -2,
+    "valor": -1,
     "unidad": "hechos",
     "contra": "mes anterior"
    },
@@ -2678,6 +2678,44 @@
  ],
  "novedades": [
   {
+   "id": "2026-12-17-san-salvador-de-jujuy-marcha-de-la-multisectorial-a-casa-de-gobierno-347c96",
+   "fecha_dato": "2026-12-17",
+   "titulo": "Movilización · Multisectorial · San Salvador de Jujuy (Jujuy)",
+   "resumen": "La Multisectorial jujeña (CTA Autónoma, CEDEMS, SEOM y UATRE) marchó por el centro hasta Casa de Gobierno contra el bono de fin de año y reclamó un ingreso mínimo de $1.600.000. Esperan una audiencia con el gobierno provincial el lunes 21/12.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Jujuy",
+    "localidad": "San Salvador de Jujuy",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://noticiasargentinas.com/politica/gremios-estatales-de-jujuy-marcharon-contra-el-bono-de-fin-de-ano-y-esperan-una-audiencia-el-lunes_a6b254c104a5b9f0f0b920411"
+  },
+  {
+   "id": "2026-12-16-rio-tercero-huelga-en-la-planta-de-petroquimica-rio-tercero-1a4e6c",
+   "fecha_dato": "2026-12-16",
+   "titulo": "Paro · Industria · Río Tercero (Córdoba)",
+   "resumen": "Los trabajadores de Petroquímica Río Tercero, con el Sindicato de Químicos y Petroquímicos local, retomaron la huelga contra el vaciamiento de la empresa y por los salarios adeudados, después de resolver un escape de cloro en la planta. El gremio también encabezó una movilización para exigir que la empresa retome la actividad.",
+   "tipo": "conflicto",
+   "eje": "Política nacional",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Córdoba",
+    "localidad": "Río Tercero",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.laizquierdadiario.com/Petroquimica-Rio-Tercero-los-trabajadores-retoman-la-huelga-contra-el-vaciamiento-y-por-el-pago-de"
+  },
+  {
    "id": "2026-12-04-famailla-quite-de-colaboracion-en-la-textil-santista-d66045",
    "fecha_dato": "2026-12-04",
    "titulo": "Paro · Industria · Famaillá (Tucumán)",
@@ -3250,26 +3288,6 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://www.laizquierdadiario.com/La-Marcha-de-la-Bronca-en-Mendoza-en-imagenes"
-  },
-  {
-   "id": "2026-09-18-tartagal-rn-34-acceso-norte-5265a7",
-   "fecha_dato": "2026-09-18",
-   "titulo": "Movilización con incidentes · Construcción · Tartagal (Salta)",
-   "resumen": "Cooperativistas, trabajadores y familias cortaron la ruta en el acceso norte de Tartagal para reclamar trabajo y obras paralizadas; intervino Gendarmería, una persona fue detenida y el caso se informó a la Fiscalía Federal.",
-   "tipo": "conflicto",
-   "eje": "Política nacional",
-   "alcance": {
-    "nivel": "localidad",
-    "provincia": "Salta",
-    "localidad": "Tartagal",
-    "pais": "Argentina"
-   },
-   "rubros": [
-    "Construcción"
-   ],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.diarioinclusion.com/tartagal/corte-de-ruta-y-un-detenido-crece-la-tension-por-los-reclamos-de-trabajo-y-obras-en-tartagal/"
   }
  ],
  "agenda": [],
